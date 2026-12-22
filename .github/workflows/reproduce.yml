@@ -1,0 +1,32 @@
+name: reproduce
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup
+      - uses: actions/cache/restore@v4
+        id: tools
+        with: { path: ~/capsense-tools, key: "tools-${{ hashFiles('tools/**') }}" }
+      - name: Install the pinned tools
+        run: CLEAN=1 tools/setup.sh ~/capsense-tools
+      - uses: actions/cache/save@v4
+        if: steps.tools.outputs.cache-hit != 'true'
+        with: { path: ~/capsense-tools, key: "tools-${{ hashFiles('tools/**') }}" }
+      - name: make reproduce
+        run: source ~/capsense-tools/env.sh && make reproduce
+      - name: Summary
+        if: always()
+        run: cat build/reproduce/report.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: report
+          path: |
+            build/reproduce/report.md
+            build/reproduce/log

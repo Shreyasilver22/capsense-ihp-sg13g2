@@ -1,0 +1,7 @@
+# point PDK_ROOT at your IHP-Open-PDK clone, then:  xschem --rcfile xschemrc capsense_analog.sch
+if {![info exists env(PDK_ROOT)]} { set env(PDK_ROOT) $env(HOME)/IHP-Open-PDK }
+set XSCHEM_LIBRARY_PATH {}
+append XSCHEM_LIBRARY_PATH :${XSCHEM_SHAREDIR}/xschem_library
+append XSCHEM_LIBRARY_PATH :[file dirname [info script]]
+append XSCHEM_LIBRARY_PATH :$env(PDK_ROOT)/ihp-sg13g2/libs.tech/xschem
+set netlist_dir [file dirname [info script]]/netlist

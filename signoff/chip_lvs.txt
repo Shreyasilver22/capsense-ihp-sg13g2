@@ -1,0 +1,5 @@
+2026-12-22 17:41:52 +0530: Memory Usage (101244K) : Selected IGNORE_TOP_PORTS_MISMATCH option: 
+2026-12-22 17:47:58 +0530: Memory Usage (2728560K) : flag_missing_ports enabled: missing/mislabeled top-level ports are treated as errors.
+2026-12-22 17:47:58 +0530: Memory Usage (2728688K) : INFO : Congratulations! Netlists match.
+22-Dec-2026 17:48:01 | INFO    | | Outcome          | Comparison mode: PASS (netlists match).                      |
+22-Dec-2026 17:48:01 | INFO    | | Errors           | 0                                                            |

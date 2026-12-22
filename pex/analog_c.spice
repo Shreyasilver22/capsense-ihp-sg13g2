@@ -1,0 +1,3370 @@
+* NGSPICE file created from capsense_analog_pex.ext - technology: ihp-sg13g2
+
+.subckt capsense_analog_pex OUTN SENSN VREF OUTP SENSP clk_1mhz rst_n sample_valid
++ trim_in0 trim_in1 trim_in2 trim_in3 trim_in4 trim_in5 trim_in6 trim_in7 SG6 CMX
++ POLE MG BUt BFB BNB H_CMSB H_CMS N_CLKA lv_cm_sample lv_cm_sampleb lv_trim0 lv_trimb0
++ lv_trim1 lv_trimb1 lv_trim2 lv_trimb2 lv_trim3 lv_trimb3 lv_trim4 lv_trimb4 lv_trim5
++ lv_trimb5 lv_trim6 lv_trimb6 lv_trim7 lv_trimb7 H_PHI1 N_PHI1 N_PHI1B H_PHITB H_PHIT
++ N_PHIT N_PHITB H_PHI2B H_PHI2 N_PHI2 lv_phi1 lv_phi1b lv_phit lv_phitb lv_phi2 lv_phi2b
++ PHIT FP H_PHI1B N_PHI2B ETAIL YP YN PC ITP SUMP BWt BSE VBP INB ITN PHITB PB XP
++ XN TAIL RXP TXP BPR SG5 CTL HI LO BUl BUg VBN BWl BWg BGT SG3 RCKB CLKA RDLA RDLY
++ RDLB RDLI RST0 RST1 RNB VT VL VG SG2 SG1 BNP IMP ICUR IMN ACC CMSB IDRV CMS HOLD
++ PHI1B SG4 SUMN ISP ISN PHI1 BIAS D1 SENSE D2 FR D3 RXN TXN FN PHI2B TRIMB3 TRIM3
++ TRIMB2 TRIM2 TRIMB1 TRIM1 TRIMB0 TRIM0 HIB RAW LOB MID CT CB SG7 SG0 TRIMB7 TRIM7
++ TRIMB6 TRIM6 BL BT BG TXBB PHI2 TXAA QA QB EDT TRIMB5 TRIM5 TRIMB4 TRIM4 VDD VSS
++ VDD12 VDD12_uq0
+X0 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X1 CT HIB VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X2 RST0 RDLI VSS VSS sg13_hv_nmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.45u
+X3 VDD N_PHIT PHIT VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X4 VDD N_PHI1B PHI1B VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X5 H_PHI1B H_PHI1 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X6 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X7 TRIMB1 lv_trim1 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X8 VDD SG7 BIAS VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X9 RXP TXP cap_cmim l=28.87u w=28.87u
+X10 BUt BNB VSS VSS sg13_hv_nmos ad=1.275p pd=8.18u as=1.275p ps=8.18u w=3.75u l=1.2u
+X11 VDD VG VREF VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X12 CT CB cap_cmim l=29.89u w=29.89u
+X13 OUTP PC cap_cmim l=27.39u w=27.39u
+X14 VDD N_PHI2 PHI2 VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X15 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X16 FN OUTN VDD VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.8u
+X17 IDRV TXAA EDT VSS sg13_hv_nmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=0.45u
+X18 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X19 XN VBN OUTN VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X20 VT VREF VL VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X21 CTL VSS cap_cmim l=29.81u w=29.81u
+X22 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X23 VSS BIAS TAIL VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=1.6u
+X24 YN VBP OUTN VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=1.2u
+X25 OUTN PHI1B SUMN VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X26 a_8100_66672# a_8400_57242# VSS rhigh l=46.72u w=0.5u
+X27 VDD VG VREF VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X28 SG6 TRIM6 VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X29 CTL VSS cap_cmim l=29.81u w=29.81u
+X30 PHI2 N_PHI2 VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X31 VDD N_PHI2B PHI2B VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X32 N_PHI2B H_PHI2B VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X33 a_2280_64680# a_2680_57242# VSS rhigh l=36.76u w=1u
+X34 VSS CTL MG VSS sg13_hv_nmos ad=0.2375p pd=1.63u as=0.2375p ps=1.63u w=1.25u l=4u
+X35 QA VSS cap_cmim l=29.86u w=29.86u
+X36 RAW VSS cap_cmim l=29.78u w=29.78u
+X37 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X38 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X39 VSS BIAS FR VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.6u
+X40 TXBB PHI2 VDD VDD sg13_hv_pmos ad=1.02p pd=6.68u as=1.02p ps=6.68u w=3u l=0.4u
+X41 VDD N_PHITB PHITB VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X42 RAW VSS cap_cmim l=29.78u w=29.78u
+X43 PHI1B N_PHI1B VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X44 QB VSS cap_cmim l=29.86u w=29.86u
+X45 BIAS SG6 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X46 VSS N_PHI1B PHI1B VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X47 D3 D3 VDD VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X48 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X49 RXN TXN cap_cmim l=28.87u w=28.87u
+X50 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X51 PHI1B N_PHI1B VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.45u
+X52 RCKB CLKA VSS VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X53 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X54 CB HIB MID VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X55 VREF VG VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X56 ACC VDD cap_cmim l=29.81u w=29.81u
+X57 IDRV INB VSS VSS sg13_hv_nmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=2.4u
+X58 RAW VSS cap_cmim l=29.78u w=29.78u
+X59 BGT BWg cap_cmim l=27.08u w=27.08u
+X60 XP VBN OUTP VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X61 VSS RNB RNB VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X62 MG TRIMB3 SG3 VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X63 SUMP OUTP cap_cmim l=27.89u w=27.89u
+X64 RAW VSS cap_cmim l=29.78u w=29.78u
+X65 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X66 VDD SG6 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X67 RXN PHITB SUMN VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X68 BWg VREF BWt VSS sg13_hv_nmos ad=0.7125p pd=4.13u as=1.275p ps=8.18u w=3.75u l=1.2u
+X69 VDD N_PHI2B PHI2B VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X70 TRIM3 TRIMB3 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X71 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X72 a_18300_66520# BSE VSS rhigh l=45.96u w=1u
+X73 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X74 H_PHI2 H_PHI2B VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X75 H_CMSB H_CMS VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X76 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X77 RDLY RDLB VSS VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X78 CTL VSS cap_cmim l=29.81u w=29.81u
+X79 OUTN VBP YN VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X80 ACC VDD cap_cmim l=29.81u w=29.81u
+X81 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X82 CT CB cap_cmim l=29.89u w=29.89u
+X83 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X84 ACC PHI1B HOLD VDD sg13_hv_pmos ad=1.36p pd=8.68u as=1.36p ps=8.68u w=4u l=0.4u
+X85 PHIT N_PHIT VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X86 OUTN VSS cap_cmim l=29.72u w=29.72u
+X87 VSS BIAS FP VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.6u
+X88 BWt BNB VSS VSS sg13_hv_nmos ad=1.275p pd=8.18u as=1.275p ps=8.18u w=3.75u l=1.2u
+X89 N_PHI1 H_PHI1 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X90 BIAS SG6 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X91 TRIMB7 TRIM7 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X92 VDD N_PHIT PHIT VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X93 ACC VDD cap_cmim l=29.81u w=29.81u
+X94 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X95 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X96 PHI1 N_PHI1 VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X97 LOB RDLI VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X98 H_PHIT lv_phitb VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X99 VDD N_PHI1B PHI1B VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X100 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X101 IMP IMP VDD VDD sg13_hv_pmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=2u
+X102 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X103 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X104 BIAS BIAS VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.6u
+X105 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X106 VSS N_PHI1 PHI1 VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.45u
+X107 CT HI VDD VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X108 PHI1B N_PHI1B VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X109 TAIL BIAS VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=1.6u
+X110 VDD SG4 BIAS VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X111 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X112 a_10280_66672# a_10580_57242# VSS rhigh l=46.72u w=0.5u
+X113 RXN TXN cap_cmim l=28.87u w=28.87u
+X114 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X115 MG TRIMB5 SG5 VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X116 N_PHI2 H_PHI2 VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X117 CTL VSS cap_cmim l=29.81u w=29.81u
+X118 SUMN CMX cap_cmim l=28.54u w=28.54u
+X119 a_9080_66672# a_9380_57242# VSS rhigh l=46.72u w=0.5u
+X120 VSS BNP BNP VSS sg13_hv_nmos ad=1.275p pd=8.18u as=0.7125p ps=4.13u w=3.75u l=7u
+X121 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X122 VDD MG BIAS VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X123 VSS PHI1B SENSP VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X124 a_6300_66672# a_6000_57242# VSS rhigh l=46.72u w=0.5u
+X125 VBN BNB VSS VSS sg13_hv_nmos ad=0.7125p pd=4.13u as=1.275p ps=8.18u w=3.75u l=1.2u
+X126 QA HI VDD VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X127 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X128 a_20780_66886# VDD VSS rhigh l=47.79u w=1u
+X129 VG MID VT VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X130 SENSP PHI1 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X131 RXP TXP cap_cmim l=28.87u w=28.87u
+X132 SUMP PHITB RXP VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X133 a_17420_66520# VSS VSS rhigh l=45.96u w=1u
+X134 QA VSS cap_cmim l=29.86u w=29.86u
+X135 HIB CLKA VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X136 RAW VSS cap_cmim l=29.78u w=29.78u
+X137 QB VSS cap_cmim l=29.86u w=29.86u
+X138 POLE VSS cap_cmim l=29.81u w=29.81u
+X139 SUMN CMX cap_cmim l=28.54u w=28.54u
+X140 PHI2 N_PHI2 VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X141 SUMP CMX cap_cmim l=28.54u w=28.54u
+X142 a_1000_64680# a_1400_57242# VSS rhigh l=36.76u w=1u
+X143 VBP BNP VSS VSS sg13_hv_nmos ad=0.7125p pd=4.13u as=1.275p ps=8.18u w=3.75u l=7u
+X144 a_14940_62842# BFB VSS rhigh l=27.57u w=1u
+X145 CT CB cap_cmim l=29.89u w=29.89u
+X146 VSS N_PHI2 PHI2 VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X147 PHI2B N_PHI2B VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X148 ETAIL PB VDD VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X149 H_PHI1B lv_phi1 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X150 VDD H_CMS CMSB VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X151 XP VBN OUTP VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X152 VBN BUg VDD VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.2u
+X153 QB VSS cap_cmim l=29.86u w=29.86u
+X154 VSS BIAS FN VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.6u
+X155 VG VL VDD VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X156 VSS N_PHITB PHITB VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X157 VDD N_PHI2B PHI2B VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X158 BPR BGT BSE VSS sg13_hv_nmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=2u
+X159 RAW VSS cap_cmim l=29.78u w=29.78u
+X160 CB LOB VSS VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X161 TRIM0 lv_trimb0 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X162 VSS RNB VREF VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=2.4u
+X163 VSS N_PHI1B PHI1B VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.45u
+X164 RXN PHIT SUMN VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X165 ICUR IMP VDD VDD sg13_hv_pmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=2u
+X166 TRIM4 lv_trimb4 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X167 BIAS SG6 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X168 RAW VSS cap_cmim l=29.78u w=29.78u
+X169 INB INB VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X170 SUMN CMX cap_cmim l=28.54u w=28.54u
+X171 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X172 FR BIAS VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.6u
+X173 a_11480_66672# a_11180_57242# VSS rhigh l=46.72u w=0.5u
+X174 CTL VSS cap_cmim l=29.81u w=29.81u
+X175 a_15820_66520# BFB VSS rhigh l=45.96u w=1u
+X176 VREF VDD cap_cmim l=26.46u w=26.46u
+X177 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X178 VSS BIAS TAIL VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=1.6u
+X179 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X180 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X181 PHIT N_PHIT VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X182 ICUR SUMN ITN VSS sg13_hv_nmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=1.2u
+X183 BNP BPR VDD VDD sg13_hv_pmos ad=0.855p pd=4.88u as=1.53p ps=9.68u w=4.5u l=6u
+X184 a_3560_64680# a_3960_57242# VSS rhigh l=36.76u w=1u
+X185 ITP CMS ISP VSS sg13_hv_nmos ad=1.36p pd=8.68u as=1.36p ps=8.68u w=4u l=0.45u
+X186 SUMN CMX cap_cmim l=28.54u w=28.54u
+X187 MID VSS cap_cmim l=29.79u w=29.79u
+X188 VBN BUg cap_cmim l=27.08u w=27.08u
+X189 SUMP CMX cap_cmim l=28.54u w=28.54u
+X190 a_6900_66672# a_7200_57242# VSS rhigh l=46.72u w=0.5u
+X191 PC D1 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X192 TRIM1 lv_trimb1 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X193 MG TRIMB2 SG2 VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X194 IDRV BG VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.8u
+X195 IDRV BG VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X196 ACC VDD cap_cmim l=29.81u w=29.81u
+X197 VSS TXBB EDT VSS sg13_hv_nmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=0.45u
+X198 XN VBN OUTN VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X199 BUg VREF BUt VSS sg13_hv_nmos ad=0.7125p pd=4.13u as=1.275p ps=8.18u w=3.75u l=1.2u
+X200 VDD H_PHI1B N_PHI1B VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X201 VSS RNB VREF VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=2.4u
+X202 VDD N_CLKA CLKA VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X203 OUTN VBP YN VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X204 RDLY RDLB VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X205 BIAS SG6 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X206 PHI2B N_PHI2B VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X207 a_19100_66520# a_18700_57242# VSS rhigh l=45.96u w=1u
+X208 IDRV BG VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X209 PHI1B N_PHI1B VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X210 CTL VSS cap_cmim l=29.81u w=29.81u
+X211 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X212 VDD MG MG VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X213 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X214 BGT BNB VSS VSS sg13_hv_nmos ad=0.7125p pd=4.13u as=1.275p ps=8.18u w=3.75u l=1.2u
+X215 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X216 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X217 MID VSS cap_cmim l=29.79u w=29.79u
+X218 OUTN VSS cap_cmim l=29.72u w=29.72u
+X219 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X220 PHI2 N_PHI2 VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X221 VDD VREF FR VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X222 ACC VREF VREF VDD sg13_hv_pmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=2u
+X223 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X224 ISP INB VSS VSS sg13_hv_nmos ad=0.51p pd=3.68u as=0.51p ps=3.68u w=1.5u l=4u
+X225 ACC VDD cap_cmim l=29.81u w=29.81u
+X226 RST1 RDLY VSS VSS sg13_hv_nmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.45u
+X227 VDD IMP IMP VDD sg13_hv_pmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=2u
+X228 VDD N_PHI2 PHI2 VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X229 VDD N_PHITB PHITB VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X230 FP BIAS VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.6u
+X231 VSS BNP VBP VSS sg13_hv_nmos ad=1.275p pd=8.18u as=0.7125p ps=4.13u w=3.75u l=7u
+X232 CLKA N_CLKA VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X233 MID VSS cap_cmim l=29.79u w=29.79u
+X234 TRIMB3 TRIM3 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X235 XP SUMP TAIL VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.2u
+X236 VDD SG5 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X237 VDD BG IDRV VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X238 MG CTL VSS VSS sg13_hv_nmos ad=0.2375p pd=1.63u as=0.2375p ps=1.63u w=1.25u l=4u
+X239 TXAA TXBB VDD VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=0.4u
+X240 PHITB N_PHITB VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X241 RXN TXN cap_cmim l=28.87u w=28.87u
+X242 SENSP PHI1B VSS VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X243 MID VSS cap_cmim l=29.79u w=29.79u
+X244 MID VSS cap_cmim l=29.79u w=29.79u
+X245 OUTP VSS cap_cmim l=29.72u w=29.72u
+X246 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X247 SG2 TRIM2 VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X248 VSS RNB VREF VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=2.4u
+X249 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X250 H_PHI2B lv_phi2 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X251 SUMP CMX cap_cmim l=28.54u w=28.54u
+X252 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X253 TRIMB5 TRIM5 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X254 VREF VG VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X255 PHI2B N_PHI2B VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X256 a_8100_66672# a_7800_57242# VSS rhigh l=46.72u w=0.5u
+X257 QA VSS cap_cmim l=29.86u w=29.86u
+X258 RXP TXP cap_cmim l=28.87u w=28.87u
+X259 H_PHI1 lv_phi1b VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X260 VDD OUTN FN VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.8u
+X261 CTL VSS cap_cmim l=29.81u w=29.81u
+X262 VSS BIAS TAIL VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=1.6u
+X263 CT CB cap_cmim l=29.89u w=29.89u
+X264 MG TRIMB6 SG6 VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X265 VDD PC YN VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.6u
+X266 a_12460_66520# a_12860_57242# VSS rhigh l=45.96u w=1u
+X267 RAW VSS cap_cmim l=29.78u w=29.78u
+X268 TRIM7 lv_trimb7 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X269 VDD N_PHI2B PHI2B VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X270 ACC VDD cap_cmim l=29.81u w=29.81u
+X271 HOLD VDD cap_cmim l=29.81u w=29.81u
+X272 QA VSS cap_cmim l=29.86u w=29.86u
+X273 OUTN VSS cap_cmim l=29.72u w=29.72u
+X274 ACC VDD cap_cmim l=29.81u w=29.81u
+X275 VDD OUTP FP VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X276 a_21580_66886# a_21180_57242# VSS rhigh l=47.79u w=1u
+X277 VREF VREF ACC VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=2u
+X278 QB LOB VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X279 RXN TXN cap_cmim l=28.87u w=28.87u
+X280 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X281 PHI2B N_PHI2B VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X282 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X283 VDD SG6 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X284 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X285 BIAS SG6 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X286 BIAS SG0 VDD VDD sg13_hv_pmos ad=0.34p pd=2.68u as=0.34p ps=2.68u w=1u l=4u
+X287 POLE VSS cap_cmim l=29.81u w=29.81u
+X288 CTL VSS cap_cmim l=29.81u w=29.81u
+X289 LO LOB VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X290 VT RNB VSS VSS sg13_hv_nmos ad=1.36p pd=8.68u as=1.36p ps=8.68u w=4u l=2.4u
+X291 BT HOLD BG VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X292 VDD VG VREF VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.8u
+X293 IDRV TXBB EDT VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=0.4u
+X294 RAW RAW VSS VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=4u
+X295 RAW VSS cap_cmim l=29.78u w=29.78u
+X296 N_PHI1B H_PHI1B VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X297 VDD N_PHIT PHIT VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X298 VSS INB IDRV VSS sg13_hv_nmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=2.4u
+X299 ACC VDD cap_cmim l=29.81u w=29.81u
+X300 CTL VSS cap_cmim l=29.81u w=29.81u
+X301 RXP PHIT SUMP VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X302 TXBB PHI2 VSS VSS sg13_hv_nmos ad=0.51p pd=3.68u as=0.51p ps=3.68u w=1.5u l=0.45u
+X303 CB HI MID VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X304 FN BIAS VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.6u
+X305 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X306 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X307 SG4 TRIM4 VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X308 H_PHITB H_PHIT VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X309 VDD SG6 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X310 CMS H_CMSB VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X311 CTL VSS cap_cmim l=29.81u w=29.81u
+X312 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X313 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X314 PHI2 N_PHI2 VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X315 OUTP PC cap_cmim l=27.39u w=27.39u
+X316 VREF RNB VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=2.4u
+X317 a_16620_66520# a_16220_57242# VSS rhigh l=45.96u w=1u
+X318 POLE VSS cap_cmim l=29.81u w=29.81u
+X319 VREF VDD cap_cmim l=26.46u w=26.46u
+X320 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X321 LO LOB VSS VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X322 RAW VSS cap_cmim l=29.78u w=29.78u
+X323 ACC VDD cap_cmim l=29.81u w=29.81u
+X324 QA LOB RAW VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X325 IMP VREF ITP VSS sg13_hv_nmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=1.2u
+X326 RXN TXN cap_cmim l=28.87u w=28.87u
+X327 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X328 PHIT N_PHIT VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.45u
+X329 VDD N_PHI2 PHI2 VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X330 PHI2B N_PHI2B VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X331 QB VSS cap_cmim l=29.86u w=29.86u
+X332 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X333 QA LO RAW VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X334 BIAS SG4 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X335 VDD N_PHITB PHITB VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X336 SENSN PHI1 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X337 CTL VSS cap_cmim l=29.81u w=29.81u
+X338 PHI1 N_PHI1 VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X339 TRIM6 lv_trimb6 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X340 HI HIB VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X341 VDD IMN ICUR VDD sg13_hv_pmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=2u
+X342 CTL VSS cap_cmim l=29.81u w=29.81u
+X343 IMN VREF ITN VSS sg13_hv_nmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=1.2u
+X344 BT IDRV BL VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X345 N_CLKA H_PHI1 VSS VSS sg13_hv_nmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.45u
+X346 a_2280_64680# FN VSS rhigh l=36.76u w=1u
+X347 VDD MG MG VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X348 PHITB N_PHITB VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X349 D1 SENSE ETAIL VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=1.2u
+X350 ICUR CMS ACC VSS sg13_hv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.45u
+X351 TRIM1 TRIMB1 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X352 RXP TXP cap_cmim l=28.87u w=28.87u
+X353 VREF VG VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X354 ACC VDD cap_cmim l=29.81u w=29.81u
+X355 MG TRIM3 SG3 VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X356 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X357 BUl BFB BUt VSS sg13_hv_nmos ad=0.7125p pd=4.13u as=1.275p ps=8.18u w=3.75u l=1.2u
+X358 OUTP VBN XP VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X359 YP VBP OUTP VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=1.2u
+X360 a_10280_66672# a_9980_57242# VSS rhigh l=46.72u w=0.5u
+X361 H_PHIT H_PHITB VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X362 VREF RNB VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=2.4u
+X363 N_PHI1 H_PHI1 VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X364 TRIM3 lv_trimb3 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X365 MG TRIM1 SG1 VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X366 D3 D2 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X367 TRIM6 TRIMB6 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X368 a_9080_66672# POLE VSS rhigh l=46.72u w=0.5u
+X369 EDT TXAA IDRV VSS sg13_hv_nmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=0.45u
+X370 SENSP PHI2 TXP VSS sg13_hv_nmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.45u
+X371 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X372 a_5700_66672# a_6000_57242# VSS rhigh l=46.72u w=0.5u
+X373 POLE VSS cap_cmim l=29.81u w=29.81u
+X374 H_CMSB lv_cm_sample VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X375 VDD VG VREF VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X376 OUTP VSS cap_cmim l=29.72u w=29.72u
+X377 D1 D1 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X378 BIAS SG5 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X379 MG TRIM7 SG7 VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X380 PHITB N_PHITB VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.45u
+X381 OUTP PC cap_cmim l=27.39u w=27.39u
+X382 IDRV CMS ICUR VDD sg13_hv_pmos ad=1.36p pd=8.68u as=1.36p ps=8.68u w=4u l=0.4u
+X383 HIB CLKA RST1 VSS sg13_hv_nmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.45u
+X384 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X385 PHI1B N_PHI1B VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X386 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X387 TRIMB1 TRIM1 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X388 VDD N_PHIT PHIT VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X389 OUTN VBP YN VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X390 ACC VDD cap_cmim l=29.81u w=29.81u
+X391 QB VSS cap_cmim l=29.86u w=29.86u
+X392 SENSN PHI2 TXN VSS sg13_hv_nmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.45u
+X393 TXP PHI1B VDD VDD sg13_hv_pmos ad=1.02p pd=6.68u as=1.02p ps=6.68u w=3u l=0.4u
+X394 OUTN VSS cap_cmim l=29.72u w=29.72u
+X395 TRIM5 lv_trimb5 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X396 a_13260_66520# a_13660_57242# VSS rhigh l=45.96u w=1u
+X397 SUMP OUTP cap_cmim l=27.89u w=27.89u
+X398 YP PC VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.6u
+X399 a_19900_66520# VSS VSS rhigh l=45.96u w=1u
+X400 PHIT N_PHIT VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X401 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X402 SENSN PHI2B TXN VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.4u
+X403 YN PC VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.6u
+X404 YP VBP OUTP VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=1.2u
+X405 a_10880_66672# a_11180_57242# VSS rhigh l=46.72u w=0.5u
+X406 VDD MG MG VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X407 VDD H_CMSB CMS VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X408 MG TRIM5 SG5 VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X409 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X410 SUMN PHI1B OUTN VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X411 BPR BPR VDD VDD sg13_hv_pmos ad=0.855p pd=4.88u as=1.53p ps=9.68u w=4.5u l=6u
+X412 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X413 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X414 TRIM4 TRIMB4 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X415 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X416 SUMP CMX cap_cmim l=28.54u w=28.54u
+X417 VDD SG6 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X418 TRIM2 lv_trimb2 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X419 VDD N_PHI2 PHI2 VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X420 VDD BPR BNP VDD sg13_hv_pmos ad=1.53p pd=9.68u as=0.855p ps=4.88u w=4.5u l=6u
+X421 CMS H_CMSB VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X422 CT CB cap_cmim l=29.89u w=29.89u
+X423 BWl BSE BWt VSS sg13_hv_nmos ad=0.7125p pd=4.13u as=1.275p ps=8.18u w=3.75u l=1.2u
+X424 CTL VSS cap_cmim l=29.81u w=29.81u
+X425 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X426 MG TRIMB0 SG0 VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X427 ACC PHI1 HOLD VSS sg13_hv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.45u
+X428 TXAA TXBB VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=0.4u
+X429 POLE VSS cap_cmim l=29.81u w=29.81u
+X430 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X431 VDD BG IDRV VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X432 VDD MG MG VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X433 VSS CTL dantenna l=0.78u w=0.78u
+X434 H_PHI2 lv_phi2b VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X435 a_19900_66520# a_19500_57242# VSS rhigh l=45.96u w=1u
+X436 RXP PHITB SUMP VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X437 CT CB cap_cmim l=29.89u w=29.89u
+X438 SUMN CMX cap_cmim l=28.54u w=28.54u
+X439 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X440 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X441 BIAS SG5 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X442 VSS N_PHIT PHIT VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.45u
+X443 MG CTL VSS VSS sg13_hv_nmos ad=0.2375p pd=1.63u as=0.425p ps=3.18u w=1.25u l=4u
+X444 YN VBP OUTN VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=1.2u
+X445 LOB RCKB RST0 VSS sg13_hv_nmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.45u
+X446 a_17420_66520# a_17020_57242# VSS rhigh l=45.96u w=1u
+X447 VSS CTL MG VSS sg13_hv_nmos ad=0.2375p pd=1.63u as=0.2375p ps=1.63u w=1.25u l=4u
+X448 RXP TXP cap_cmim l=28.87u w=28.87u
+X449 SUMP CMX cap_cmim l=28.54u w=28.54u
+X450 OUTN VBP YN VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X451 VSS PHI1B SENSN VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X452 VSS INB INB VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X453 RAW VSS cap_cmim l=29.78u w=29.78u
+X454 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X455 SUMN CMX cap_cmim l=28.54u w=28.54u
+X456 TXP PHI1 VDD VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X457 BUl BUl VDD VDD sg13_hv_pmos ad=1.275p pd=8.18u as=1.275p ps=8.18u w=3.75u l=1.2u
+X458 VL VL VDD VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X459 N_CLKA H_PHI1 VDD VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.4u
+X460 BIAS SG4 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X461 ACC VDD cap_cmim l=29.81u w=29.81u
+X462 a_1000_64680# FP VSS rhigh l=36.76u w=1u
+X463 ACC VDD cap_cmim l=29.81u w=29.81u
+X464 SUMN OUTN cap_cmim l=27.89u w=27.89u
+X465 CTL a_11780_57242# VSS rhigh l=46.72u w=0.5u
+X466 FR VREF VDD VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.8u
+X467 RDLA CLKA VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X468 H_CMS H_CMSB VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X469 VDD PC YP VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.6u
+X470 SENSE a_2680_57242# VSS rhigh l=36.76u w=1u
+X471 VDD SG5 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X472 IDRV BG VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X473 RXN TXN cap_cmim l=28.87u w=28.87u
+X474 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X475 PB PB VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.6u
+X476 OUTN PC cap_cmim l=27.39u w=27.39u
+X477 EDT TXAA VSS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=0.4u
+X478 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X479 VDD IMP ICUR VDD sg13_hv_pmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=2u
+X480 VSS TXBB TXAA VSS sg13_hv_nmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=0.45u
+X481 CB LO VSS VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X482 OUTN PC cap_cmim l=27.39u w=27.39u
+X483 MID VSS cap_cmim l=29.79u w=29.79u
+X484 CTL VSS cap_cmim l=29.81u w=29.81u
+X485 CTL VSS cap_cmim l=29.81u w=29.81u
+X486 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X487 VSS BIAS TAIL VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.6u
+X488 TXAA TXBB VSS VSS sg13_hv_nmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=0.45u
+X489 VREF RNB VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=2.4u
+X490 VSS TXAA EDT VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=0.4u
+X491 TRIM7 TRIMB7 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X492 TAIL BIAS VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.6u
+X493 OUTN VBN XN VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X494 BWl BWl VDD VDD sg13_hv_pmos ad=1.275p pd=8.18u as=1.275p ps=8.18u w=3.75u l=1.2u
+X495 VL VREF VT VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X496 QA VSS cap_cmim l=29.86u w=29.86u
+X497 a_3560_64680# VDD VSS rhigh l=36.76u w=1u
+X498 CT CB cap_cmim l=29.89u w=29.89u
+X499 VSS N_PHI2B PHI2B VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X500 MID VSS cap_cmim l=29.79u w=29.79u
+X501 CT LOB MID VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X502 VREF VDD cap_cmim l=26.46u w=26.46u
+X503 SUMP CMX cap_cmim l=28.54u w=28.54u
+X504 VSS N_PHITB PHITB VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.45u
+X505 RAW VSS cap_cmim l=29.78u w=29.78u
+X506 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X507 CLKA N_CLKA VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X508 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X509 MID VSS cap_cmim l=29.79u w=29.79u
+X510 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X511 QB VSS cap_cmim l=29.86u w=29.86u
+X512 a_9680_66672# a_9980_57242# VSS rhigh l=46.72u w=0.5u
+X513 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X514 N_PHI1B H_PHI1B VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X515 MID VSS cap_cmim l=29.79u w=29.79u
+X516 POLE VSS cap_cmim l=29.81u w=29.81u
+X517 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X518 FP OUTP VDD VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.8u
+X519 a_6900_66672# a_6600_57242# VSS rhigh l=46.72u w=0.5u
+X520 ICUR IMN VDD VDD sg13_hv_pmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=2u
+X521 SG7 TRIM7 VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X522 RDLA CLKA VSS VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X523 CTL VSS cap_cmim l=29.81u w=29.81u
+X524 QA VSS cap_cmim l=29.86u w=29.86u
+X525 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X526 RXP PHI1B VREF VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.4u
+X527 a_14060_66520# BNB VSS rhigh l=45.96u w=1u
+X528 VDD TXBB TXAA VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=0.4u
+X529 BGT BWg cap_cmim l=27.08u w=27.08u
+X530 IDRV BG cap_cmim l=23.09u w=23.09u
+X531 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X532 VDD OUTP FP VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.8u
+X533 RDLB VSS cap_cmim l=14.14u w=14.14u
+X534 VSS N_PHI1 PHI1 VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X535 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X536 VDD PB PB VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.6u
+X537 QB HI RAW VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X538 RAW VSS cap_cmim l=29.78u w=29.78u
+X539 ITP SUMP ICUR VSS sg13_hv_nmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=1.2u
+X540 VDD N_PHI1 PHI1 VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X541 TXN PHI1 VDD VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X542 TRIM0 TRIMB0 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X543 VDD H_PHI1 N_PHI1 VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X544 a_14940_62842# VBN VSS rhigh l=27.57u w=1u
+X545 XP SUMP TAIL VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.2u
+X546 CTL VSS cap_cmim l=29.81u w=29.81u
+X547 MG TRIMB4 SG4 VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X548 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X549 XN SUMN TAIL VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.2u
+X550 MG TRIM6 SG6 VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X551 TRIM2 TRIMB2 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X552 a_12460_66520# VDD VSS rhigh l=45.96u w=1u
+X553 BUt VREF BUg VSS sg13_hv_nmos ad=1.275p pd=8.18u as=0.7125p ps=4.13u w=3.75u l=1.2u
+X554 RAW VSS cap_cmim l=29.78u w=29.78u
+X555 TRIMB2 lv_trim2 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X556 VDD H_PHITB N_PHITB VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X557 SENSP PHI2B TXP VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.4u
+X558 a_7500_66672# a_7800_57242# VSS rhigh l=46.72u w=0.5u
+X559 RXN PHI1 VREF VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X560 a_20780_66886# a_21180_57242# VSS rhigh l=47.79u w=1u
+X561 IMN IMN VDD VDD sg13_hv_pmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=2u
+X562 RXP TXP cap_cmim l=28.87u w=28.87u
+X563 VDD PC YP VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.6u
+X564 CT CB cap_cmim l=29.89u w=29.89u
+X565 BIAS SG5 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X566 ACC VDD cap_cmim l=29.81u w=29.81u
+X567 VDD SG5 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X568 PHITB N_PHITB VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X569 VDD N_PHI1B PHI1B VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X570 RDLB RDLA VSS rhigh l=45.96u w=0.5u
+X571 BG BL VDD VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X572 PHIT N_PHIT VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X573 MG CTL VSS VSS sg13_hv_nmos ad=0.2375p pd=1.63u as=0.2375p ps=1.63u w=1.25u l=4u
+X574 SG1 TRIM1 VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X575 ITP VREF IMP VSS sg13_hv_nmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=1.2u
+X576 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X577 TRIMB6 TRIM6 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X578 BIAS SG3 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X579 VDD SG6 BIAS VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X580 VDD SG3 BIAS VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X581 RDLI RDLY VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X582 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X583 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X584 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X585 VDD MG BIAS VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X586 TRIMB3 lv_trim3 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X587 VDD H_PHI2B N_PHI2B VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X588 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X589 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X590 VDD SG4 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X591 VDD SG5 BIAS VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X592 OUTP VBP YP VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X593 a_18300_66520# a_18700_57242# VSS rhigh l=45.96u w=1u
+X594 H_PHI1 H_PHI1B VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X595 QA VSS cap_cmim l=29.86u w=29.86u
+X596 SUMN PHITB RXN VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X597 BL IDRV BT VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X598 VREF VG VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.8u
+X599 BT INB VSS VSS sg13_hv_nmos ad=1.36p pd=8.68u as=1.36p ps=8.68u w=4u l=2.4u
+X600 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X601 N_PHI2B H_PHI2B VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X602 VREF VG VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X603 H_PHI2B H_PHI2 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X604 PHI2 N_PHI2 VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X605 a_15820_66520# a_16220_57242# VSS rhigh l=45.96u w=1u
+X606 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X607 BSE BGT BPR VSS sg13_hv_nmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=2u
+X608 TAIL BIAS VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=1.6u
+X609 RNB RNB VDD VDD sg13_hv_pmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=9u
+X610 ACC VDD cap_cmim l=29.81u w=29.81u
+X611 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X612 INB a_3960_57242# VSS rhigh l=36.76u w=1u
+X613 TRIMB0 lv_trim0 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X614 OUTP VBN XP VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X615 SUMP OUTP cap_cmim l=27.89u w=27.89u
+X616 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X617 POLE a_8400_57242# VSS rhigh l=46.72u w=0.5u
+X618 RNB RNB VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X619 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X620 PHI1 N_PHI1 VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X621 RAW VSS cap_cmim l=29.78u w=29.78u
+X622 RXN TXN cap_cmim l=28.87u w=28.87u
+X623 VDD SG7 BIAS VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=4u
+X624 MG TRIMB1 SG1 VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X625 VDD H_PHIT N_PHIT VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X626 OUTP PHI1B SUMP VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X627 VSS BNB BNB VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X628 BIAS SG1 VDD VDD sg13_hv_pmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=4u
+X629 IDRV CMSB ICUR VSS sg13_hv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.45u
+X630 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X631 QB VSS cap_cmim l=29.86u w=29.86u
+X632 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X633 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X634 VDD BPR BPR VDD sg13_hv_pmos ad=1.53p pd=9.68u as=0.855p ps=4.88u w=4.5u l=6u
+X635 VDD N_PHI1 PHI1 VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X636 LOB RCKB VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X637 PHI1B N_PHI1B VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X638 POLE VSS cap_cmim l=29.81u w=29.81u
+X639 VREF VG cap_cmim l=23.09u w=23.09u
+X640 BWt VREF BWg VSS sg13_hv_nmos ad=1.275p pd=8.18u as=0.7125p ps=4.13u w=3.75u l=1.2u
+X641 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X642 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X643 RAW VSS cap_cmim l=29.78u w=29.78u
+X644 VDD VG VREF VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X645 CMX EDT VSS rhigh l=2.06u w=1u
+X646 RXP TXP cap_cmim l=28.87u w=28.87u
+X647 PHI2 N_PHI2 VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.45u
+X648 PHI1 N_PHI1 VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X649 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X650 PHIT N_PHIT VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X651 TXN PHI1B VDD VDD sg13_hv_pmos ad=1.02p pd=6.68u as=1.02p ps=6.68u w=3u l=0.4u
+X652 ITN CMS ISN VSS sg13_hv_nmos ad=1.36p pd=8.68u as=1.36p ps=8.68u w=4u l=0.45u
+X653 QB HIB RAW VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X654 VSS N_PHIT PHIT VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X655 OUTP VBP YP VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X656 VBN BUg cap_cmim l=27.08u w=27.08u
+X657 PB BIAS VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X658 VDD H_PHI2 N_PHI2 VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X659 D2 FR ETAIL VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=1.2u
+X660 TRIMB4 TRIM4 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X661 VDD IMN IMN VDD sg13_hv_pmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=2u
+X662 ACC VDD cap_cmim l=29.81u w=29.81u
+X663 CT CB cap_cmim l=29.89u w=29.89u
+X664 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X665 OUTN VBN XN VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X666 OUTP VBP YP VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X667 VSS TXAA EDT VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=0.4u
+X668 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X669 ACC VDD cap_cmim l=29.81u w=29.81u
+X670 OUTP PC cap_cmim l=27.39u w=27.39u
+X671 PHITB N_PHITB VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X672 N_PHITB H_PHITB VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X673 OUTP VSS cap_cmim l=29.72u w=29.72u
+X674 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X675 BNP BNP VSS VSS sg13_hv_nmos ad=0.7125p pd=4.13u as=1.275p ps=8.18u w=3.75u l=7u
+X676 SENSE a_1400_57242# VSS rhigh l=36.76u w=1u
+X677 a_5700_66672# RAW VSS rhigh l=46.72u w=0.5u
+X678 POLE VSS cap_cmim l=29.81u w=29.81u
+X679 TRIMB6 lv_trim6 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X680 ACC VDD cap_cmim l=29.81u w=29.81u
+X681 ITN VREF IMN VSS sg13_hv_nmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=1.2u
+X682 ISN INB VSS VSS sg13_hv_nmos ad=0.51p pd=3.68u as=0.51p ps=3.68u w=1.5u l=4u
+X683 ACC VDD cap_cmim l=29.81u w=29.81u
+X684 BIAS SG6 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X685 VDD VREF FR VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.8u
+X686 a_13260_66520# a_12860_57242# VSS rhigh l=45.96u w=1u
+X687 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X688 RCKB CLKA VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X689 SUMN CMX cap_cmim l=28.54u w=28.54u
+X690 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X691 CMSB H_CMS VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X692 PC D3 VDD VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X693 BWg BWl VDD VDD sg13_hv_pmos ad=1.275p pd=8.18u as=1.275p ps=8.18u w=3.75u l=1.2u
+X694 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X695 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X696 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X697 VDD BG IDRV VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.8u
+X698 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X699 PHI2B N_PHI2B VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.45u
+X700 BUt BFB BUl VSS sg13_hv_nmos ad=1.275p pd=8.18u as=0.7125p ps=4.13u w=3.75u l=1.2u
+X701 YN PC VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.6u
+X702 VSS BNB VBN VSS sg13_hv_nmos ad=1.275p pd=8.18u as=0.7125p ps=4.13u w=3.75u l=1.2u
+X703 PHITB N_PHITB VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.45u
+X704 OUTP VBP YP VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X705 VT MID VG VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.2u
+X706 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X707 YP PC VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.6u
+X708 VDD BG IDRV VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X709 MG TRIM2 SG2 VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X710 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X711 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X712 SUMP PHI1B OUTP VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X713 IDRV BG cap_cmim l=23.09u w=23.09u
+X714 VDD SG6 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X715 RXP PHI1 VREF VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X716 RAW VSS cap_cmim l=29.78u w=29.78u
+X717 TRIMB2 TRIM2 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X718 a_10880_66672# a_10580_57242# VSS rhigh l=46.72u w=0.5u
+X719 EDT TXBB VSS VSS sg13_hv_nmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=0.45u
+X720 HIB RDLY VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X721 VDD SG6 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X722 CT LO MID VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X723 SUMN CMX cap_cmim l=28.54u w=28.54u
+X724 FR VREF VDD VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X725 a_9680_66672# a_9380_57242# VSS rhigh l=46.72u w=0.5u
+X726 VSS CTL MG VSS sg13_hv_nmos ad=0.2375p pd=1.63u as=0.2375p ps=1.63u w=1.25u l=4u
+X727 VSS N_PHI2B PHI2B VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.45u
+X728 HOLD VDD cap_cmim l=29.81u w=29.81u
+X729 VDD N_PHI1 PHI1 VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X730 BPR BGT BSE VSS sg13_hv_nmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=2u
+X731 MG CTL VSS VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.2375p ps=1.63u w=1.25u l=4u
+X732 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X733 BIAS SG7 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X734 SG3 TRIM3 VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X735 N_PHIT H_PHIT VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X736 HOLD VDD cap_cmim l=29.81u w=29.81u
+X737 D2 D2 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X738 a_19100_66520# a_19500_57242# VSS rhigh l=45.96u w=1u
+X739 MID VSS cap_cmim l=29.79u w=29.79u
+X740 SENSN PHI1B VSS VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X741 QA VSS cap_cmim l=29.86u w=29.86u
+X742 SUMN OUTN cap_cmim l=27.89u w=27.89u
+X743 a_6300_66672# a_6600_57242# VSS rhigh l=46.72u w=0.5u
+X744 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X745 N_PHITB H_PHITB VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X746 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X747 MG TRIM0 SG0 VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X748 PHI1 N_PHI1 VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X749 VDD N_PHI1B PHI1B VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X750 a_16620_66520# a_17020_57242# VSS rhigh l=45.96u w=1u
+X751 RAW VSS cap_cmim l=29.78u w=29.78u
+X752 SUMP CMX cap_cmim l=28.54u w=28.54u
+X753 MG TRIMB7 SG7 VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X754 H_PHITB lv_phit VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X755 TRIM5 TRIMB5 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X756 BG HOLD BT VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X757 CTL VSS cap_cmim l=29.81u w=29.81u
+X758 MID VSS cap_cmim l=29.79u w=29.79u
+X759 TRIMB5 lv_trim5 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X760 RAW VSS cap_cmim l=29.78u w=29.78u
+X761 SUMP CMX cap_cmim l=28.54u w=28.54u
+X762 BL BL VDD VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.6u
+X763 ITN SUMN ICUR VSS sg13_hv_nmos ad=1.02p pd=6.68u as=0.57p ps=3.38u w=3u l=1.2u
+X764 IDRV BG VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X765 ACC VDD cap_cmim l=29.81u w=29.81u
+X766 SUMN CMX cap_cmim l=28.54u w=28.54u
+X767 QA HIB VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X768 VDD SG6 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X769 H_CMS lv_cm_sampleb VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X770 SUMP PHI1 OUTP VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X771 BIAS SG6 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X772 MID VSS cap_cmim l=29.79u w=29.79u
+X773 ACC VDD cap_cmim l=29.81u w=29.81u
+X774 MID VSS cap_cmim l=29.79u w=29.79u
+X775 OUTN PC cap_cmim l=27.39u w=27.39u
+X776 RXP TXP cap_cmim l=28.87u w=28.87u
+X777 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X778 VSS N_PHI2 PHI2 VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.45u
+X779 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X780 XN SUMN TAIL VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.2u
+X781 OUTN PC cap_cmim l=27.39u w=27.39u
+X782 VDD N_PHITB PHITB VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=0.4u
+X783 FN OUTN VDD VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X784 VDD PC YN VDD sg13_hv_pmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.6u
+X785 BUg BUl VDD VDD sg13_hv_pmos ad=1.275p pd=8.18u as=1.275p ps=8.18u w=3.75u l=1.2u
+X786 MG TRIM4 SG4 VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X787 N_PHIT H_PHIT VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X788 RAW VSS cap_cmim l=29.78u w=29.78u
+X789 TRIMB0 TRIM0 VDD VDD sg13_hv_pmos ad=0.272p pd=2.28u as=0.272p ps=2.28u w=0.8u l=0.4u
+X790 a_11480_66672# a_11780_57242# VSS rhigh l=46.72u w=0.5u
+X791 FP OUTP VDD VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X792 TAIL BIAS VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=1.6u
+X793 BWt BSE BWl VSS sg13_hv_nmos ad=1.275p pd=8.18u as=0.7125p ps=4.13u w=3.75u l=1.2u
+X794 HI HIB VSS VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X795 SUMN OUTN cap_cmim l=27.89u w=27.89u
+X796 BIAS SG2 VDD VDD sg13_hv_pmos ad=1.36p pd=8.68u as=1.36p ps=8.68u w=4u l=4u
+X797 VSS BNB BGT VSS sg13_hv_nmos ad=1.275p pd=8.18u as=0.7125p ps=4.13u w=3.75u l=1.2u
+X798 RXN PHI1B VREF VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.4u
+X799 BIAS MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X800 ACC VDD cap_cmim l=29.81u w=29.81u
+X801 MID VSS cap_cmim l=29.79u w=29.79u
+X802 POLE VSS cap_cmim l=29.81u w=29.81u
+X803 QB LO VDD VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X804 ACC VDD cap_cmim l=29.81u w=29.81u
+X805 SG5 TRIM5 VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X806 TRIMB7 lv_trim7 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X807 CMSB H_CMS VDD VDD sg13_hv_pmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.4u
+X808 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X809 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X810 VDD BG IDRV VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X811 BIAS SG6 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X812 a_7500_66672# a_7200_57242# VSS rhigh l=46.72u w=0.5u
+X813 a_21580_66886# VBP VSS rhigh l=47.79u w=1u
+X814 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X815 CTL VSS cap_cmim l=29.81u w=29.81u
+X816 CTL VSS cap_cmim l=29.81u w=29.81u
+X817 POLE VSS cap_cmim l=29.81u w=29.81u
+X818 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X819 VSS BIAS BIAS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=0.95p ps=5.38u w=5u l=1.6u
+X820 ICUR SUMP ITP VSS sg13_hv_nmos ad=0.57p pd=3.38u as=1.02p ps=6.68u w=3u l=1.2u
+X821 OUTP VSS cap_cmim l=29.72u w=29.72u
+X822 MID VSS cap_cmim l=29.79u w=29.79u
+X823 N_PHI2 H_PHI2 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X824 RDLI RDLY VSS VSS sg13_hv_nmos ad=0.425p pd=3.18u as=0.425p ps=3.18u w=1.25u l=0.45u
+X825 VDD MG BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X826 SG0 TRIM0 VDD VDD sg13_hv_pmos ad=0.85p pd=5.68u as=0.85p ps=5.68u w=2.5u l=0.4u
+X827 ACC VDD cap_cmim l=29.81u w=29.81u
+X828 VDD SG7 BIAS VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X829 QB VSS cap_cmim l=29.86u w=29.86u
+X830 BIAS SG5 VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X831 IDRV TXBB EDT VDD sg13_hv_pmos ad=1.36p pd=8.68u as=0.76p ps=4.38u w=4u l=0.4u
+X832 ACC VDD cap_cmim l=29.81u w=29.81u
+X833 ACC VDD cap_cmim l=29.81u w=29.81u
+X834 VDD OUTN FN VSS sg13_hv_nmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.8u
+X835 ACC VDD cap_cmim l=29.81u w=29.81u
+X836 SUMN PHI1 OUTN VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X837 MID VSS cap_cmim l=29.79u w=29.79u
+X838 MG MG VDD VDD sg13_hv_pmos ad=0.76p pd=4.38u as=1.36p ps=8.68u w=4u l=4u
+X839 TRIMB4 lv_trim4 VSS VSS sg13_hv_nmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=0.45u
+X840 BNB BNB VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=1.2u
+X841 SUMP CMX cap_cmim l=28.54u w=28.54u
+X842 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X843 BGT BWg VDD VDD sg13_hv_pmos ad=1.7p pd=10.68u as=1.7p ps=10.68u w=5u l=1.2u
+X844 ICUR CMSB ACC VDD sg13_hv_pmos ad=1.36p pd=8.68u as=1.36p ps=8.68u w=4u l=0.4u
+X845 EDT TXBB IDRV VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=0.4u
+X846 VREF VG cap_cmim l=23.09u w=23.09u
+X847 VDD MG MG VDD sg13_hv_pmos ad=0.76p pd=4.38u as=0.76p ps=4.38u w=4u l=4u
+X848 PHI1 N_PHI1 VSS VSS sg13_hv_nmos ad=0.95p pd=5.38u as=1.7p ps=10.68u w=5u l=0.45u
+X849 a_14060_66520# a_13660_57242# VSS rhigh l=45.96u w=1u
+X850 POLE VSS cap_cmim l=29.81u w=29.81u
+X851 CT CB cap_cmim l=29.89u w=29.89u
+X852 RXN TXN cap_cmim l=28.87u w=28.87u
+X853 POLE VSS cap_cmim l=29.81u w=29.81u
+X854 VDD N_PHI1 PHI1 VDD sg13_hv_pmos ad=0.95p pd=5.38u as=0.95p ps=5.38u w=5u l=0.4u
+X855 CTL VSS cap_cmim l=29.81u w=29.81u
+X856 VREF VDD cap_cmim l=26.46u w=26.46u
+C0 a_20780_66886# a_19900_66520# 0.10048f
+C1 a_20780_66886# a_21180_57242# 0.3255f
+C2 a_20780_66886# a_21580_66886# 0.15625f
+C3 a_20780_66886# VDD 0.18691f
+C4 a_20780_66886# EDT 0.05022f
+C5 a_20780_66886# CTL 0.05244f
+C6 a_5700_66672# a_6000_57242# 0.29928f
+C7 a_5700_66672# a_6300_66672# 0.15304f
+C8 a_5700_66672# RDLB 0.15272f
+C9 a_5700_66672# RDLA 0.11152f
+C10 a_5700_66672# RAW 0.19152f
+C11 a_5700_66672# POLE 0.20066f
+C12 a_1000_64680# a_1400_57242# 0.25933f
+C13 a_1000_64680# FP 0.42209f
+C14 a_1000_64680# SENSE 0.12931f
+C15 a_1400_57242# a_2280_64680# 0.07823f
+C16 a_1400_57242# FP 0.32836f
+C17 a_1400_57242# FN 0.21937f
+C18 a_1400_57242# SENSE 0.16336f
+C19 a_2280_64680# a_2680_57242# 0.25933f
+C20 a_2280_64680# FN 0.50536f
+C21 a_2280_64680# SENSE 0.25474f
+C22 a_2280_64680# EDT 0.19861f
+C23 a_2280_64680# RAW 0.05223f
+C24 a_2680_57242# a_3560_64680# 0.07823f
+C25 a_2680_57242# VDD 0.09133f
+C26 a_2680_57242# FN 0.1951f
+C27 a_2680_57242# SENSE 0.18078f
+C28 a_2680_57242# EDT 0.22342f
+C29 a_2680_57242# RAW 0.12542f
+C30 a_3560_64680# a_3960_57242# 0.25933f
+C31 a_3560_64680# VDD 0.15382f
+C32 a_3560_64680# FP 0.07596f
+C33 a_3560_64680# SENSE 0.13107f
+C34 a_3560_64680# INB 0.12827f
+C35 a_3560_64680# EDT 0.09404f
+C36 a_3560_64680# RAW 0.39308f
+C37 a_3960_57242# VDD 0.12818f
+C38 a_3960_57242# FP 0.16072f
+C39 a_3960_57242# INB 0.15752f
+C40 a_3960_57242# EDT 0.13377f
+C41 a_3960_57242# RAW 0.2463f
+C42 a_6000_57242# a_6300_66672# 0.29928f
+C43 a_6000_57242# a_6600_57242# 0.15304f
+C44 a_6000_57242# RAW 0.1778f
+C45 a_6000_57242# POLE 0.3378f
+C46 a_6300_66672# a_6600_57242# 0.29928f
+C47 a_6300_66672# a_6900_66672# 0.15304f
+C48 a_6300_66672# POLE 0.26362f
+C49 a_6600_57242# a_6900_66672# 0.29928f
+C50 a_6600_57242# a_7200_57242# 0.15304f
+C51 a_6600_57242# POLE 0.13367f
+C52 a_6900_66672# a_7200_57242# 0.29928f
+C53 a_6900_66672# a_7500_66672# 0.15304f
+C54 a_6900_66672# POLE 0.07573f
+C55 a_7200_57242# a_7500_66672# 0.29928f
+C56 a_7200_57242# a_7800_57242# 0.15304f
+C57 a_7200_57242# POLE 0.05699f
+C58 a_7500_66672# a_7800_57242# 0.29928f
+C59 a_7500_66672# a_8100_66672# 0.15304f
+C60 a_7800_57242# a_8100_66672# 0.29928f
+C61 a_7800_57242# a_8400_57242# 0.15304f
+C62 a_8100_66672# a_8400_57242# 0.29928f
+C63 a_8100_66672# POLE 0.19693f
+C64 a_8400_57242# a_9080_66672# 0.09943f
+C65 a_8400_57242# POLE 0.31919f
+C66 a_9080_66672# a_9380_57242# 0.29928f
+C67 a_9080_66672# a_9680_66672# 0.15304f
+C68 a_9080_66672# POLE 0.27704f
+C69 a_9380_57242# a_9680_66672# 0.29928f
+C70 a_9380_57242# a_9980_57242# 0.15304f
+C71 a_9380_57242# POLE 0.1582f
+C72 a_9680_66672# a_9980_57242# 0.29928f
+C73 a_9680_66672# a_10280_66672# 0.15304f
+C74 a_9980_57242# a_10280_66672# 0.29928f
+C75 a_9980_57242# a_10580_57242# 0.15304f
+C76 a_10280_66672# a_10580_57242# 0.29928f
+C77 a_10280_66672# a_10880_66672# 0.15304f
+C78 a_10580_57242# a_10880_66672# 0.29928f
+C79 a_10580_57242# a_11180_57242# 0.15304f
+C80 a_10880_66672# a_11180_57242# 0.29928f
+C81 a_10880_66672# a_11480_66672# 0.15304f
+C82 a_11180_57242# a_11480_66672# 0.29928f
+C83 a_11180_57242# a_11780_57242# 0.15304f
+C84 a_11480_66672# a_11780_57242# 0.29928f
+C85 a_11480_66672# CTL 0.2594f
+C86 a_11780_57242# a_12460_66520# 0.10018f
+C87 a_11780_57242# VDD 0.10778f
+C88 a_11780_57242# VBN 0.14397f
+C89 a_11780_57242# CTL 0.38061f
+C90 a_12460_66520# a_12860_57242# 0.31452f
+C91 a_12460_66520# a_13260_66520# 0.15076f
+C92 a_12460_66520# VDD 0.17926f
+C93 a_12460_66520# BNB 0.49947f
+C94 a_12460_66520# CTL 0.14748f
+C95 a_12460_66520# BFB 0.0679f
+C96 a_12860_57242# a_13260_66520# 0.31452f
+C97 a_12860_57242# a_13660_57242# 0.15076f
+C98 a_12860_57242# VDD 0.15578f
+C99 a_12860_57242# BNB 0.22684f
+C100 a_12860_57242# EDT 0.05018f
+C101 a_12860_57242# CTL 0.05239f
+C102 a_12860_57242# BFB 0.16301f
+C103 a_13260_66520# a_13660_57242# 0.31452f
+C104 a_13260_66520# a_14060_66520# 0.15076f
+C105 a_13260_66520# BNB 0.13876f
+C106 a_13260_66520# BFB 0.4647f
+C107 a_13660_57242# a_14060_66520# 0.31452f
+C108 a_13660_57242# BNB 0.2859f
+C109 a_13660_57242# BFB 0.51042f
+C110 a_14060_66520# a_14940_62842# 0.06134f
+C111 a_14060_66520# VBN 0.05934f
+C112 a_14060_66520# BNB 0.26393f
+C113 a_14060_66520# EDT 0.05022f
+C114 a_14060_66520# CTL 0.05368f
+C115 a_14060_66520# BFB 0.30315f
+C116 a_15820_66520# a_14940_62842# 0.06134f
+C117 a_15820_66520# a_16220_57242# 0.31452f
+C118 a_15820_66520# a_16620_66520# 0.15076f
+C119 a_15820_66520# BFB 0.25083f
+C120 a_15820_66520# BSE 0.52804f
+C121 a_14940_62842# VBN 0.12904f
+C122 a_14940_62842# BNB 0.06351f
+C123 a_14940_62842# CTL 0.05521f
+C124 a_14940_62842# BFB 0.28205f
+C125 a_16220_57242# a_16620_66520# 0.31452f
+C126 a_16220_57242# a_17020_57242# 0.15076f
+C127 a_16220_57242# BFB 0.15412f
+C128 a_16220_57242# BSE 0.54558f
+C129 a_16620_66520# a_17020_57242# 0.31452f
+C130 a_16620_66520# a_17420_66520# 0.15076f
+C131 a_16620_66520# EDT 0.05018f
+C132 a_16620_66520# CTL 0.05252f
+C133 a_16620_66520# BSE 0.21583f
+C134 a_17020_57242# a_17420_66520# 0.31452f
+C135 a_17020_57242# EDT 0.05018f
+C136 a_17020_57242# CTL 0.05239f
+C137 a_17020_57242# BSE 0.11113f
+C138 a_17420_66520# a_18300_66520# 0.10696f
+C139 a_17420_66520# EDT 0.05022f
+C140 a_17420_66520# CTL 0.05244f
+C141 a_17420_66520# BSE 0.14509f
+C142 a_18300_66520# a_18700_57242# 0.31452f
+C143 a_18300_66520# a_19100_66520# 0.15076f
+C144 a_18300_66520# EDT 0.05022f
+C145 a_18300_66520# CTL 0.05244f
+C146 a_18300_66520# BSE 0.19438f
+C147 a_18700_57242# a_19100_66520# 0.31452f
+C148 a_18700_57242# a_19500_57242# 0.15076f
+C149 a_18700_57242# EDT 0.05018f
+C150 a_18700_57242# CTL 0.05239f
+C151 a_18700_57242# BSE 0.1603f
+C152 a_19100_66520# a_19500_57242# 0.31452f
+C153 a_19100_66520# a_19900_66520# 0.15076f
+C154 a_19100_66520# EDT 0.05018f
+C155 a_19100_66520# CTL 0.05239f
+C156 a_19500_57242# a_19900_66520# 0.31452f
+C157 a_19500_57242# EDT 0.05018f
+C158 a_19500_57242# CTL 0.05239f
+C159 a_19900_66520# VDD 0.10033f
+C160 a_19900_66520# EDT 0.05022f
+C161 a_19900_66520# CTL 0.05244f
+C162 a_21180_57242# a_21580_66886# 0.3255f
+C163 a_21180_57242# VDD 0.16127f
+C164 a_21180_57242# VBP 0.24122f
+C165 a_21180_57242# CMX 0.05301f
+C166 a_21180_57242# EDT 0.05018f
+C167 a_21180_57242# CTL 0.05239f
+C168 a_21580_66886# VBP 0.39058f
+C169 a_21580_66886# CMX 0.07078f
+C170 a_21580_66886# EDT 0.05015f
+C171 VDD lv_phi1 1.35214f
+C172 VDD lv_phi1b 0.51558f
+C173 VDD H_PHI1 2.79793f
+C174 VDD N_PHI1 5.2645f
+C175 VDD H_PHI1B 1.88168f
+C176 VDD N_PHI1B 5.427f
+C177 VDD lv_phit 0.41873f
+C178 VDD lv_phitb 0.49763f
+C179 VDD H_PHIT 1.8532f
+C180 VDD N_PHIT 5.35004f
+C181 VDD H_PHITB 2.04983f
+C182 VDD N_PHITB 5.29051f
+C183 VDD lv_phi2 1.15751f
+C184 VDD lv_phi2b 0.6052f
+C185 VDD H_PHI2 1.92679f
+C186 VDD N_PHI2 5.39359f
+C187 VDD H_PHI2B 2.45368f
+C188 VDD N_PHI2B 6.0881f
+C189 VDD lv_cm_sample 0.42985f
+C190 VDD lv_cm_sampleb 0.24614f
+C191 VDD H_CMSB 2.02933f
+C192 VDD H_CMS 2.23035f
+C193 VDD N_CLKA 1.99798f
+C194 VDD lv_trim0 0.21899f
+C195 VDD lv_trimb0 0.13278f
+C196 VDD lv_trim1 0.282f
+C197 VDD lv_trimb1 0.13185f
+C198 VDD lv_trim2 0.13319f
+C199 VDD lv_trimb2 0.17617f
+C200 VDD lv_trim3 0.2543f
+C201 VDD lv_trimb3 1.72901f
+C202 VDD lv_trim4 0.28851f
+C203 VDD lv_trimb4 0.23191f
+C204 VDD lv_trim5 0.23684f
+C205 VDD lv_trimb5 0.13278f
+C206 VDD lv_trim6 0.13278f
+C207 VDD lv_trimb6 0.27964f
+C208 VDD lv_trim7 0.21604f
+C209 VDD lv_trimb7 2.19312f
+C210 VDD PHI1 5.11861f
+C211 VDD PHI1B 11.1721f
+C212 VDD PHIT 4.15573f
+C213 VDD PHITB 6.26352f
+C214 VDD PHI2 6.04374f
+C215 VDD PHI2B 5.89665f
+C216 VDD CMS 1.57443f
+C217 VDD CMSB 1.44982f
+C218 VDD CLKA 2.86379f
+C219 VDD TRIMB0 4.18346f
+C220 VDD TRIM0 3.09056f
+C221 VDD TRIMB1 2.57871f
+C222 VDD TRIM1 2.21354f
+C223 VDD TRIMB2 2.27297f
+C224 VDD TRIM2 2.74522f
+C225 VDD TRIMB3 1.79399f
+C226 VDD TRIM3 2.04832f
+C227 VDD TRIMB4 2.23774f
+C228 VDD TRIM4 1.88205f
+C229 VDD TRIMB5 1.8405f
+C230 VDD TRIM5 1.86953f
+C231 VDD TRIMB6 2.39209f
+C232 VDD TRIM6 2.23599f
+C233 VDD TRIMB7 2.01427f
+C234 VDD TRIM7 2.52687f
+C235 VDD BIAS 20.4462f
+C236 VDD OUTP 5.92628f
+C237 VDD VBN 3.52444f
+C238 VDD SUMP 2.80126f
+C239 VDD SUMN 2.68701f
+C240 VDD D1 0.27747f
+C241 VDD D2 0.41692f
+C242 VDD VREF 22.7403f
+C243 VDD OUTN 13.4123f
+C244 VDD SENSP 1.02544f
+C245 VDD RXP 1.89158f
+C246 VDD TXP 23.9177f
+C247 VDD FP 3.60338f
+C248 VDD XP 0.09965f
+C249 VDD TAIL 0.48588f
+C250 VDD PB 6.11441f
+C251 VDD PC 18.6945f
+C252 VDD D3 3.68374f
+C253 VDD FR 1.60694f
+C254 VDD FN 1.96248f
+C255 VDD RXN 1.62637f
+C256 VDD TXN 25.3881f
+C257 VDD SENSN 1.12276f
+C258 VDD VBP 18.86174f
+C259 VDD ETAIL 0.85745f
+C260 VDD YP 1.71139f
+C261 VDD YN 1.79882f
+C262 VDD SENSE 4.57197f
+C263 VDD BNB 3.55135f
+C264 VDD INB 4.58822f
+C265 VDD IDRV 4.44471f
+C266 VDD HOLD 12.363f
+C267 VDD RDLB 4.57787f
+C268 VDD CMX 1.92443f
+C269 VDD EDT 4.19865f
+C270 VDD RDLA 5.49815f
+C271 VDD RAW 3.40321f
+C272 VDD POLE 0.34107f
+C273 VDD CTL 3.53199f
+C274 VDD BFB 2.30344f
+C275 VDD BSE 1.64677f
+C276 VDD BGT 2.48189f
+C277 VDD BNP 1.02327f
+C278 VDD BUt 0.05285f
+C279 VDD BUl 2.68425f
+C280 VDD BUg 22.8945f
+C281 VDD BWt 0.05942f
+C282 VDD BWl 2.22717f
+C283 VDD BWg 25.0081f
+C284 VDD BPR 17.4031f
+C285 VDD ITP 0.13494f
+C286 VDD IMP 5.49963f
+C287 VDD ICUR 0.87182f
+C288 VDD ITN 0.06459f
+C289 VDD IMN 5.05597f
+C290 VDD ACC 0.10615p
+C291 VDD BL 3.67067f
+C292 VDD BG 13.6749f
+C293 VDD TXBB 2.87962f
+C294 VDD TXAA 2.14763f
+C295 VDD VL 5.85589f
+C296 VDD VG 14.7063f
+C297 VDD RDLY 2.00088f
+C298 VDD RCKB 1.39368f
+C299 VDD RDLI 1.84546f
+C300 VDD LOB 4.41124f
+C301 VDD HIB 3.88594f
+C302 VDD LO 2.41184f
+C303 VDD HI 3.49793f
+C304 VDD RNB 4.50013f
+C305 VDD MID 4.62914f
+C306 VDD MG 0.26573p
+C307 VDD SG7 89.6669f
+C308 VDD SG6 43.6136f
+C309 VDD SG5 22.4683f
+C310 VDD SG4 11.4865f
+C311 VDD SG3 7.13844f
+C312 VDD SG2 3.61304f
+C313 VDD SG1 3.93235f
+C314 VDD SG0 3.03742f
+C315 VDD QA 6.30085f
+C316 VDD QB 4.86155f
+C317 VDD CT 4.42305f
+C318 VDD CB 32.4233f
+C319 VDD VT 0.06251f
+C320 VDD trim_in7 1.26119f
+C321 lv_phi1 lv_phi1b 0.42455f
+C322 lv_phi1 H_PHI1 0.0647f
+C323 lv_phi1 H_PHI1B 0.29087f
+C324 lv_phi1 lv_phitb 1.491f
+C325 lv_phi1 lv_phi2 39.2609f
+C326 lv_phi1 lv_trim1 0.17438f
+C327 lv_phi1 lv_trimb1 1.22791f
+C328 lv_phi1 lv_trim2 0.12281f
+C329 lv_phi1 lv_trimb3 0.15849f
+C330 lv_phi1 lv_trim5 0.06504f
+C331 lv_phi1 lv_trimb7 5.71062f
+C332 lv_phi1 CMS 2.65237f
+C333 lv_phi1 TRIMB1 0.06359f
+C334 lv_phi1 TRIMB2 0.37869f
+C335 lv_phi1 TRIMB3 0.06205f
+C336 lv_phi1 TRIMB5 0.12187f
+C337 lv_phi1 TRIMB6 0.14708f
+C338 lv_phi1 TXN 16.8265f
+C339 lv_phi1b H_PHI1 0.55394f
+C340 lv_phi1b lv_phit 14.9246f
+C341 lv_phi1b lv_phitb 6.10887f
+C342 lv_phi1b lv_phi2b 0.05547f
+C343 lv_phi1b lv_cm_sampleb 0.07404f
+C344 lv_phi1b lv_trim0 0.05362f
+C345 lv_phi1b lv_trimb0 0.05271f
+C346 lv_phi1b lv_trim1 0.05159f
+C347 lv_phi1b lv_trimb1 0.31198f
+C348 lv_phi1b lv_trim2 0.05269f
+C349 lv_phi1b lv_trim4 0.05387f
+C350 lv_phi1b lv_trimb4 0.05222f
+C351 lv_phi1b lv_trim5 0.08229f
+C352 lv_phi1b lv_trimb5 0.05246f
+C353 lv_phi1b lv_trim6 0.47609f
+C354 lv_phi1b lv_trimb6 0.96793f
+C355 lv_phi1b SUMN 0.19359f
+C356 lv_phi1b OUTN 0.17651f
+C357 lv_phi1b RXN 0.21006f
+C358 lv_phi1b TXN 0.18515f
+C359 H_PHI1 N_PHI1 2.88248f
+C360 H_PHI1 H_PHI1B 0.6248f
+C361 H_PHI1 lv_phit 0.40545f
+C362 H_PHI1 lv_phi2b 0.19224f
+C363 H_PHI1 lv_cm_sample 0.05319f
+C364 H_PHI1 lv_cm_sampleb 0.14164f
+C365 H_PHI1 H_CMSB 0.22957f
+C366 H_PHI1 H_CMS 0.12028f
+C367 H_PHI1 N_CLKA 0.67186f
+C368 H_PHI1 lv_trim0 0.09343f
+C369 H_PHI1 PHI1 0.08949f
+C370 H_PHI1 PHIT 0.07079f
+C371 H_PHI1 PHI2 0.39905f
+C372 H_PHI1 CMS 0.10687f
+C373 H_PHI1 CMSB 0.38433f
+C374 H_PHI1 CLKA 0.08714f
+C375 H_PHI1 TRIMB0 1.21103f
+C376 H_PHI1 TRIM0 0.06693f
+C377 H_PHI1 TRIMB1 0.75267f
+C378 H_PHI1 TRIM1 0.99491f
+C379 H_PHI1 OUTP 0.62187f
+C380 H_PHI1 SUMP 0.49558f
+C381 H_PHI1 OUTN 0.09071f
+C382 H_PHI1 PC 0.42031f
+C383 N_PHI1 H_PHI1B 0.34542f
+C384 N_PHI1 N_PHI1B 0.1101f
+C385 N_PHI1 PHI1 2.40338f
+C386 N_PHI1 PHIT 0.11493f
+C387 N_PHI1 OUTP 0.20277f
+C388 N_PHI1 SUMP 0.24378f
+C389 N_PHI1 PC 0.07615f
+C390 H_PHI1B N_PHI1B 0.81214f
+C391 H_PHI1B PHI1 1.06862f
+C392 H_PHI1B PHIT 0.09231f
+C393 H_PHI1B PHI2 0.07583f
+C394 H_PHI1B OUTP 0.07735f
+C395 H_PHI1B SUMP 0.38946f
+C396 H_PHI1B PC 0.3548f
+C397 N_PHI1B PHI1 1.19161f
+C398 N_PHI1B PHI1B 2.49483f
+C399 N_PHI1B PHIT 0.10963f
+C400 N_PHI1B PHI2 0.06018f
+C401 N_PHI1B PHI2B 0.10248f
+C402 N_PHI1B BIAS 0.0794f
+C403 N_PHI1B SUMP 0.14396f
+C404 N_PHI1B PC 0.07421f
+C405 lv_phit lv_phitb 0.91213f
+C406 lv_phit H_PHITB 0.16963f
+C407 lv_phit lv_phi2b 0.05178f
+C408 lv_phit lv_cm_sample 44.2152f
+C409 lv_phit lv_trim5 0.07377f
+C410 lv_phit lv_trim6 0.44063f
+C411 lv_phit lv_trimb6 0.07722f
+C412 lv_phit SUMN 0.2457f
+C413 lv_phit OUTN 0.22347f
+C414 lv_phit RXN 0.25754f
+C415 lv_phit TXN 0.23149f
+C416 lv_phitb H_PHIT 0.28558f
+C417 lv_phitb lv_phi2 16.3947f
+C418 lv_phitb lv_phi2b 0.05443f
+C419 lv_phitb lv_cm_sample 0.05124f
+C420 lv_phitb lv_cm_sampleb 0.05217f
+C421 lv_phitb lv_trim0 0.05274f
+C422 lv_phitb lv_trimb0 0.05185f
+C423 lv_phitb lv_trim2 0.05024f
+C424 lv_phitb lv_trim3 0.05381f
+C425 lv_phitb lv_trim4 0.0556f
+C426 lv_phitb lv_trimb4 0.05267f
+C427 lv_phitb lv_trim5 0.18399f
+C428 lv_phitb lv_trimb5 0.05158f
+C429 lv_phitb lv_trimb6 0.39129f
+C430 lv_phitb lv_trim7 0.16625f
+C431 lv_phitb TRIMB2 0.14534f
+C432 lv_phitb SUMN 0.05633f
+C433 lv_phitb OUTN 0.05649f
+C434 lv_phitb PC 1.15524f
+C435 lv_phitb RXN 3.01653f
+C436 lv_phitb TXN 0.06341f
+C437 H_PHIT N_PHIT 1.64482f
+C438 H_PHIT H_PHITB 0.79655f
+C439 H_PHIT PHI1B 0.0865f
+C440 H_PHIT PHIT 0.07707f
+C441 H_PHIT PHITB 0.11288f
+C442 H_PHIT OUTP 0.14421f
+C443 H_PHIT PC 0.34976f
+C444 N_PHIT H_PHITB 0.34325f
+C445 N_PHIT PHI1 0.08166f
+C446 N_PHIT PHIT 2.51903f
+C447 N_PHIT PHI2B 0.08415f
+C448 N_PHIT BIAS 0.10469f
+C449 N_PHIT SUMP 0.46762f
+C450 N_PHIT PB 0.09744f
+C451 H_PHITB N_PHITB 0.88841f
+C452 H_PHITB PHI1 0.12514f
+C453 H_PHITB PHI1B 0.07223f
+C454 H_PHITB PHIT 1.64081f
+C455 H_PHITB PHI2 1.81032f
+C456 H_PHITB PHI2B 0.05865f
+C457 H_PHITB BIAS 0.19846f
+C458 H_PHITB PC 0.07892f
+C459 N_PHITB H_PHI2B 0.09739f
+C460 N_PHITB PHI1 0.0739f
+C461 N_PHITB PHITB 2.30765f
+C462 N_PHITB PHI2 0.06066f
+C463 N_PHITB BIAS 0.12831f
+C464 N_PHITB PB 0.06361f
+C465 N_PHITB PC 0.05601f
+C466 lv_phi2 lv_phi2b 0.16784f
+C467 lv_phi2 H_PHI2B 0.13782f
+C468 lv_phi2 lv_cm_sampleb 0.26315f
+C469 lv_phi2 lv_trim0 0.36141f
+C470 lv_phi2 lv_trim1 0.07597f
+C471 lv_phi2 lv_trimb1 1.35643f
+C472 lv_phi2 lv_trim5 0.05866f
+C473 lv_phi2 lv_trimb7 28.364f
+C474 lv_phi2 TXN 0.63111f
+C475 lv_phi2 SENSN 0.23704f
+C476 lv_phi2b H_PHI2 0.18541f
+C477 lv_phi2b H_PHI2B 0.05986f
+C478 lv_phi2b lv_trim0 0.28976f
+C479 lv_phi2b lv_trimb0 34.9192f
+C480 lv_phi2b lv_trimb1 0.08042f
+C481 lv_phi2b lv_trim2 0.55023f
+C482 lv_phi2b lv_trimb4 0.08536f
+C483 lv_phi2b lv_trimb5 0.39806f
+C484 lv_phi2b lv_trimb6 2.13359f
+C485 lv_phi2b OUTP 0.26f
+C486 lv_phi2b OUTN 1.5134f
+C487 lv_phi2b PC 0.07727f
+C488 lv_phi2b TXN 2.38275f
+C489 H_PHI2 N_PHI2 0.60162f
+C490 H_PHI2 H_PHI2B 1.11273f
+C491 H_PHI2 PHI1 0.05045f
+C492 H_PHI2 PHI2 0.11758f
+C493 H_PHI2 PHI2B 0.05219f
+C494 H_PHI2 BIAS 0.92638f
+C495 H_PHI2 PB 0.0593f
+C496 H_PHI2 PC 0.07018f
+C497 N_PHI2 H_PHI2B 1.58427f
+C498 N_PHI2 N_PHI2B 0.05394f
+C499 N_PHI2 PHI1 0.05852f
+C500 N_PHI2 PHITB 0.05248f
+C501 N_PHI2 PHI2 2.51792f
+C502 N_PHI2 PHI2B 0.1107f
+C503 N_PHI2 BIAS 0.11902f
+C504 N_PHI2 PB 0.06322f
+C505 N_PHI2 PC 0.13845f
+C506 H_PHI2B N_PHI2B 0.78964f
+C507 H_PHI2B PHI1 0.05594f
+C508 H_PHI2B PHITB 0.25167f
+C509 H_PHI2B PHI2 1.09793f
+C510 H_PHI2B PHI2B 0.44383f
+C511 H_PHI2B BIAS 0.29137f
+C512 H_PHI2B PB 0.09842f
+C513 H_PHI2B PC 0.15168f
+C514 N_PHI2B H_CMS 0.06225f
+C515 N_PHI2B PHI1 0.0779f
+C516 N_PHI2B PHITB 0.06209f
+C517 N_PHI2B PHI2 0.19938f
+C518 N_PHI2B PHI2B 2.93341f
+C519 N_PHI2B PB 0.15751f
+C520 N_PHI2B PC 0.06029f
+C521 lv_cm_sample lv_cm_sampleb 42.2568f
+C522 lv_cm_sample H_CMSB 0.18682f
+C523 lv_cm_sample lv_trimb2 0.42531f
+C524 lv_cm_sample lv_trimb7 0.2342f
+C525 lv_cm_sample SUMN 0.20413f
+C526 lv_cm_sample OUTN 1.65659f
+C527 lv_cm_sample PC 0.18367f
+C528 lv_cm_sample RXN 0.22115f
+C529 lv_cm_sample TXN 0.19663f
+C530 lv_cm_sampleb H_CMSB 0.07532f
+C531 lv_cm_sampleb H_CMS 0.17133f
+C532 lv_cm_sampleb lv_trim0 0.34222f
+C533 lv_cm_sampleb lv_trim1 0.09761f
+C534 lv_cm_sampleb lv_trimb1 0.33151f
+C535 lv_cm_sampleb lv_trim2 0.2638f
+C536 lv_cm_sampleb lv_trim5 0.70294f
+C537 lv_cm_sampleb lv_trim6 0.06074f
+C538 lv_cm_sampleb lv_trimb6 0.29062f
+C539 lv_cm_sampleb CMS 0.07347f
+C540 lv_cm_sampleb SUMN 0.71745f
+C541 lv_cm_sampleb OUTN 31.2193f
+C542 lv_cm_sampleb RXN 0.22866f
+C543 lv_cm_sampleb TXN 0.20693f
+C544 H_CMSB H_CMS 1.49242f
+C545 H_CMSB N_CLKA 0.14944f
+C546 H_CMSB PHI1 0.08843f
+C547 H_CMSB PHI2B 0.06231f
+C548 H_CMSB CMS 0.63623f
+C549 H_CMSB CMSB 0.10341f
+C550 H_CMSB CLKA 0.16956f
+C551 H_CMSB TRIMB0 0.08467f
+C552 H_CMSB VREF 0.05746f
+C553 H_CMSB PC 0.10136f
+C554 H_CMS N_CLKA 0.6456f
+C555 H_CMS PHI1 0.05673f
+C556 H_CMS PHITB 0.14002f
+C557 H_CMS PHI2B 0.2116f
+C558 H_CMS CMS 0.50123f
+C559 H_CMS CMSB 0.8098f
+C560 H_CMS CLKA 0.12977f
+C561 H_CMS TRIM0 0.07159f
+C562 H_CMS OUTP 0.06703f
+C563 H_CMS VREF 0.08437f
+C564 H_CMS PC 0.11007f
+C565 N_CLKA PHI1 0.05085f
+C566 N_CLKA CMSB 2.19002f
+C567 N_CLKA CLKA 0.61884f
+C568 N_CLKA TRIMB0 0.41444f
+C569 N_CLKA TRIM0 0.05086f
+C570 N_CLKA TRIM1 0.92008f
+C571 N_CLKA PC 0.09857f
+C572 lv_trim0 lv_trimb0 0.46026f
+C573 lv_trim0 lv_trim1 0.10771f
+C574 lv_trim0 lv_trimb1 0.08496f
+C575 lv_trim0 lv_trimb2 7.32533f
+C576 lv_trim0 lv_trim4 13.0173f
+C577 lv_trim0 lv_trimb5 0.05095f
+C578 lv_trim0 lv_trimb6 10.2251f
+C579 lv_trim0 lv_trim7 0.05481f
+C580 lv_trim0 TRIMB0 0.19615f
+C581 lv_trim0 OUTN 0.87011f
+C582 lv_trim0 PC 0.20306f
+C583 lv_trim0 TXN 1.49626f
+C584 lv_trimb0 lv_trim1 0.27005f
+C585 lv_trimb0 lv_trimb1 32.964f
+C586 lv_trimb0 lv_trim3 0.59323f
+C587 lv_trimb0 lv_trimb5 0.54173f
+C588 lv_trimb0 lv_trimb6 0.08143f
+C589 lv_trimb0 lv_trim7 0.79135f
+C590 lv_trimb0 TRIM0 0.17342f
+C591 lv_trimb0 OUTN 0.61648f
+C592 lv_trimb0 PC 0.26474f
+C593 lv_trimb0 TXN 0.97169f
+C594 lv_trim1 lv_trimb1 0.35762f
+C595 lv_trim1 lv_trim2 6.49467f
+C596 lv_trim1 lv_trimb2 0.2883f
+C597 lv_trim1 lv_trimb3 28.0925f
+C598 lv_trim1 lv_trim4 0.70133f
+C599 lv_trim1 lv_trimb4 5.59707f
+C600 lv_trim1 lv_trim5 0.10434f
+C601 lv_trim1 lv_trimb5 0.09419f
+C602 lv_trim1 lv_trim6 1.94f
+C603 lv_trim1 lv_trimb7 0.06887f
+C604 lv_trim1 TRIMB1 0.16562f
+C605 lv_trim1 TRIMB7 1.10022f
+C606 lv_trim1 SUMN 0.29987f
+C607 lv_trim1 OUTN 0.17861f
+C608 lv_trim1 PC 21.3745f
+C609 lv_trimb1 lv_trim2 0.40908f
+C610 lv_trimb1 lv_trim3 0.71631f
+C611 lv_trimb1 lv_trimb3 0.16265f
+C612 lv_trimb1 lv_trim4 0.05372f
+C613 lv_trimb1 lv_trimb5 30.1505f
+C614 lv_trimb1 lv_trim6 2.85417f
+C615 lv_trimb1 lv_trimb7 0.17199f
+C616 lv_trimb1 TRIM1 0.21679f
+C617 lv_trimb1 OUTN 0.56709f
+C618 lv_trimb1 TXN 0.99338f
+C619 lv_trim2 lv_trimb2 0.27272f
+C620 lv_trim2 lv_trim4 0.07119f
+C621 lv_trim2 lv_trimb4 1.51807f
+C622 lv_trim2 lv_trim5 26.8891f
+C623 lv_trim2 lv_trimb5 0.0705f
+C624 lv_trim2 lv_trim6 0.05428f
+C625 lv_trim2 lv_trim7 25.192f
+C626 lv_trim2 lv_trimb7 0.56636f
+C627 lv_trim2 TRIMB2 0.22025f
+C628 lv_trim2 SUMN 0.11122f
+C629 lv_trim2 OUTN 0.51315f
+C630 lv_trimb2 lv_trim3 0.97657f
+C631 lv_trimb2 lv_trimb3 0.23088f
+C632 lv_trimb2 lv_trim4 12.7151f
+C633 lv_trimb2 lv_trimb4 0.9442f
+C634 lv_trimb2 lv_trim6 29.4164f
+C635 lv_trimb2 lv_trimb6 0.21484f
+C636 lv_trimb2 lv_trimb7 1.36999f
+C637 lv_trimb2 TRIM2 0.17025f
+C638 lv_trimb2 OUTN 0.84459f
+C639 lv_trimb2 PC 0.69882f
+C640 lv_trimb2 TXN 1.17036f
+C641 lv_trim3 lv_trimb3 0.58167f
+C642 lv_trim3 lv_trim4 0.09779f
+C643 lv_trim3 lv_trim5 0.43067f
+C644 lv_trim3 lv_trimb5 30.5532f
+C645 lv_trim3 lv_trimb6 0.10348f
+C646 lv_trim3 TRIMB3 0.11526f
+C647 lv_trim3 SUMN 0.46491f
+C648 lv_trim3 OUTN 1.14335f
+C649 lv_trim3 PC 1.39836f
+C650 lv_trim3 TXN 3.08366f
+C651 lv_trimb3 lv_trim4 0.13736f
+C652 lv_trimb3 lv_trim5 0.08144f
+C653 lv_trimb3 lv_trimb5 0.21151f
+C654 lv_trimb3 lv_trim6 1.6079f
+C655 lv_trimb3 lv_trimb6 0.15038f
+C656 lv_trimb3 lv_trimb7 0.09619f
+C657 lv_trimb3 PHI1 0.05367f
+C658 lv_trimb3 PHIT 4.03133f
+C659 lv_trimb3 PHI2 3.37485f
+C660 lv_trimb3 TRIMB0 0.44608f
+C661 lv_trimb3 TRIMB1 0.17901f
+C662 lv_trimb3 TRIMB2 0.07931f
+C663 lv_trimb3 TRIMB3 0.08585f
+C664 lv_trimb3 TRIM3 0.54918f
+C665 lv_trimb3 TRIMB4 0.19021f
+C666 lv_trimb3 TRIMB6 1.3305f
+C667 lv_trimb3 PC 0.34013f
+C668 lv_trimb3 TXN 0.50648f
+C669 lv_trim4 lv_trimb4 0.44619f
+C670 lv_trim4 lv_trim5 0.7714f
+C671 lv_trim4 lv_trimb5 0.05827f
+C672 lv_trim4 lv_trim6 1.48464f
+C673 lv_trim4 lv_trim7 0.48029f
+C674 lv_trim4 TRIMB2 0.08448f
+C675 lv_trim4 TRIMB4 0.15845f
+C676 lv_trim4 OUTN 0.29329f
+C677 lv_trim4 PC 3.21523f
+C678 lv_trim4 RXN 2.68058f
+C679 lv_trim4 TXN 0.80801f
+C680 lv_trimb4 lv_trim5 0.26854f
+C681 lv_trimb4 lv_trimb5 0.22637f
+C682 lv_trimb4 lv_trim6 29.4723f
+C683 lv_trimb4 TRIM4 0.18631f
+C684 lv_trimb4 SUMN 0.09114f
+C685 lv_trimb4 OUTN 2.03416f
+C686 lv_trimb4 RXN 0.25124f
+C687 lv_trimb4 TXN 0.33328f
+C688 lv_trim5 lv_trimb5 0.29387f
+C689 lv_trim5 lv_trim6 0.12547f
+C690 lv_trim5 lv_trimb6 0.36757f
+C691 lv_trim5 lv_trim7 1.29531f
+C692 lv_trim5 lv_trimb7 0.07941f
+C693 lv_trim5 TRIMB2 0.0699f
+C694 lv_trim5 TRIMB3 4.31294f
+C695 lv_trim5 TRIMB5 0.19413f
+C696 lv_trim5 SUMN 0.1344f
+C697 lv_trim5 OUTN 1.78101f
+C698 lv_trim5 PC 0.28227f
+C699 lv_trim5 RXN 0.10672f
+C700 lv_trim5 TXN 0.3234f
+C701 lv_trim5 SENSN 0.20985f
+C702 lv_trimb5 lv_trim6 0.53341f
+C703 lv_trimb5 lv_trimb6 0.06875f
+C704 lv_trimb5 TRIMB2 0.07277f
+C705 lv_trimb5 TRIM5 0.17019f
+C706 lv_trimb5 OUTN 0.36655f
+C707 lv_trimb5 RXN 0.06985f
+C708 lv_trimb5 TXN 0.99405f
+C709 lv_trim6 lv_trimb6 1.80702f
+C710 lv_trim6 TRIMB2 0.07695f
+C711 lv_trim6 TRIMB6 0.2152f
+C712 lv_trim6 SUMN 0.06863f
+C713 lv_trim6 OUTN 0.16899f
+C714 lv_trim6 RXN 0.13227f
+C715 lv_trim6 TXN 0.5123f
+C716 lv_trimb6 lv_trimb7 0.15546f
+C717 lv_trimb6 TRIM6 0.13273f
+C718 lv_trimb6 OUTN 0.63981f
+C719 lv_trimb6 PC 0.54052f
+C720 lv_trimb6 TXN 2.67527f
+C721 lv_trim7 lv_trimb7 0.13577f
+C722 lv_trim7 TRIMB2 8.08429f
+C723 lv_trim7 TRIMB3 0.23073f
+C724 lv_trim7 TRIMB7 2.58993f
+C725 lv_trim7 PC 0.9442f
+C726 lv_trim7 RXN 0.86445f
+C727 lv_trimb7 TRIMB0 0.05333f
+C728 lv_trimb7 TRIMB2 0.66343f
+C729 lv_trimb7 TRIMB3 0.05661f
+C730 lv_trimb7 TRIMB4 0.11366f
+C731 lv_trimb7 TRIMB5 0.05616f
+C732 lv_trimb7 TRIMB6 0.05434f
+C733 lv_trimb7 TRIM7 0.16111f
+C734 PHI1 PHI1B 0.10231f
+C735 PHI1 PHIT 2.41948f
+C736 PHI1 PHITB 0.05053f
+C737 PHI1 PHI2 1.14322f
+C738 PHI1 CMSB 0.66466f
+C739 PHI1 TRIMB0 0.1374f
+C740 PHI1 TRIMB1 0.10796f
+C741 PHI1 TRIMB3 0.06196f
+C742 PHI1 TRIM3 0.06252f
+C743 PHI1 TRIMB4 0.08136f
+C744 PHI1 TRIM4 0.13102f
+C745 PHI1 TRIMB5 0.41785f
+C746 PHI1 TRIM5 0.34143f
+C747 PHI1 TRIMB6 0.05055f
+C748 PHI1 TRIM6 2.55601f
+C749 PHI1 TRIM7 0.38464f
+C750 PHI1 BIAS 0.19493f
+C751 PHI1 OUTP 0.23704f
+C752 PHI1 SUMP 1.31868f
+C753 PHI1 SUMN 1.00438f
+C754 PHI1 VREF 0.37755f
+C755 PHI1 OUTN 0.33173f
+C756 PHI1 SENSP 0.41271f
+C757 PHI1 RXP 1.0909f
+C758 PHI1 TXP 0.2159f
+C759 PHI1 PC 0.93112f
+C760 PHI1 FN 0.64351f
+C761 PHI1 RXN 0.63494f
+C762 PHI1 TXN 0.22173f
+C763 PHI1 SENSN 2.2239f
+C764 PHI1 IDRV 0.47412f
+C765 PHI1 HOLD 0.05977f
+C766 PHI1 BT 0.0982f
+C767 PHI1 ACC 0.14533f
+C768 PHI1B PHIT 0.07783f
+C769 PHI1B PHITB 5.58015f
+C770 PHI1B PHI2B 0.30748f
+C771 PHI1B CMSB 0.05454f
+C772 PHI1B TRIM1 0.16327f
+C773 PHI1B TRIM2 1.06153f
+C774 PHI1B TRIM3 0.09349f
+C775 PHI1B TRIM4 0.06454f
+C776 PHI1B TRIM5 0.07629f
+C777 PHI1B TRIM6 0.05157f
+C778 PHI1B TRIM7 0.08594f
+C779 PHI1B BIAS 0.69901f
+C780 PHI1B OUTP 2.08079f
+C781 PHI1B VBN 1.04526f
+C782 PHI1B SUMP 0.97381f
+C783 PHI1B SUMN 1.07433f
+C784 PHI1B VREF 3.24201f
+C785 PHI1B OUTN 0.46199f
+C786 PHI1B SENSP 0.38741f
+C787 PHI1B RXP 0.36858f
+C788 PHI1B TXP 0.44627f
+C789 PHI1B XP 0.41063f
+C790 PHI1B TAIL 1.54757f
+C791 PHI1B PB 0.06292f
+C792 PHI1B PC 1.47763f
+C793 PHI1B FR 0.16081f
+C794 PHI1B FN 4.5794f
+C795 PHI1B RXN 0.50277f
+C796 PHI1B TXN 0.37734f
+C797 PHI1B SENSN 0.63772f
+C798 PHI1B VBP 0.88764f
+C799 PHI1B INB 0.45535f
+C800 PHI1B IDRV 0.07015f
+C801 PHI1B HOLD 0.64571f
+C802 PHI1B BWg 0.05683f
+C803 PHI1B BT 0.08114f
+C804 PHI1B ACC 0.19021f
+C805 PHI1B BL 0.09685f
+C806 PHIT PHI2 4.23035f
+C807 PHIT PHI2B 0.05951f
+C808 PHIT TRIMB0 0.05112f
+C809 PHIT TRIMB5 0.32898f
+C810 PHIT TRIM5 0.41722f
+C811 PHIT TRIMB6 0.1651f
+C812 PHIT TRIM6 0.14622f
+C813 PHIT BIAS 2.68734f
+C814 PHIT OUTP 0.15891f
+C815 PHIT SUMP 3.27311f
+C816 PHIT SUMN 0.30322f
+C817 PHIT RXP 0.32566f
+C818 PHIT FP 0.06617f
+C819 PHIT PB 0.12466f
+C820 PHIT PC 3.67021f
+C821 PHIT FN 0.10008f
+C822 PHIT RXN 0.12095f
+C823 PHITB PHI2 0.07161f
+C824 PHITB PHI2B 0.51453f
+C825 PHITB CMSB 2.43663f
+C826 PHITB TRIM0 0.69382f
+C827 PHITB TRIM1 0.1827f
+C828 PHITB TRIM2 0.26887f
+C829 PHITB TRIM3 0.15076f
+C830 PHITB TRIM5 0.18424f
+C831 PHITB BIAS 0.43809f
+C832 PHITB OUTP 9.63717f
+C833 PHITB VBN 0.05604f
+C834 PHITB SUMP 0.38444f
+C835 PHITB SUMN 1.34836f
+C836 PHITB VREF 0.10841f
+C837 PHITB RXP 0.39696f
+C838 PHITB PB 0.28948f
+C839 PHITB PC 1.07717f
+C840 PHITB FN 0.0813f
+C841 PHITB RXN 0.27549f
+C842 PHITB SENSE 0.07026f
+C843 PHITB INB 0.16331f
+C844 PHITB BWg 0.05318f
+C845 PHI2 PHI2B 0.65061f
+C846 PHI2 TRIMB0 0.34351f
+C847 PHI2 TRIM0 0.05336f
+C848 PHI2 TRIM1 1.8639f
+C849 PHI2 TRIM4 0.07303f
+C850 PHI2 TRIM5 0.09468f
+C851 PHI2 TRIMB6 1.55152f
+C852 PHI2 TRIM6 1.58745f
+C853 PHI2 TRIMB7 0.10196f
+C854 PHI2 TRIM7 0.25103f
+C855 PHI2 BIAS 0.46437f
+C856 PHI2 OUTP 0.46475f
+C857 PHI2 SUMP 0.16337f
+C858 PHI2 VREF 0.08427f
+C859 PHI2 OUTN 0.26796f
+C860 PHI2 SENSP 0.22179f
+C861 PHI2 RXP 0.72521f
+C862 PHI2 TXP 0.77586f
+C863 PHI2 PC 0.35057f
+C864 PHI2 FN 0.05924f
+C865 PHI2 RXN 0.67231f
+C866 PHI2 TXN 0.28642f
+C867 PHI2 SENSN 0.78474f
+C868 PHI2 INB 0.09084f
+C869 PHI2 IDRV 0.43881f
+C870 PHI2 BGT 0.11181f
+C871 PHI2 BG 0.0815f
+C872 PHI2 TXBB 0.55964f
+C873 PHI2B CLKA 0.3173f
+C874 PHI2B TRIMB0 0.0638f
+C875 PHI2B TRIM0 0.6723f
+C876 PHI2B TRIMB1 0.24274f
+C877 PHI2B TRIM1 0.30819f
+C878 PHI2B TRIMB2 0.07115f
+C879 PHI2B TRIM2 0.16575f
+C880 PHI2B TRIM3 0.18857f
+C881 PHI2B TRIM5 1.23991f
+C882 PHI2B BIAS 0.37941f
+C883 PHI2B SUMP 0.26757f
+C884 PHI2B SUMN 0.18035f
+C885 PHI2B VREF 1.02557f
+C886 PHI2B SENSP 0.1102f
+C887 PHI2B RXP 1.90257f
+C888 PHI2B TXP 0.11491f
+C889 PHI2B PB 3.71101f
+C890 PHI2B PC 4.9181f
+C891 PHI2B FR 0.08273f
+C892 PHI2B FN 1.17488f
+C893 PHI2B TXN 0.12078f
+C894 PHI2B SENSN 0.16779f
+C895 PHI2B INB 0.35678f
+C896 PHI2B BWg 0.62885f
+C897 CMS CMSB 0.1947f
+C898 CMS CLKA 0.21791f
+C899 CMS TRIM0 0.59422f
+C900 CMS TRIMB1 0.05348f
+C901 CMS TRIM1 0.06326f
+C902 CMS TRIM2 0.22336f
+C903 CMS TRIM6 0.07837f
+C904 CMS TRIM7 0.20098f
+C905 CMS D1 0.08926f
+C906 CMS D2 0.09764f
+C907 CMS VREF 0.09944f
+C908 CMS PC 2.0283f
+C909 CMS FR 0.65791f
+C910 CMS ETAIL 0.14654f
+C911 CMS SENSE 0.7626f
+C912 CMS INB 0.93928f
+C913 CMS IDRV 0.92988f
+C914 CMS BWg 0.08964f
+C915 CMS ISP 0.09804f
+C916 CMS ITP 0.19673f
+C917 CMS ICUR 1.85777f
+C918 CMS ITN 0.36291f
+C919 CMS IMN 0.14944f
+C920 CMS ISN 1.75514f
+C921 CMS ACC 0.11141f
+C922 CMS VL 0.05371f
+C923 CMS RNB 0.08571f
+C924 CMSB TRIMB0 1.40329f
+C925 CMSB TRIM0 0.10846f
+C926 CMSB TRIMB1 0.07052f
+C927 CMSB TRIM1 0.35366f
+C928 CMSB TRIM2 0.06292f
+C929 CMSB TRIM3 0.08136f
+C930 CMSB TRIM4 4.91609f
+C931 CMSB TRIM5 0.5157f
+C932 CMSB TRIM6 1.18029f
+C933 CMSB TRIM7 0.26064f
+C934 CMSB SUMN 0.12378f
+C935 CMSB VREF 0.10085f
+C936 CMSB PC 2.46557f
+C937 CMSB IDRV 0.10158f
+C938 CMSB ICUR 0.71918f
+C939 CMSB ACC 0.18851f
+C940 CMSB VG 0.20994f
+C941 CLKA TRIMB0 0.14404f
+C942 CLKA TRIM0 6.89835f
+C943 CLKA BIAS 0.06014f
+C944 CLKA VREF 0.54939f
+C945 CLKA PC 0.24353f
+C946 CLKA VBP 0.07088f
+C947 CLKA RDLB 0.33369f
+C948 CLKA RDLA 2.53864f
+C949 CLKA BWg 0.0501f
+C950 CLKA BPR 0.2307f
+C951 CLKA IMP 0.33951f
+C952 CLKA VL 0.06347f
+C953 CLKA VG 0.26148f
+C954 CLKA RDLY 1.35365f
+C955 CLKA RCKB 16.1041f
+C956 CLKA RDLI 5.02804f
+C957 CLKA LOB 0.67678f
+C958 CLKA HIB 0.36491f
+C959 CLKA LO 0.12959f
+C960 CLKA HI 0.11701f
+C961 CLKA RNB 0.05918f
+C962 CLKA MID 0.10689f
+C963 CLKA SG5 0.55737f
+C964 CLKA SG4 0.32937f
+C965 CLKA SG2 0.05738f
+C966 CLKA QA 0.17771f
+C967 CLKA QB 1.15493f
+C968 CLKA CT 4.07599f
+C969 CLKA RST1 0.08827f
+C970 TRIMB0 TRIM0 0.63104f
+C971 TRIMB0 TRIMB1 0.85022f
+C972 TRIMB0 TRIM1 0.59863f
+C973 TRIMB0 TRIMB2 1.73314f
+C974 TRIMB0 TRIM2 0.11336f
+C975 TRIMB0 TRIMB3 0.10649f
+C976 TRIMB0 TRIM3 0.08059f
+C977 TRIMB0 TRIMB4 0.13188f
+C978 TRIMB0 TRIM4 0.1551f
+C979 TRIMB0 TRIMB5 0.05155f
+C980 TRIMB0 TRIMB6 6.14034f
+C981 TRIMB0 TRIM7 0.17048f
+C982 TRIMB0 PC 0.07678f
+C983 TRIMB0 TXN 0.09046f
+C984 TRIMB0 LOB 0.15868f
+C985 TRIMB0 HIB 0.11969f
+C986 TRIMB0 MG 0.11703f
+C987 TRIMB0 SG0 0.20138f
+C988 TRIMB0 QA 1.4151f
+C989 TRIM0 TRIMB1 0.1351f
+C990 TRIM0 TRIM1 2.23777f
+C991 TRIM0 TRIM2 1.86376f
+C992 TRIM0 TRIM3 5.79229f
+C993 TRIM0 TRIMB4 0.44253f
+C994 TRIM0 TRIM6 0.05368f
+C995 TRIM0 BIAS 0.08271f
+C996 TRIM0 VREF 0.08956f
+C997 TRIM0 PC 0.06354f
+C998 TRIM0 ETAIL 0.05646f
+C999 TRIM0 IDRV 0.54549f
+C1000 TRIM0 RAW 0.30818f
+C1001 TRIM0 BNP 0.62712f
+C1002 TRIM0 BPR 0.23449f
+C1003 TRIM0 ICUR 1.15284f
+C1004 TRIM0 BL 0.18344f
+C1005 TRIM0 BG 0.18842f
+C1006 TRIM0 VL 0.05526f
+C1007 TRIM0 VG 1.25128f
+C1008 TRIM0 RDLY 0.18547f
+C1009 TRIM0 LOB 0.31667f
+C1010 TRIM0 HIB 0.19728f
+C1011 TRIM0 HI 0.71393f
+C1012 TRIM0 MG 0.10813f
+C1013 TRIM0 SG2 0.05217f
+C1014 TRIM0 SG0 0.20722f
+C1015 TRIMB1 TRIM1 0.79402f
+C1016 TRIMB1 TRIMB2 9.8294f
+C1017 TRIMB1 TRIM2 0.08577f
+C1018 TRIMB1 TRIMB3 0.95301f
+C1019 TRIMB1 TRIM3 0.06354f
+C1020 TRIMB1 TRIMB4 0.7178f
+C1021 TRIMB1 TRIM4 2.46418f
+C1022 TRIMB1 TRIM5 2.57485f
+C1023 TRIMB1 TRIMB6 0.0748f
+C1024 TRIMB1 TRIM6 0.13257f
+C1025 TRIMB1 TRIM7 2.02618f
+C1026 TRIMB1 TXN 6.1835f
+C1027 TRIMB1 IDRV 0.91804f
+C1028 TRIMB1 LOB 0.06148f
+C1029 TRIMB1 HIB 0.41404f
+C1030 TRIMB1 MG 0.12947f
+C1031 TRIMB1 SG1 0.06018f
+C1032 TRIMB1 QA 0.39022f
+C1033 TRIM1 TRIMB2 0.05665f
+C1034 TRIM1 TRIM2 0.73797f
+C1035 TRIM1 TRIMB3 3.84696f
+C1036 TRIM1 TRIM3 14.6451f
+C1037 TRIM1 TRIMB4 1.30085f
+C1038 TRIM1 TRIM4 0.07952f
+C1039 TRIM1 TRIM5 1.01411f
+C1040 TRIM1 TRIM6 0.05505f
+C1041 TRIM1 TRIM7 0.05433f
+C1042 TRIM1 BIAS 0.22022f
+C1043 TRIM1 SUMN 0.63507f
+C1044 TRIM1 VREF 0.20779f
+C1045 TRIM1 PC 0.11504f
+C1046 TRIM1 D3 0.06216f
+C1047 TRIM1 FR 0.28656f
+C1048 TRIM1 INB 0.10078f
+C1049 TRIM1 IDRV 0.08469f
+C1050 TRIM1 HOLD 0.06819f
+C1051 TRIM1 EDT 0.05339f
+C1052 TRIM1 RAW 0.05561f
+C1053 TRIM1 BGT 0.49873f
+C1054 TRIM1 BWg 0.11707f
+C1055 TRIM1 BPR 0.08285f
+C1056 TRIM1 IMP 0.60553f
+C1057 TRIM1 ICUR 0.0656f
+C1058 TRIM1 BL 0.07315f
+C1059 TRIM1 VL 0.06625f
+C1060 TRIM1 VG 4.4023f
+C1061 TRIM1 LOB 2.59002f
+C1062 TRIM1 HIB 0.05221f
+C1063 TRIM1 MG 0.16329f
+C1064 TRIM1 SG1 0.15413f
+C1065 TRIM1 SG0 0.40193f
+C1066 TRIMB2 TRIM2 1.08012f
+C1067 TRIMB2 TRIMB3 1.14895f
+C1068 TRIMB2 TRIM3 0.0933f
+C1069 TRIMB2 TRIMB4 2.80566f
+C1070 TRIMB2 TRIM4 0.17197f
+C1071 TRIMB2 TRIMB5 0.17081f
+C1072 TRIMB2 TRIM5 0.34797f
+C1073 TRIMB2 TRIMB6 0.2669f
+C1074 TRIMB2 TRIM6 0.06881f
+C1075 TRIMB2 MG 0.11239f
+C1076 TRIMB2 SG2 0.22327f
+C1077 TRIMB2 SG0 0.17745f
+C1078 TRIMB2 QA 0.07889f
+C1079 TRIM2 TRIMB3 0.06654f
+C1080 TRIM2 TRIM3 4.0484f
+C1081 TRIM2 TRIM4 8.72757f
+C1082 TRIM2 TRIM5 0.09542f
+C1083 TRIM2 TRIMB6 2.08564f
+C1084 TRIM2 TRIM6 0.05626f
+C1085 TRIM2 TRIM7 0.05449f
+C1086 TRIM2 BIAS 0.12026f
+C1087 TRIM2 D2 0.06292f
+C1088 TRIM2 VREF 0.09663f
+C1089 TRIM2 PC 0.1624f
+C1090 TRIM2 D3 0.11634f
+C1091 TRIM2 FR 0.05401f
+C1092 TRIM2 FN 0.45632f
+C1093 TRIM2 INB 0.13781f
+C1094 TRIM2 IDRV 0.1182f
+C1095 TRIM2 EDT 0.05289f
+C1096 TRIM2 RAW 0.05126f
+C1097 TRIM2 BGT 0.06254f
+C1098 TRIM2 BNP 0.25535f
+C1099 TRIM2 BWl 0.28554f
+C1100 TRIM2 BWg 0.16684f
+C1101 TRIM2 ISP 1.12943f
+C1102 TRIM2 ITP 0.09369f
+C1103 TRIM2 IMP 0.24527f
+C1104 TRIM2 ICUR 0.12395f
+C1105 TRIM2 ITN 0.08523f
+C1106 TRIM2 IMN 0.05922f
+C1107 TRIM2 ISN 0.06212f
+C1108 TRIM2 BG 0.07539f
+C1109 TRIM2 TXAA 0.05481f
+C1110 TRIM2 VL 0.06109f
+C1111 TRIM2 VG 0.08526f
+C1112 TRIM2 LOB 9.48179f
+C1113 TRIM2 HIB 4.72199f
+C1114 TRIM2 RNB 0.24919f
+C1115 TRIM2 MID 0.05649f
+C1116 TRIM2 MG 0.06321f
+C1117 TRIM2 SG2 0.40335f
+C1118 TRIMB3 TRIM3 0.8074f
+C1119 TRIMB3 TRIMB4 6.09545f
+C1120 TRIMB3 TRIM4 0.51509f
+C1121 TRIMB3 TRIMB5 3.83078f
+C1122 TRIMB3 TRIM5 0.06684f
+C1123 TRIMB3 TRIMB6 0.104f
+C1124 TRIMB3 TRIM6 1.94288f
+C1125 TRIMB3 TRIMB7 0.48329f
+C1126 TRIMB3 MG 0.11409f
+C1127 TRIMB3 SG3 0.09694f
+C1128 TRIMB3 SG0 0.16064f
+C1129 TRIM3 TRIM4 5.67191f
+C1130 TRIM3 TRIM5 8.06382f
+C1131 TRIM3 TRIM6 0.05043f
+C1132 TRIM3 BIAS 0.10551f
+C1133 TRIM3 SUMN 0.05126f
+C1134 TRIM3 VREF 0.09208f
+C1135 TRIM3 OUTN 0.07314f
+C1136 TRIM3 PC 0.1171f
+C1137 TRIM3 FN 0.32309f
+C1138 TRIM3 INB 0.06982f
+C1139 TRIM3 IDRV 0.22243f
+C1140 TRIM3 EDT 0.12547f
+C1141 TRIM3 BWl 0.30485f
+C1142 TRIM3 BWg 0.05553f
+C1143 TRIM3 IMP 0.72274f
+C1144 TRIM3 ICUR 0.06664f
+C1145 TRIM3 TXBB 0.05562f
+C1146 TRIM3 TXAA 0.07472f
+C1147 TRIM3 VG 0.52588f
+C1148 TRIM3 RDLY 0.18366f
+C1149 TRIM3 LOB 0.0519f
+C1150 TRIM3 HI 0.15574f
+C1151 TRIM3 MG 0.1023f
+C1152 TRIM3 SG3 0.49047f
+C1153 TRIM3 SG2 0.57143f
+C1154 TRIMB4 TRIM4 0.65358f
+C1155 TRIMB4 TRIMB5 2.34008f
+C1156 TRIMB4 TRIM5 0.08238f
+C1157 TRIMB4 TRIMB6 0.61538f
+C1158 TRIMB4 TRIM6 0.07005f
+C1159 TRIMB4 TRIMB7 0.16522f
+C1160 TRIMB4 TRIM7 1.80475f
+C1161 TRIMB4 RXN 0.05951f
+C1162 TRIMB4 HIB 0.12831f
+C1163 TRIMB4 MG 0.11511f
+C1164 TRIMB4 SG4 0.17716f
+C1165 TRIMB4 SG0 0.20609f
+C1166 TRIM4 TRIMB5 0.15452f
+C1167 TRIM4 TRIM5 18.8035f
+C1168 TRIM4 TRIM6 0.25757f
+C1169 TRIM4 TRIMB7 0.31894f
+C1170 TRIM4 TRIM7 0.0876f
+C1171 TRIM4 BIAS 0.07471f
+C1172 TRIM4 VBN 0.35806f
+C1173 TRIM4 SUMN 0.05353f
+C1174 TRIM4 VREF 0.1992f
+C1175 TRIM4 INB 0.26301f
+C1176 TRIM4 IDRV 1.10722f
+C1177 TRIM4 HOLD 0.69143f
+C1178 TRIM4 EDT 0.1299f
+C1179 TRIM4 RAW 0.05063f
+C1180 TRIM4 BNP 0.18097f
+C1181 TRIM4 BWl 0.46132f
+C1182 TRIM4 BT 0.19607f
+C1183 TRIM4 ISP 0.11177f
+C1184 TRIM4 ITP 0.15617f
+C1185 TRIM4 ICUR 0.39292f
+C1186 TRIM4 ITN 0.15181f
+C1187 TRIM4 ISN 0.10361f
+C1188 TRIM4 ACC 0.87596f
+C1189 TRIM4 BL 0.18599f
+C1190 TRIM4 BG 0.05414f
+C1191 TRIM4 TXBB 0.13363f
+C1192 TRIM4 TXAA 0.09311f
+C1193 TRIM4 HIB 0.15662f
+C1194 TRIM4 MG 0.06637f
+C1195 TRIM4 SG4 0.31964f
+C1196 TRIM4 SG3 0.48001f
+C1197 TRIM4 QA 0.0524f
+C1198 TRIMB5 TRIM5 0.99321f
+C1199 TRIMB5 TRIMB6 3.21745f
+C1200 TRIMB5 TRIM6 0.11826f
+C1201 TRIMB5 TRIMB7 0.3555f
+C1202 TRIMB5 TRIM7 0.07923f
+C1203 TRIMB5 SUMN 0.06049f
+C1204 TRIMB5 OUTN 0.074f
+C1205 TRIMB5 PC 0.20646f
+C1206 TRIMB5 RXN 0.3632f
+C1207 TRIMB5 MG 0.10609f
+C1208 TRIMB5 SG5 0.28413f
+C1209 TRIMB5 SG0 3.18519f
+C1210 TRIM5 TRIMB6 0.05707f
+C1211 TRIM5 TRIM6 4.52736f
+C1212 TRIM5 TRIMB7 0.2452f
+C1213 TRIM5 TRIM7 0.05891f
+C1214 TRIM5 BIAS 0.0987f
+C1215 TRIM5 VBN 0.29634f
+C1216 TRIM5 SUMN 0.2578f
+C1217 TRIM5 VREF 0.1804f
+C1218 TRIM5 OUTN 0.09184f
+C1219 TRIM5 PC 0.0664f
+C1220 TRIM5 FN 0.07069f
+C1221 TRIM5 INB 0.1346f
+C1222 TRIM5 IDRV 0.09632f
+C1223 TRIM5 EDT 0.12528f
+C1224 TRIM5 BNP 0.16791f
+C1225 TRIM5 BUg 0.1971f
+C1226 TRIM5 BT 0.17048f
+C1227 TRIM5 ITP 0.15873f
+C1228 TRIM5 ICUR 0.08647f
+C1229 TRIM5 ITN 0.15846f
+C1230 TRIM5 ISN 0.07112f
+C1231 TRIM5 ACC 0.09525f
+C1232 TRIM5 BG 0.07714f
+C1233 TRIM5 LOB 2.59175f
+C1234 TRIM5 HIB 0.09859f
+C1235 TRIM5 HI 0.05146f
+C1236 TRIM5 MG 0.10467f
+C1237 TRIM5 SG5 0.4286f
+C1238 TRIM5 SG4 0.38499f
+C1239 TRIMB6 TRIM6 0.72271f
+C1240 TRIMB6 TRIMB7 0.43604f
+C1241 TRIMB6 TRIM7 0.08539f
+C1242 TRIMB6 SUMN 0.37715f
+C1243 TRIMB6 EDT 0.09212f
+C1244 TRIMB6 HIB 3.51138f
+C1245 TRIMB6 MG 0.12317f
+C1246 TRIMB6 SG6 0.09431f
+C1247 TRIM6 TRIMB7 0.34198f
+C1248 TRIM6 TRIM7 9.82891f
+C1249 TRIM6 BIAS 0.15678f
+C1250 TRIM6 VBN 0.09803f
+C1251 TRIM6 SUMN 0.35964f
+C1252 TRIM6 VREF 0.3197f
+C1253 TRIM6 OUTN 0.96141f
+C1254 TRIM6 TXN 0.08239f
+C1255 TRIM6 INB 0.38387f
+C1256 TRIM6 IDRV 0.43064f
+C1257 TRIM6 HOLD 2.31489f
+C1258 TRIM6 RAW 0.05044f
+C1259 TRIM6 BGT 0.05599f
+C1260 TRIM6 BNP 3.29136f
+C1261 TRIM6 BUg 0.36963f
+C1262 TRIM6 BG 0.13304f
+C1263 TRIM6 VL 0.5713f
+C1264 TRIM6 VG 0.0571f
+C1265 TRIM6 RNB 0.07313f
+C1266 TRIM6 MG 0.18962f
+C1267 TRIM6 SG6 0.15664f
+C1268 TRIM6 SG5 0.17098f
+C1269 TRIM6 SG0 0.06047f
+C1270 TRIM6 QA 0.05255f
+C1271 TRIMB7 TRIM7 0.90859f
+C1272 TRIMB7 SUMN 0.44649f
+C1273 TRIMB7 RXN 0.6357f
+C1274 TRIMB7 TXN 0.19986f
+C1275 TRIMB7 SENSN 0.08423f
+C1276 TRIMB7 IDRV 0.06637f
+C1277 TRIMB7 BGT 0.06963f
+C1278 TRIMB7 TXBB 0.11928f
+C1279 TRIMB7 HIB 0.1862f
+C1280 TRIMB7 MG 0.12015f
+C1281 TRIMB7 SG7 0.0716f
+C1282 TRIMB7 SG4 0.12419f
+C1283 TRIMB7 SG0 0.2133f
+C1284 TRIM7 BIAS 0.0927f
+C1285 TRIM7 SUMN 0.30889f
+C1286 TRIM7 VREF 2.15763f
+C1287 TRIM7 RXN 0.07972f
+C1288 TRIM7 TXN 0.19426f
+C1289 TRIM7 SENSN 0.13344f
+C1290 TRIM7 INB 0.45714f
+C1291 TRIM7 IDRV 3.10732f
+C1292 TRIM7 HOLD 0.17474f
+C1293 TRIM7 EDT 0.60167f
+C1294 TRIM7 RAW 0.28468f
+C1295 TRIM7 BGT 0.1656f
+C1296 TRIM7 BNP 0.43171f
+C1297 TRIM7 BUl 1.79963f
+C1298 TRIM7 BWg 0.05607f
+C1299 TRIM7 BPR 0.08448f
+C1300 TRIM7 BT 0.11273f
+C1301 TRIM7 ITP 0.09232f
+C1302 TRIM7 ICUR 0.07919f
+C1303 TRIM7 IMN 0.39692f
+C1304 TRIM7 ISN 0.34041f
+C1305 TRIM7 ACC 0.05927f
+C1306 TRIM7 BG 0.2247f
+C1307 TRIM7 VG 0.13967f
+C1308 TRIM7 RNB 1.61154f
+C1309 TRIM7 MID 0.05613f
+C1310 TRIM7 MG 0.24314f
+C1311 TRIM7 SG7 0.11918f
+C1312 TRIM7 SG5 0.05434f
+C1313 TRIM7 SG0 0.08424f
+C1314 TRIM7 QA 0.0517f
+C1315 TRIM7 CT 0.06376f
+C1316 BIAS OUTP 2.40861f
+C1317 BIAS VBN 0.1902f
+C1318 BIAS SUMP 1.08855f
+C1319 BIAS SUMN 7.91074f
+C1320 BIAS D1 0.0591f
+C1321 BIAS D2 0.06264f
+C1322 BIAS VREF 1.12597f
+C1323 BIAS OUTN 0.59549f
+C1324 BIAS SENSP 0.09849f
+C1325 BIAS RXP 0.05731f
+C1326 BIAS FP 0.79124f
+C1327 BIAS XP 0.16751f
+C1328 BIAS TAIL 2.5684f
+C1329 BIAS PB 0.74542f
+C1330 BIAS PC 0.45645f
+C1331 BIAS D3 0.07281f
+C1332 BIAS FR 0.60179f
+C1333 BIAS FN 2.25496f
+C1334 BIAS RXN 0.13142f
+C1335 BIAS SENSN 0.05514f
+C1336 BIAS VBP 0.11159f
+C1337 BIAS ETAIL 0.17234f
+C1338 BIAS SENSE 0.31218f
+C1339 BIAS IDRV 0.20321f
+C1340 BIAS HOLD 0.13311f
+C1341 BIAS EDT 0.17914f
+C1342 BIAS RDLA 0.21259f
+C1343 BIAS RAW 0.35212f
+C1344 BIAS CTL 2.49804f
+C1345 BIAS BGT 0.49705f
+C1346 BIAS BNP 0.09035f
+C1347 BIAS BWg 0.05859f
+C1348 BIAS BPR 0.1165f
+C1349 BIAS ACC 0.11483f
+C1350 BIAS VG 0.13929f
+C1351 BIAS RCKB 0.07675f
+C1352 BIAS HIB 1.53226f
+C1353 BIAS LO 0.88121f
+C1354 BIAS HI 0.55004f
+C1355 BIAS MID 0.46552f
+C1356 BIAS MG 15.7848f
+C1357 BIAS SG7 16.8154f
+C1358 BIAS SG6 11.6738f
+C1359 BIAS SG5 4.00435f
+C1360 BIAS SG4 6.83234f
+C1361 BIAS SG3 4.25766f
+C1362 BIAS SG2 0.56022f
+C1363 BIAS SG1 3.01569f
+C1364 BIAS SG0 0.44871f
+C1365 BIAS QA 0.43349f
+C1366 BIAS QB 0.15834f
+C1367 BIAS CT 0.12293f
+C1368 BIAS CB 2.93838f
+C1369 BIAS VT 0.05174f
+C1370 OUTP VBN 2.15409f
+C1371 OUTP SUMP 15.1369f
+C1372 OUTP SUMN 0.79217f
+C1373 OUTP D1 0.31276f
+C1374 OUTP VREF 0.32282f
+C1375 OUTP OUTN 2.16573f
+C1376 OUTP SENSP 3.392f
+C1377 OUTP RXP 4.28919f
+C1378 OUTP TXP 1.89547f
+C1379 OUTP FP 0.91782f
+C1380 OUTP XP 1.33785f
+C1381 OUTP XN 0.28738f
+C1382 OUTP TAIL 0.20996f
+C1383 OUTP PB 0.33245f
+C1384 OUTP PC 14.2792f
+C1385 OUTP FN 1.3986f
+C1386 OUTP VBP 1.70406f
+C1387 OUTP ETAIL 0.36625f
+C1388 OUTP YP 1.0534f
+C1389 OUTP YN 0.23226f
+C1390 OUTP SENSE 0.38161f
+C1391 OUTP INB 0.25368f
+C1392 OUTP CMX 0.462f
+C1393 OUTP BGT 0.81878f
+C1394 OUTP BUg 0.15753f
+C1395 OUTP BWg 0.18571f
+C1396 OUTP BPR 0.08103f
+C1397 OUTP VG 0.05589f
+C1398 VBN SUMP 4.39742f
+C1399 VBN SUMN 0.88803f
+C1400 VBN VREF 0.7657f
+C1401 VBN OUTN 1.4752f
+C1402 VBN SENSP 0.19411f
+C1403 VBN RXP 0.88085f
+C1404 VBN TXP 5.51317f
+C1405 VBN FP 0.06987f
+C1406 VBN XP 1.48715f
+C1407 VBN XN 0.99045f
+C1408 VBN TAIL 0.13251f
+C1409 VBN PB 0.38531f
+C1410 VBN PC 0.22744f
+C1411 VBN FN 1.21197f
+C1412 VBN VBP 1.92919f
+C1413 VBN ETAIL 0.43979f
+C1414 VBN YP 0.2181f
+C1415 VBN SENSE 0.69936f
+C1416 VBN BNB 3.16172f
+C1417 VBN INB 0.18458f
+C1418 VBN CMX 0.28337f
+C1419 VBN RDLA 0.05788f
+C1420 VBN CTL 1.97284f
+C1421 VBN BFB 0.81129f
+C1422 VBN BSE 0.06229f
+C1423 VBN BGT 0.06251f
+C1424 VBN BNP 0.4614f
+C1425 VBN BUg 6.22191f
+C1426 VBN BWl 0.18299f
+C1427 VBN BWg 4.76031f
+C1428 VBN LOB 0.05352f
+C1429 VBN QA 2.60822f
+C1430 SUMP SUMN 1.51597f
+C1431 SUMP VREF 0.3142f
+C1432 SUMP OUTN 0.76107f
+C1433 SUMP SENSP 0.72011f
+C1434 SUMP RXP 5.94371f
+C1435 SUMP TXP 5.95551f
+C1436 SUMP FP 0.56491f
+C1437 SUMP XP 2.23442f
+C1438 SUMP XN 0.10747f
+C1439 SUMP TAIL 1.03146f
+C1440 SUMP PB 0.49441f
+C1441 SUMP PC 0.26599f
+C1442 SUMP FN 0.08586f
+C1443 SUMP VBP 3.43813f
+C1444 SUMP ETAIL 5.38334f
+C1445 SUMP YP 0.30494f
+C1446 SUMP YN 0.52312f
+C1447 SUMP SENSE 1.35003f
+C1448 SUMP INB 0.12668f
+C1449 SUMP CMX 31.6974f
+C1450 SUMP BUg 0.32869f
+C1451 SUMP BWg 0.08553f
+C1452 SUMP ITP 0.40386f
+C1453 SUMP ICUR 0.36186f
+C1454 SUMP VG 0.0909f
+C1455 SUMP RNB 0.08208f
+C1456 SUMN D1 0.17566f
+C1457 SUMN D2 0.1094f
+C1458 SUMN VREF 1.47319f
+C1459 SUMN OUTN 17.6313f
+C1460 SUMN XN 1.04308f
+C1461 SUMN TAIL 0.74528f
+C1462 SUMN PB 0.14013f
+C1463 SUMN PC 1.25027f
+C1464 SUMN FR 0.07314f
+C1465 SUMN FN 1.66612f
+C1466 SUMN RXN 5.77684f
+C1467 SUMN TXN 4.84577f
+C1468 SUMN SENSN 0.91366f
+C1469 SUMN VBP 0.31198f
+C1470 SUMN ETAIL 0.33398f
+C1471 SUMN YP 0.4176f
+C1472 SUMN SENSE 0.08673f
+C1473 SUMN INB 0.44914f
+C1474 SUMN CMX 31.5875f
+C1475 SUMN BGT 3.04077f
+C1476 SUMN BWg 0.71371f
+C1477 SUMN ITP 0.05594f
+C1478 SUMN ICUR 0.4606f
+C1479 SUMN ITN 0.28354f
+C1480 SUMN VG 0.08567f
+C1481 D1 D2 0.18627f
+C1482 D1 VREF 0.10716f
+C1483 D1 PC 0.61776f
+C1484 D1 ETAIL 0.75064f
+C1485 D1 SENSE 0.90061f
+C1486 D1 BGT 0.05603f
+C1487 D2 VREF 0.08956f
+C1488 D2 PC 0.16264f
+C1489 D2 D3 0.82063f
+C1490 D2 FR 0.4362f
+C1491 D2 ETAIL 0.06603f
+C1492 D2 SENSE 0.1795f
+C1493 D2 INB 0.06468f
+C1494 VREF OUTN 4.32361f
+C1495 VREF SENSP 0.48646f
+C1496 VREF RXP 0.79778f
+C1497 VREF TXP 0.14678f
+C1498 VREF XP 0.05314f
+C1499 VREF TAIL 0.05904f
+C1500 VREF PB 0.07501f
+C1501 VREF PC 0.31794f
+C1502 VREF FR 2.85662f
+C1503 VREF FN 0.17918f
+C1504 VREF RXN 0.84392f
+C1505 VREF TXN 0.21842f
+C1506 VREF SENSN 0.74885f
+C1507 VREF VBP 1.21538f
+C1508 VREF ETAIL 0.0845f
+C1509 VREF SENSE 0.51511f
+C1510 VREF BNB 0.49692f
+C1511 VREF INB 0.10792f
+C1512 VREF IDRV 2.88933f
+C1513 VREF HOLD 0.40995f
+C1514 VREF RDLB 0.09592f
+C1515 VREF RDLA 0.0662f
+C1516 VREF RAW 0.06944f
+C1517 VREF BSE 0.71741f
+C1518 VREF BGT 2.29283f
+C1519 VREF BUt 0.36027f
+C1520 VREF BUl 0.18686f
+C1521 VREF BUg 0.71266f
+C1522 VREF BWt 0.34922f
+C1523 VREF BWg 4.57042f
+C1524 VREF ITP 0.59066f
+C1525 VREF IMP 0.40774f
+C1526 VREF ICUR 0.16874f
+C1527 VREF ITN 0.34342f
+C1528 VREF IMN 0.35013f
+C1529 VREF ACC 0.97203f
+C1530 VREF BG 0.16901f
+C1531 VREF VL 0.74147f
+C1532 VREF VG 9.48316f
+C1533 VREF RDLY 0.21124f
+C1534 VREF RDLI 0.06149f
+C1535 VREF LOB 0.08686f
+C1536 VREF HIB 0.14694f
+C1537 VREF LO 0.18716f
+C1538 VREF HI 0.10748f
+C1539 VREF RNB 4.13909f
+C1540 VREF MID 0.3126f
+C1541 VREF MG 0.50407f
+C1542 VREF SG7 0.10589f
+C1543 VREF SG5 0.09013f
+C1544 VREF SG4 0.34655f
+C1545 VREF SG3 0.10678f
+C1546 VREF SG2 0.08153f
+C1547 VREF SG0 0.1511f
+C1548 VREF QA 0.1939f
+C1549 VREF CT 2.5465f
+C1550 VREF CB 0.20853f
+C1551 VREF VT 0.44229f
+C1552 OUTN XP 0.60358f
+C1553 OUTN XN 1.31335f
+C1554 OUTN TAIL 0.14301f
+C1555 OUTN PB 0.0801f
+C1556 OUTN PC 13.5954f
+C1557 OUTN D3 0.15693f
+C1558 OUTN FN 3.66759f
+C1559 OUTN RXN 5.51779f
+C1560 OUTN TXN 3.09684f
+C1561 OUTN SENSN 15.4664f
+C1562 OUTN VBP 1.74455f
+C1563 OUTN ETAIL 0.07258f
+C1564 OUTN YP 0.42036f
+C1565 OUTN YN 1.05639f
+C1566 OUTN SENSE 5.11283f
+C1567 OUTN INB 1.27979f
+C1568 OUTN CMX 0.37001f
+C1569 OUTN BGT 0.16293f
+C1570 OUTN BWg 0.13741f
+C1571 OUTN VL 0.1403f
+C1572 SENSP RXP 0.69972f
+C1573 SENSP TXP 2.62347f
+C1574 SENSP FP 0.09127f
+C1575 SENSP FN 0.06819f
+C1576 SENSP SENSE 0.45268f
+C1577 SENSP INB 0.05167f
+C1578 SENSP CMX 4.13634f
+C1579 SENSP BUg 0.08751f
+C1580 SENSP BWg 1.31647f
+C1581 RXP TXP 28.7599f
+C1582 RXP FP 0.93145f
+C1583 RXP PC 9.03122f
+C1584 RXP FN 0.12136f
+C1585 RXP CMX 0.12454f
+C1586 RXP BUg 0.18523f
+C1587 TXP FP 1.63469f
+C1588 TXP PC 9.76358f
+C1589 TXP VBP 0.10453f
+C1590 TXP SENSE 0.05028f
+C1591 TXP INB 0.31072f
+C1592 TXP CMX 2.36618f
+C1593 TXP BUg 2.01692f
+C1594 TXP VG 0.09667f
+C1595 FP PC 1.08647f
+C1596 FP FN 1.86354f
+C1597 FP SENSE 0.21787f
+C1598 FP INB 3.19871f
+C1599 FP RDLB 0.09468f
+C1600 FP EDT 0.21421f
+C1601 FP RAW 0.23292f
+C1602 FP POLE 0.08893f
+C1603 FP BUg 1.23286f
+C1604 XP XN 1.24989f
+C1605 XP TAIL 0.9749f
+C1606 XP PB 0.23133f
+C1607 XP PC 0.06125f
+C1608 XP FN 0.09141f
+C1609 XP ETAIL 0.10941f
+C1610 XP SENSE 2.39786f
+C1611 XP BGT 0.07327f
+C1612 XN TAIL 1.89459f
+C1613 XN PB 0.40446f
+C1614 XN FN 0.12796f
+C1615 XN ETAIL 0.15779f
+C1616 XN SENSE 0.83107f
+C1617 XN BGT 0.05879f
+C1618 TAIL PB 0.07341f
+C1619 TAIL FN 0.27985f
+C1620 TAIL ETAIL 0.16768f
+C1621 TAIL SENSE 0.10176f
+C1622 PB PC 0.88648f
+C1623 PB FN 0.58437f
+C1624 PB VBP 0.18217f
+C1625 PB ETAIL 0.57177f
+C1626 PB INB 0.44377f
+C1627 PB BPR 0.12344f
+C1628 PC D3 0.31774f
+C1629 PC FR 0.08524f
+C1630 PC RXN 11.8172f
+C1631 PC TXN 2.17364f
+C1632 PC VBP 0.58732f
+C1633 PC ETAIL 0.14134f
+C1634 PC YP 1.84921f
+C1635 PC YN 2.0724f
+C1636 PC SENSE 0.08707f
+C1637 PC INB 0.49419f
+C1638 PC BGT 0.13975f
+C1639 PC BWg 0.25191f
+C1640 PC BPR 0.05904f
+C1641 PC VG 0.23484f
+C1642 D3 FR 0.09998f
+C1643 D3 INB 0.36984f
+C1644 FR FN 0.29069f
+C1645 FR ETAIL 0.0909f
+C1646 FR SENSE 0.2538f
+C1647 FR BGT 0.69516f
+C1648 FN RXN 0.07112f
+C1649 FN SENSN 0.07899f
+C1650 FN ETAIL 2.20652f
+C1651 FN SENSE 1.43321f
+C1652 FN EDT 3.72233f
+C1653 FN RAW 0.1074f
+C1654 FN BGT 0.1098f
+C1655 FN BUg 18.4856f
+C1656 RXN TXN 28.5392f
+C1657 RXN SENSN 0.72196f
+C1658 RXN INB 0.58813f
+C1659 RXN CMX 0.08816f
+C1660 RXN BGT 0.88605f
+C1661 RXN BWg 0.1284f
+C1662 TXN SENSN 0.80302f
+C1663 TXN INB 0.53854f
+C1664 TXN CMX 0.75034f
+C1665 TXN BGT 1.9503f
+C1666 TXN BWg 1.87408f
+C1667 SENSN INB 0.21485f
+C1668 SENSN CMX 5.57559f
+C1669 SENSN BWg 0.21702f
+C1670 VBP ETAIL 0.10604f
+C1671 VBP YP 2.44547f
+C1672 VBP YN 1.62861f
+C1673 VBP SENSE 0.07848f
+C1674 VBP BNB 1.41466f
+C1675 VBP INB 5.22611f
+C1676 VBP RDLB 0.10019f
+C1677 VBP CMX 0.2002f
+C1678 VBP EDT 0.23916f
+C1679 VBP RDLA 0.85105f
+C1680 VBP RAW 0.05781f
+C1681 VBP CTL 0.3054f
+C1682 VBP BFB 0.58987f
+C1683 VBP BGT 0.07906f
+C1684 VBP BNP 0.50996f
+C1685 VBP BWg 0.64321f
+C1686 VBP BPR 0.27262f
+C1687 VBP VL 0.10238f
+C1688 VBP VG 0.12919f
+C1689 ETAIL YP 0.25217f
+C1690 ETAIL SENSE 1.10765f
+C1691 ETAIL INB 0.08747f
+C1692 YP YN 0.87451f
+C1693 YP INB 2.46784f
+C1694 YP BPR 0.07911f
+C1695 YP VL 0.06909f
+C1696 YP VG 0.76354f
+C1697 YN INB 0.69398f
+C1698 YN BPR 0.14858f
+C1699 YN VL 0.06467f
+C1700 YN VG 0.38204f
+C1701 SENSE BNB 0.46725f
+C1702 SENSE INB 0.09272f
+C1703 SENSE RDLB 8.5214f
+C1704 SENSE EDT 0.07786f
+C1705 SENSE RDLA 0.62346f
+C1706 SENSE RAW 0.93617f
+C1707 SENSE BFB 0.07095f
+C1708 SENSE BSE 0.07917f
+C1709 SENSE BWg 0.07298f
+C1710 BNB INB 0.05479f
+C1711 BNB RDLB 0.53787f
+C1712 BNB CMX 0.16658f
+C1713 BNB EDT 0.05688f
+C1714 BNB RDLA 0.34646f
+C1715 BNB RAW 0.05508f
+C1716 BNB CTL 0.05961f
+C1717 BNB BFB 1.02151f
+C1718 BNB BSE 1.02056f
+C1719 BNB BGT 0.41665f
+C1720 BNB BUt 0.32813f
+C1721 BNB BUl 0.09118f
+C1722 BNB BUg 0.06358f
+C1723 BNB BWt 0.26545f
+C1724 BNB VL 0.14438f
+C1725 BNB VG 0.13619f
+C1726 BNB RDLY 0.23815f
+C1727 BNB LOB 0.12324f
+C1728 BNB HIB 0.12486f
+C1729 BNB RNB 0.68394f
+C1730 INB IDRV 0.84475f
+C1731 INB HOLD 0.09099f
+C1732 INB EDT 0.06392f
+C1733 INB RAW 0.07946f
+C1734 INB BFB 32.9807f
+C1735 INB BSE 1.07911f
+C1736 INB BUg 0.82414f
+C1737 INB BWg 0.5012f
+C1738 INB BPR 0.79122f
+C1739 INB BT 0.73519f
+C1740 INB ISP 0.36178f
+C1741 INB ICUR 0.73918f
+C1742 INB IMN 0.41535f
+C1743 INB ISN 0.31688f
+C1744 INB BG 0.74465f
+C1745 INB VL 0.32022f
+C1746 INB VG 0.67526f
+C1747 INB RNB 0.05521f
+C1748 IDRV HOLD 0.46968f
+C1749 IDRV EDT 2.15639f
+C1750 IDRV RAW 0.5819f
+C1751 IDRV BT 0.65261f
+C1752 IDRV ICUR 0.47524f
+C1753 IDRV ACC 0.32258f
+C1754 IDRV BL 0.81573f
+C1755 IDRV BG 7.46921f
+C1756 IDRV TXBB 0.76418f
+C1757 IDRV TXAA 0.97259f
+C1758 IDRV VG 2.25781f
+C1759 IDRV LOB 0.14448f
+C1760 IDRV HIB 0.63289f
+C1761 IDRV MG 0.2156f
+C1762 IDRV SG7 1.13811f
+C1763 IDRV QA 0.28386f
+C1764 IDRV QB 2.64275f
+C1765 IDRV CT 2.76672f
+C1766 HOLD BT 0.61738f
+C1767 HOLD ACC 5.31977f
+C1768 HOLD BL 0.26812f
+C1769 HOLD BG 2.82065f
+C1770 HOLD VG 0.16039f
+C1771 HOLD MG 0.32598f
+C1772 HOLD SG7 0.27416f
+C1773 HOLD QB 0.30962f
+C1774 HOLD clk_1mhz 0.80343f
+C1775 HOLD trim_in4 0.06761f
+C1776 HOLD trim_in2 0.06761f
+C1777 HOLD trim_in7 0.23207f
+C1778 HOLD sample_valid 0.06695f
+C1779 HOLD trim_in6 0.29483f
+C1780 HOLD trim_in0 0.06795f
+C1781 HOLD trim_in1 0.06761f
+C1782 HOLD rst_n 0.06761f
+C1783 HOLD trim_in3 0.06757f
+C1784 HOLD trim_in5 0.06966f
+C1785 RDLB CMX 0.05556f
+C1786 RDLB EDT 0.05548f
+C1787 RDLB RDLA 18.74491f
+C1788 RDLB RAW 0.3915f
+C1789 RDLB POLE 0.1736f
+C1790 RDLB CTL 0.06883f
+C1791 RDLB BFB 0.05407f
+C1792 RDLB BNP 0.26753f
+C1793 RDLB BPR 0.71927f
+C1794 RDLB VG 0.06443f
+C1795 RDLB RDLY 1.06746f
+C1796 RDLB RCKB 0.07328f
+C1797 RDLB LOB 0.08046f
+C1798 RDLB LO 12.4192f
+C1799 RDLB HI 0.8126f
+C1800 RDLB MID 0.09744f
+C1801 RDLB MG 0.14311f
+C1802 RDLB SG7 0.05152f
+C1803 RDLB SG4 0.37558f
+C1804 RDLB SG2 0.30553f
+C1805 RDLB SG0 0.0566f
+C1806 RDLB QA 0.76069f
+C1807 RDLB QB 0.11345f
+C1808 RDLB CT 1.72866f
+C1809 RDLB CB 0.05062f
+C1810 CMX EDT 0.1545f
+C1811 CMX RDLA 0.60883f
+C1812 CMX RAW 0.09785f
+C1813 CMX POLE 0.08225f
+C1814 CMX CTL 0.89619f
+C1815 CMX BFB 0.11816f
+C1816 CMX BSE 0.09462f
+C1817 CMX BGT 1.30684f
+C1818 CMX BUg 4.09057f
+C1819 CMX BWg 2.81447f
+C1820 EDT RDLA 0.84386f
+C1821 EDT RAW 2.33375f
+C1822 EDT POLE 0.06764f
+C1823 EDT CTL 0.40992f
+C1824 EDT BFB 0.08069f
+C1825 EDT BSE 0.06018f
+C1826 EDT TXBB 0.57588f
+C1827 EDT TXAA 0.89874f
+C1828 EDT RCKB 0.28094f
+C1829 EDT HIB 0.07869f
+C1830 EDT RNB 0.198f
+C1831 EDT MID 3.29585f
+C1832 EDT MG 0.18606f
+C1833 EDT SG6 0.71584f
+C1834 EDT SG5 0.11957f
+C1835 EDT SG4 0.14095f
+C1836 EDT SG2 0.13649f
+C1837 EDT SG1 0.55248f
+C1838 EDT SG0 1.0808f
+C1839 EDT QA 0.1972f
+C1840 EDT QB 0.05144f
+C1841 EDT CT 0.09329f
+C1842 RDLA RAW 0.36444f
+C1843 RDLA POLE 0.06893f
+C1844 RDLA BFB 0.07347f
+C1845 RDLA BSE 0.05092f
+C1846 RDLA BUl 0.09237f
+C1847 RDLA BWl 0.44315f
+C1848 RDLA BWg 0.05541f
+C1849 RDLA BPR 0.25045f
+C1850 RDLA VG 0.08338f
+C1851 RDLA RDLY 0.11676f
+C1852 RDLA RCKB 4.03507f
+C1853 RDLA LO 0.06506f
+C1854 RDLA HI 0.07104f
+C1855 RDLA MG 0.16578f
+C1856 RDLA SG7 0.25168f
+C1857 RDLA SG6 1.85456f
+C1858 RDLA SG4 0.07139f
+C1859 RDLA SG2 0.05777f
+C1860 RDLA SG0 0.17542f
+C1861 RDLA QA 25.91952f
+C1862 RDLA QB 2.15752f
+C1863 RDLA CT 0.08657f
+C1864 RAW POLE 0.3519f
+C1865 RAW CTL 0.32231f
+C1866 RAW BFB 0.06083f
+C1867 RAW BSE 0.05809f
+C1868 RAW BPR 0.09281f
+C1869 RAW IMP 0.05866f
+C1870 RAW ICUR 0.05589f
+C1871 RAW IMN 0.09047f
+C1872 RAW ACC 0.31912f
+C1873 RAW BL 0.06114f
+C1874 RAW BG 0.13633f
+C1875 RAW RCKB 0.52796f
+C1876 RAW LOB 0.185f
+C1877 RAW HIB 0.0971f
+C1878 RAW LO 0.08779f
+C1879 RAW HI 0.96156f
+C1880 RAW MID 13.5613f
+C1881 RAW MG 0.11522f
+C1882 RAW SG5 0.19613f
+C1883 RAW SG4 0.06159f
+C1884 RAW SG3 5.92073f
+C1885 RAW SG2 0.11709f
+C1886 RAW SG0 1.65652f
+C1887 RAW QA 8.58018f
+C1888 RAW QB 5.76374f
+C1889 RAW CT 27.629f
+C1890 RAW CB 0.44298f
+C1891 POLE CTL 2.97108f
+C1892 POLE QA 3.13308f
+C1893 CTL BFB 0.08934f
+C1894 CTL BSE 0.06157f
+C1895 CTL MID 0.24234f
+C1896 CTL MG 1.90677f
+C1897 CTL SG7 3.02129f
+C1898 CTL SG6 0.28217f
+C1899 CTL QA 0.10776f
+C1900 CTL CT 0.07196f
+C1901 CTL CB 6.20691f
+C1902 BFB BSE 0.24328f
+C1903 BFB BUt 0.54716f
+C1904 BFB BUl 0.49938f
+C1905 BFB QA 0.08989f
+C1906 BSE BGT 0.99755f
+C1907 BSE BUl 5.72914f
+C1908 BSE BUg 0.80217f
+C1909 BSE BWt 0.38842f
+C1910 BSE BWl 0.44296f
+C1911 BSE BWg 0.05593f
+C1912 BSE BPR 0.29947f
+C1913 BSE VG 0.09843f
+C1914 BSE HIB 0.09044f
+C1915 BSE RNB 0.06963f
+C1916 BSE QA 1.78149f
+C1917 BGT BNP 0.57173f
+C1918 BGT BUl 1.76078f
+C1919 BGT BWl 0.05093f
+C1920 BGT BWg 10.5502f
+C1921 BGT BPR 0.91795f
+C1922 BGT VL 1.03232f
+C1923 BGT VG 0.30258f
+C1924 BGT RDLY 0.06897f
+C1925 BGT LOB 0.06552f
+C1926 BGT HIB 0.11603f
+C1927 BGT RNB 0.28412f
+C1928 BNP BUl 0.10905f
+C1929 BNP BUg 0.30986f
+C1930 BNP BWl 0.27258f
+C1931 BNP BWg 0.3142f
+C1932 BNP BPR 3.74617f
+C1933 BNP RDLY 0.24976f
+C1934 BNP LOB 0.19082f
+C1935 BNP HIB 0.29166f
+C1936 BNP LO 0.17345f
+C1937 BNP HI 0.33604f
+C1938 BNP RNB 0.42234f
+C1939 BUt BUl 0.28782f
+C1940 BUt BUg 0.27956f
+C1941 BUt RDLY 0.16327f
+C1942 BUl BUg 1.27995f
+C1943 BUl BPR 0.14809f
+C1944 BUl VL 3.28448f
+C1945 BUl RCKB 0.06408f
+C1946 BUl RDLI 0.05791f
+C1947 BUg VL 1.04577f
+C1948 BUg VG 2.76785f
+C1949 BUg HI 0.58782f
+C1950 BWt BWl 0.2776f
+C1951 BWt BWg 0.23486f
+C1952 BWt VL 0.1213f
+C1953 BWt HIB 0.09209f
+C1954 BWt RNB 0.61258f
+C1955 BWl BWg 0.21295f
+C1956 BWl RDLY 6.03863f
+C1957 BWl RCKB 0.41027f
+C1958 BWl RDLI 0.05024f
+C1959 BWl RNB 6.04917f
+C1960 BWl SG3 0.0574f
+C1961 BWg VL 0.20332f
+C1962 BPR VL 0.06121f
+C1963 BPR VG 4.34249f
+C1964 BPR RDLY 0.23182f
+C1965 BPR RCKB 0.15553f
+C1966 BPR RDLI 0.23998f
+C1967 BPR LO 1.55451f
+C1968 BPR HI 0.93261f
+C1969 BPR RNB 0.29241f
+C1970 BPR SG3 0.26076f
+C1971 BPR QA 0.29915f
+C1972 BPR QB 0.22611f
+C1973 BPR CT 0.15211f
+C1974 BT ACC 0.10034f
+C1975 BT BL 0.39003f
+C1976 BT BG 0.41204f
+C1977 ISP ITP 0.31089f
+C1978 ISP ICUR 1.36262f
+C1979 ISP ITN 0.27989f
+C1980 ISP IMN 0.09888f
+C1981 ISP ISN 0.05081f
+C1982 ITP IMP 0.24668f
+C1983 ITP ICUR 0.3884f
+C1984 ITP ITN 0.39799f
+C1985 ITP IMN 0.29744f
+C1986 ITP ISN 0.19108f
+C1987 ITP LOB 0.05565f
+C1988 ITP HIB 0.06166f
+C1989 ITP RNB 2.20648f
+C1990 IMP ICUR 0.43252f
+C1991 IMP ITN 0.05148f
+C1992 IMP VG 0.07521f
+C1993 IMP RDLY 0.13983f
+C1994 IMP RDLI 0.0557f
+C1995 IMP LOB 0.23109f
+C1996 IMP HIB 0.30759f
+C1997 IMP LO 0.05003f
+C1998 IMP HI 0.08607f
+C1999 IMP SG3 0.07992f
+C2000 IMP QA 0.0801f
+C2001 IMP QB 0.45787f
+C2002 IMP CT 0.18661f
+C2003 ICUR ITN 0.42027f
+C2004 ICUR IMN 0.94849f
+C2005 ICUR ISN 0.09978f
+C2006 ICUR ACC 0.75174f
+C2007 ICUR VG 0.06449f
+C2008 ICUR LOB 0.97759f
+C2009 ICUR HIB 1.28713f
+C2010 ICUR HI 0.14721f
+C2011 ICUR RNB 2.07835f
+C2012 ICUR QA 0.26815f
+C2013 ICUR QB 0.12562f
+C2014 ICUR CT 0.09584f
+C2015 ITN IMN 0.39739f
+C2016 ITN ISN 0.37047f
+C2017 ITN LOB 0.05327f
+C2018 ITN HIB 0.07376f
+C2019 ITN RNB 0.10383f
+C2020 IMN ISN 0.69282f
+C2021 IMN VL 0.3293f
+C2022 IMN VG 0.21263f
+C2023 IMN LOB 0.0807f
+C2024 IMN RNB 0.21854f
+C2025 IMN MID 0.07844f
+C2026 IMN SG3 0.06785f
+C2027 IMN QA 0.1072f
+C2028 IMN QB 0.84244f
+C2029 IMN CT 0.34786f
+C2030 ISN ACC 0.08206f
+C2031 ISN VL 0.05046f
+C2032 ACC VL 0.06956f
+C2033 ACC VG 0.87506f
+C2034 ACC HIB 0.24045f
+C2035 ACC RNB 0.40701f
+C2036 ACC MID 7.54194f
+C2037 ACC MG 0.63198f
+C2038 ACC SG4 0.12846f
+C2039 ACC SG3 2.45027f
+C2040 ACC QA 0.24341f
+C2041 ACC QB 0.06885f
+C2042 ACC CT 1.92539f
+C2043 ACC CB 1.56724f
+C2044 ACC trim_in7 0.05822f
+C2045 BL BG 0.29545f
+C2046 BL VG 0.12957f
+C2047 BL LOB 0.05356f
+C2048 BL QB 0.08277f
+C2049 BL CT 0.07204f
+C2050 BG VG 1.59164f
+C2051 BG LOB 0.07166f
+C2052 BG MG 0.12107f
+C2053 BG SG7 0.18143f
+C2054 BG QB 0.41908f
+C2055 BG CT 0.15943f
+C2056 TXBB TXAA 1.84156f
+C2057 TXBB QB 0.9506f
+C2058 TXBB CT 0.06499f
+C2059 TXAA VG 0.171f
+C2060 TXAA QB 0.32325f
+C2061 VL VG 1.55823f
+C2062 VL RDLI 0.07098f
+C2063 VL LOB 0.05243f
+C2064 VL LO 0.05782f
+C2065 VL HI 0.11818f
+C2066 VL RNB 0.07831f
+C2067 VL MID 0.13618f
+C2068 VL SG3 0.07969f
+C2069 VL VT 0.29095f
+C2070 VG RDLY 0.08991f
+C2071 VG RCKB 0.07887f
+C2072 VG RDLI 0.15588f
+C2073 VG LOB 13.3966f
+C2074 VG HIB 0.07541f
+C2075 VG LO 0.05514f
+C2076 VG HI 0.14655f
+C2077 VG RNB 0.08686f
+C2078 VG MID 0.63168f
+C2079 VG MG 0.32997f
+C2080 VG SG7 0.19478f
+C2081 VG QA 0.18717f
+C2082 VG QB 1.44683f
+C2083 VG CT 0.23036f
+C2084 VG VT 0.29178f
+C2085 RDLY RCKB 0.26079f
+C2086 RDLY RDLI 1.05095f
+C2087 RDLY LOB 15.3476f
+C2088 RDLY HIB 0.4013f
+C2089 RDLY RNB 2.40843f
+C2090 RDLY SG5 0.09863f
+C2091 RDLY SG4 1.63449f
+C2092 RDLY SG2 0.07054f
+C2093 RDLY RST1 0.09512f
+C2094 RCKB RDLI 0.52354f
+C2095 RCKB LOB 0.42089f
+C2096 RCKB LO 0.09885f
+C2097 RCKB HI 0.07517f
+C2098 RCKB MID 0.19618f
+C2099 RCKB RST0 0.16231f
+C2100 RCKB SG4 0.11874f
+C2101 RCKB SG2 0.18988f
+C2102 RCKB SG0 2.97863f
+C2103 RCKB QB 0.21392f
+C2104 RCKB CT 0.18738f
+C2105 RDLI LOB 1.22609f
+C2106 RDLI HIB 0.17099f
+C2107 RDLI LO 0.06254f
+C2108 RDLI HI 0.07133f
+C2109 RDLI RNB 0.20017f
+C2110 RDLI MID 0.80617f
+C2111 RDLI RST0 0.21901f
+C2112 RDLI SG5 0.08778f
+C2113 RDLI SG3 0.41864f
+C2114 RDLI QA 4.91707f
+C2115 RDLI CT 3.23833f
+C2116 LOB HIB 16.7103f
+C2117 LOB LO 1.09116f
+C2118 LOB HI 0.55571f
+C2119 LOB RNB 0.30736f
+C2120 LOB MID 2.65354f
+C2121 LOB RST0 0.41569f
+C2122 LOB SG2 1.5679f
+C2123 LOB SG0 0.2332f
+C2124 LOB QA 1.29671f
+C2125 LOB QB 0.6561f
+C2126 LOB CT 0.30263f
+C2127 LOB CB 0.10024f
+C2128 HIB LO 0.42843f
+C2129 HIB HI 1.25591f
+C2130 HIB RNB 0.90376f
+C2131 HIB MID 0.13998f
+C2132 HIB MG 4.52128f
+C2133 HIB SG5 0.26304f
+C2134 HIB SG4 1.03803f
+C2135 HIB SG3 0.20276f
+C2136 HIB SG2 0.21274f
+C2137 HIB SG1 0.49163f
+C2138 HIB SG0 0.27114f
+C2139 HIB QA 0.17895f
+C2140 HIB QB 0.19703f
+C2141 HIB CT 0.4763f
+C2142 HIB CB 0.43091f
+C2143 HIB RST1 0.34249f
+C2144 LO HI 11.259f
+C2145 LO MID 3.23431f
+C2146 LO SG5 0.29415f
+C2147 LO SG4 0.05674f
+C2148 LO SG3 1.62408f
+C2149 LO SG2 0.53917f
+C2150 LO SG0 0.12023f
+C2151 LO QA 0.18815f
+C2152 LO QB 0.25196f
+C2153 LO CT 1.16917f
+C2154 LO RST1 0.10222f
+C2155 HI RNB 0.16313f
+C2156 HI MID 0.2781f
+C2157 HI SG5 1.99547f
+C2158 HI SG4 0.07949f
+C2159 HI SG3 0.11992f
+C2160 HI SG2 1.40866f
+C2161 HI SG0 0.4789f
+C2162 HI QA 0.58365f
+C2163 HI QB 0.81816f
+C2164 HI CT 0.20158f
+C2165 HI CB 0.21596f
+C2166 RNB MID 0.11519f
+C2167 RNB SG5 0.20496f
+C2168 RNB SG4 0.74783f
+C2169 RNB SG3 0.11805f
+C2170 RNB SG2 0.2924f
+C2171 RNB SG0 0.18789f
+C2172 RNB QA 0.39954f
+C2173 RNB CT 0.21927f
+C2174 RNB VT 0.59916f
+C2175 MID MG 0.71153f
+C2176 MID SG7 0.38196f
+C2177 MID SG6 1.18723f
+C2178 MID SG5 0.37409f
+C2179 MID SG4 0.11221f
+C2180 MID SG3 0.29451f
+C2181 MID SG2 0.05501f
+C2182 MID SG1 1.52656f
+C2183 MID SG0 0.08613f
+C2184 MID QA 0.10371f
+C2185 MID QB 0.32595f
+C2186 MID CT 1.85836f
+C2187 MID CB 2.75326f
+C2188 MID VT 0.4569f
+C2189 RST0 SG0 0.06278f
+C2190 RST0 RST1 0.13965f
+C2191 MG SG7 3.46301f
+C2192 MG SG6 12.8544f
+C2193 MG SG5 1.23454f
+C2194 MG SG4 1.17151f
+C2195 MG SG3 1.20711f
+C2196 MG SG2 1.20517f
+C2197 MG SG1 1.27935f
+C2198 MG SG0 1.00538f
+C2199 MG QA 3.28395f
+C2200 MG QB 1.03479f
+C2201 MG CT 0.28257f
+C2202 MG CB 2.71242f
+C2203 SG7 SG6 2.38131f
+C2204 SG7 SG5 0.19426f
+C2205 SG7 SG4 0.07594f
+C2206 SG7 SG3 1.07057f
+C2207 SG7 SG1 1.82615f
+C2208 SG7 QA 0.0607f
+C2209 SG7 QB 0.31496f
+C2210 SG7 CT 0.20366f
+C2211 SG7 CB 14.8529f
+C2212 SG6 SG5 1.00881f
+C2213 SG6 SG4 0.09488f
+C2214 SG6 SG3 0.07555f
+C2215 SG6 SG1 0.27217f
+C2216 SG6 QA 0.20233f
+C2217 SG6 CB 15.1439f
+C2218 SG5 SG4 0.39096f
+C2219 SG5 SG3 0.06171f
+C2220 SG5 SG2 6.78943f
+C2221 SG5 SG1 0.50998f
+C2222 SG5 SG0 0.53799f
+C2223 SG5 QA 1.62028f
+C2224 SG5 CT 0.09886f
+C2225 SG5 CB 0.25277f
+C2226 SG5 VT 0.06673f
+C2227 SG4 SG3 0.23667f
+C2228 SG4 SG2 15.0343f
+C2229 SG4 SG1 0.218f
+C2230 SG4 QA 0.0687f
+C2231 SG4 CB 0.21207f
+C2232 SG4 VT 0.09636f
+C2233 SG3 SG2 0.25088f
+C2234 SG3 SG1 5.0595f
+C2235 SG3 QA 2.91646f
+C2236 SG3 CT 0.16718f
+C2237 SG3 CB 0.13401f
+C2238 SG3 VT 0.05917f
+C2239 SG2 SG1 0.38213f
+C2240 SG2 SG0 0.58926f
+C2241 SG2 QA 0.37222f
+C2242 SG2 CB 0.24031f
+C2243 SG2 VT 0.15372f
+C2244 SG1 SG0 0.26526f
+C2245 SG1 CB 4.64643f
+C2246 SG0 QA 3.42482f
+C2247 SG0 QB 0.06811f
+C2248 SG0 CT 0.0786f
+C2249 SG0 CB 0.62542f
+C2250 SG0 RST1 0.07283f
+C2251 SG0 VT 0.19261f
+C2252 QA CT 6.60487f
+C2253 QA CB 0.63603f
+C2254 QA VT 0.63703f
+C2255 QB CT 5.04469f
+C2256 QB CB 1.44173f
+C2257 QB trim_in6 0.09335f
+C2258 CT CB 35.9876f
+C2259 clk_1mhz trim_in4 1.00549f
+C2260 clk_1mhz rst_n 0.52235f
+C2261 trim_in4 trim_in2 1.70883f
+C2262 trim_in4 trim_in7 0.16768f
+C2263 trim_in4 trim_in3 0.51478f
+C2264 trim_in4 trim_in5 0.50189f
+C2265 trim_in2 trim_in7 1.74163f
+C2266 trim_in2 trim_in1 0.50295f
+C2267 trim_in2 trim_in3 0.54807f
+C2268 trim_in7 sample_valid 1.27011f
+C2269 trim_in7 trim_in6 1.06658f
+C2270 sample_valid trim_in6 1.78592f
+C2271 sample_valid trim_in0 0.58567f
+C2272 sample_valid rst_n 0.52763f
+C2273 trim_in6 trim_in0 1.11089f
+C2274 trim_in6 trim_in1 0.05902f
+C2275 trim_in6 trim_in3 0.06298f
+C2276 trim_in6 trim_in5 0.50194f
+C2277 trim_in0 trim_in1 1.98584f
+C2278 trim_in1 rst_n 1.12728f
+C2279 trim_in1 trim_in3 0.23324f
+C2280 rst_n trim_in3 1.15882f
+C2281 trim_in3 trim_in5 1.88464f
+C2282 VDD12_uq0 VSS 7.18697f
+C2283 VDD12 VSS 7.18697f
+C2284 trim_in5 VSS 11.5643f
+C2285 trim_in3 VSS 8.85701f
+C2286 rst_n VSS 7.51283f
+C2287 trim_in1 VSS 8.34935f
+C2288 trim_in0 VSS 8.20351f
+C2289 trim_in6 VSS 9.1112f
+C2290 sample_valid VSS 8.24153f
+C2291 trim_in7 VSS 9.47014f
+C2292 trim_in2 VSS 9.70993f
+C2293 trim_in4 VSS 11.9001f
+C2294 clk_1mhz VSS 9.49087f
+C2295 VT VSS 1.63412f
+C2296 RST1 VSS 0.56648f
+C2297 CB VSS 0.1035p
+C2298 CT VSS 23.464f
+C2299 QB VSS 46.3158f
+C2300 QA VSS 54.48264f
+C2301 SG0 VSS 1.46025f
+C2302 SG1 VSS 0.72886f
+C2303 SG2 VSS 1.35136f
+C2304 SG3 VSS 1.42107f
+C2305 SG4 VSS 1.65684f
+C2306 SG5 VSS 2.71715f
+C2307 SG6 VSS 1.43562f
+C2308 SG7 VSS 3.91784f
+C2309 MG VSS 14.054f
+C2310 RST0 VSS 0.52552f
+C2311 MID VSS 94.3861f
+C2312 RNB VSS 19.5188f
+C2313 HI VSS 2.54489f
+C2314 LO VSS 2.21233f
+C2315 HIB VSS 2.26584f
+C2316 LOB VSS 2.76996f
+C2317 RDLI VSS 1.2864f
+C2318 RCKB VSS 1.33046f
+C2319 RDLY VSS 2.09276f
+C2320 VG VSS 14.4499f
+C2321 VL VSS 2.33431f
+C2322 TXAA VSS 1.76189f
+C2323 TXBB VSS 2.39841f
+C2324 BG VSS 17.7532f
+C2325 BL VSS 0.28113f
+C2326 ACC VSS 39.2087f
+C2327 ISN VSS 0.54884f
+C2328 IMN VSS 0.45376f
+C2329 ITN VSS 0.84716f
+C2330 ICUR VSS 0.58912f
+C2331 IMP VSS 0.45551f
+C2332 ITP VSS 0.8907f
+C2333 ISP VSS 0.35041f
+C2334 BT VSS 1.3938f
+C2335 BPR VSS 1.97617f
+C2336 BWg VSS 29.3324f
+C2337 BWl VSS 0.26257f
+C2338 BWt VSS 1.0553f
+C2339 BUg VSS 25.4547f
+C2340 BUl VSS 0.64462f
+C2341 BUt VSS 1.02821f
+C2342 BNP VSS 17.8453f
+C2343 BGT VSS 24.6446f
+C2344 BSE VSS 15.30119f
+C2345 BFB VSS 12.11866f
+C2346 CTL VSS 0.15644p
+C2347 POLE VSS 95.82759f
+C2348 RAW VSS 0.1223p
+C2349 RDLA VSS 7.81016f
+C2350 EDT VSS 14.7122f
+C2351 CMX VSS 0.2457p
+C2352 RDLB VSS 13.14843f
+C2353 HOLD VSS 37.7473f
+C2354 IDRV VSS 9.0039f
+C2355 INB VSS 21.06725f
+C2356 BNB VSS 19.4298f
+C2357 SENSE VSS 11.78078f
+C2358 YN VSS 0.49107f
+C2359 YP VSS 0.36341f
+C2360 ETAIL VSS 0.79339f
+C2361 VBP VSS 9.53343f
+C2362 SENSN VSS 19.0823f
+C2363 TXN VSS 77.3475f
+C2364 RXN VSS 15.9221f
+C2365 FN VSS 16.00497f
+C2366 FR VSS 1.0303f
+C2367 D3 VSS 0.75966f
+C2368 PC VSS 71.90601f
+C2369 PB VSS 1.41668f
+C2370 TAIL VSS 2.78666f
+C2371 XN VSS 1.03404f
+C2372 XP VSS 1.86486f
+C2373 FP VSS 16.01461f
+C2374 TXP VSS 83.82339f
+C2375 RXP VSS 18.4922f
+C2376 SENSP VSS 20.9326f
+C2377 OUTN VSS 71.28239f
+C2378 VREF VSS 47.0399f
+C2379 D2 VSS 3.80767f
+C2380 D1 VSS 3.96801f
+C2381 SUMN VSS 33.9646f
+C2382 SUMP VSS 36.1597f
+C2383 VBN VSS 32.34595f
+C2384 OUTP VSS 90.1292f
+C2385 BIAS VSS 42.879f
+C2386 TRIM7 VSS 4.07046f
+C2387 TRIMB7 VSS 3.02735f
+C2388 TRIM6 VSS 4.01423f
+C2389 TRIMB6 VSS 3.02544f
+C2390 TRIM5 VSS 3.33935f
+C2391 TRIMB5 VSS 2.79856f
+C2392 TRIM4 VSS 2.63472f
+C2393 TRIMB4 VSS 2.99761f
+C2394 TRIM3 VSS 2.98258f
+C2395 TRIMB3 VSS 2.67f
+C2396 TRIM2 VSS 2.88781f
+C2397 TRIMB2 VSS 3.9193f
+C2398 TRIM1 VSS 3.88502f
+C2399 TRIMB1 VSS 2.19618f
+C2400 TRIM0 VSS 3.108f
+C2401 TRIMB0 VSS 3.71673f
+C2402 CLKA VSS 2.66194f
+C2403 CMSB VSS 1.68138f
+C2404 CMS VSS 3.02776f
+C2405 PHI2B VSS 2.47907f
+C2406 PHI2 VSS 5.51276f
+C2407 PHITB VSS 2.44942f
+C2408 PHIT VSS 4.63595f
+C2409 PHI1B VSS 4.55739f
+C2410 PHI1 VSS 9.94341f
+C2411 lv_trimb7 VSS 6.27721f
+C2412 lv_trim7 VSS 3.77245f
+C2413 lv_trimb6 VSS 5.77062f
+C2414 lv_trim6 VSS 2.94972f
+C2415 lv_trimb5 VSS 4.25501f
+C2416 lv_trim5 VSS 5.70897f
+C2417 lv_trimb4 VSS 4.30789f
+C2418 lv_trim4 VSS 6.28503f
+C2419 lv_trimb3 VSS 3.9312f
+C2420 lv_trim3 VSS 9.78041f
+C2421 lv_trimb2 VSS 4.52969f
+C2422 lv_trim2 VSS 3.42623f
+C2423 lv_trimb1 VSS 4.49956f
+C2424 lv_trim1 VSS 4.02186f
+C2425 lv_trimb0 VSS 4.04363f
+C2426 lv_trim0 VSS 4.48858f
+C2427 N_CLKA VSS 1.40453f
+C2428 H_CMS VSS 1.89437f
+C2429 H_CMSB VSS 1.92883f
+C2430 lv_cm_sampleb VSS 3.41522f
+C2431 lv_cm_sample VSS 3.96074f
+C2432 N_PHI2B VSS 3.80163f
+C2433 H_PHI2B VSS 2.29246f
+C2434 N_PHI2 VSS 4.38052f
+C2435 H_PHI2 VSS 2.10329f
+C2436 lv_phi2b VSS 8.00682f
+C2437 lv_phi2 VSS 2.60701f
+C2438 N_PHITB VSS 3.53501f
+C2439 H_PHITB VSS 2.19286f
+C2440 N_PHIT VSS 3.51312f
+C2441 H_PHIT VSS 1.7567f
+C2442 lv_phitb VSS 5.52247f
+C2443 lv_phit VSS 4.41548f
+C2444 N_PHI1B VSS 3.69187f
+C2445 H_PHI1B VSS 1.95641f
+C2446 N_PHI1 VSS 3.66752f
+C2447 H_PHI1 VSS 6.41017f
+C2448 lv_phi1b VSS 5.41f
+C2449 lv_phi1 VSS 5.16465f
+C2450 VDD VSS 0.78448p
+C2451 a_21580_66886# VSS 7.88733f
+C2452 a_21180_57242# VSS 7.46052f
+C2453 a_19900_66520# VSS 7.4254f
+C2454 a_19500_57242# VSS 7.31574f
+C2455 a_19100_66520# VSS 7.1529f
+C2456 a_18700_57242# VSS 7.16106f
+C2457 a_18300_66520# VSS 7.33922f
+C2458 a_17420_66520# VSS 7.42258f
+C2459 a_17020_57242# VSS 7.31408f
+C2460 a_16620_66520# VSS 7.15267f
+C2461 a_16220_57242# VSS 7.15962f
+C2462 a_14940_62842# VSS 4.56544f
+C2463 a_15820_66520# VSS 7.32219f
+C2464 a_14060_66520# VSS 7.32199f
+C2465 a_13660_57242# VSS 7.15868f
+C2466 a_13260_66520# VSS 7.15263f
+C2467 a_12860_57242# VSS 7.15868f
+C2468 a_12460_66520# VSS 7.24457f
+C2469 a_11780_57242# VSS 5.19343f
+C2470 a_11480_66672# VSS 5.09714f
+C2471 a_11180_57242# VSS 5.1017f
+C2472 a_10880_66672# VSS 5.09714f
+C2473 a_10580_57242# VSS 5.1017f
+C2474 a_10280_66672# VSS 5.09714f
+C2475 a_9980_57242# VSS 5.1017f
+C2476 a_9680_66672# VSS 5.09714f
+C2477 a_9380_57242# VSS 5.1017f
+C2478 a_9080_66672# VSS 5.18709f
+C2479 a_8400_57242# VSS 5.19068f
+C2480 a_8100_66672# VSS 5.09703f
+C2481 a_7800_57242# VSS 5.10074f
+C2482 a_7500_66672# VSS 5.09703f
+C2483 a_7200_57242# VSS 5.10074f
+C2484 a_6900_66672# VSS 5.09703f
+C2485 a_6600_57242# VSS 5.10074f
+C2486 a_6300_66672# VSS 5.09703f
+C2487 a_6000_57242# VSS 5.10072f
+C2488 a_3960_57242# VSS 5.99312f
+C2489 a_3560_64680# VSS 5.87514f
+C2490 a_2680_57242# VSS 5.87951f
+C2491 a_2280_64680# VSS 5.8752f
+C2492 a_1400_57242# VSS 5.90745f
+C2493 a_1000_64680# VSS 6.18911f
+C2494 a_5700_66672# VSS 5.19874f
+C2495 a_20780_66886# VSS 7.64005f
+.ends
+

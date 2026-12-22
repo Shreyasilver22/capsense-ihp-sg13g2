@@ -1,0 +1,180 @@
+
+Circuit 1 cell sg13_lv_nmos and Circuit 2 cell sg13_lv_nmos are black boxes.
+Warning: Equate pins:  cell sg13_lv_nmos is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sg13_lv_nmos is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sg13_lv_nmos                    |Circuit 2: sg13_lv_nmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_lv_nmos and sg13_lv_nmos are equivalent.
+
+Circuit 1 cell sg13_lv_pmos and Circuit 2 cell sg13_lv_pmos are black boxes.
+Warning: Equate pins:  cell sg13_lv_pmos is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sg13_lv_pmos is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sg13_lv_pmos                    |Circuit 2: sg13_lv_pmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_lv_pmos and sg13_lv_pmos are equivalent.
+
+Circuit 1 cell sg13_hv_nmos and Circuit 2 cell sg13_hv_nmos are black boxes.
+Warning: Equate pins:  cell sg13_hv_nmos is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sg13_hv_nmos is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sg13_hv_nmos                    |Circuit 2: sg13_hv_nmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_hv_nmos and sg13_hv_nmos are equivalent.
+
+Circuit 1 cell sg13_hv_pmos and Circuit 2 cell sg13_hv_pmos are black boxes.
+Warning: Equate pins:  cell sg13_hv_pmos is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sg13_hv_pmos is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sg13_hv_pmos                    |Circuit 2: sg13_hv_pmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_hv_pmos and sg13_hv_pmos are equivalent.
+
+Circuit 1 cell cap_cmim and Circuit 2 cell cap_cmim are black boxes.
+Warning: Equate pins:  cell cap_cmim is a placeholder, treated as a black box.
+Warning: Equate pins:  cell cap_cmim is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: cap_cmim                        |Circuit 2: cap_cmim                        
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_cmim and cap_cmim are equivalent.
+
+Circuit 1 cell rhigh and Circuit 2 cell rhigh are black boxes.
+Warning: Equate pins:  cell rhigh is a placeholder, treated as a black box.
+Warning: Equate pins:  cell rhigh is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: rhigh                           |Circuit 2: rhigh                           
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes rhigh and rhigh are equivalent.
+
+Circuit 1 cell dantenna and Circuit 2 cell dantenna are black boxes.
+Warning: Equate pins:  cell dantenna is a placeholder, treated as a black box.
+Warning: Equate pins:  cell dantenna is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: dantenna                        |Circuit 2: dantenna                        
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes dantenna and dantenna are equivalent.
+Flattening unmatched subcell capsense_analog in circuit capsense_core (1)(1 instance)
+Flattening unmatched subcell capsense_digital in circuit capsense_core (1)(1 instance)
+Flattening unmatched subcell sg13g2_inv_1 in circuit capsense_core (1)(3 instances)
+Flattening unmatched subcell sg13g2_inv_4 in circuit capsense_core (1)(12 instances)
+Flattening unmatched subcell sg13g2_nor2_1 in circuit capsense_core (1)(3 instances)
+Flattening unmatched subcell sg13g2_or2_1 in circuit capsense_core (1)(2 instances)
+Flattening unmatched subcell sg13g2_nor3_2 in circuit capsense_core (1)(1 instance)
+Flattening unmatched subcell sg13g2_nand3b_1 in circuit capsense_core (1)(1 instance)
+Flattening unmatched subcell sg13g2_and2_1 in circuit capsense_core (1)(4 instances)
+Flattening unmatched subcell sg13g2_nand2_1 in circuit capsense_core (1)(5 instances)
+Flattening unmatched subcell sg13g2_nand3_1 in circuit capsense_core (1)(3 instances)
+Flattening unmatched subcell sg13g2_xnor2_1 in circuit capsense_core (1)(1 instance)
+Flattening unmatched subcell sg13g2_nand2_2 in circuit capsense_core (1)(1 instance)
+Flattening unmatched subcell sg13g2_xor2_1 in circuit capsense_core (1)(2 instances)
+Flattening unmatched subcell sg13g2_o21ai_1 in circuit capsense_core (1)(4 instances)
+Flattening unmatched subcell sg13g2_nor4_1 in circuit capsense_core (1)(1 instance)
+Flattening unmatched subcell sg13g2_nor2b_1 in circuit capsense_core (1)(1 instance)
+Flattening unmatched subcell sg13g2_nor3_1 in circuit capsense_core (1)(2 instances)
+Flattening unmatched subcell sg13g2_or3_1 in circuit capsense_core (1)(2 instances)
+Flattening unmatched subcell sg13g2_a21oi_1 in circuit capsense_core (1)(1 instance)
+Flattening unmatched subcell sg13g2_a21o_1 in circuit capsense_core (1)(1 instance)
+Flattening unmatched subcell sg13g2_and4_1 in circuit capsense_core (1)(1 instance)
+Flattening unmatched subcell sg13g2_dfrbpq_2 in circuit capsense_core (1)(7 instances)
+Flattening unmatched subcell sg13g2_dfrbpq_1 in circuit capsense_core (1)(7 instances)
+Flattening unmatched subcell sg13g2_buf_4 in circuit capsense_core (1)(11 instances)
+Flattening unmatched subcell sg13g2_dlygate4sd3_1 in circuit capsense_core (1)(34 instances)
+Flattening unmatched subcell sg13g2_fill_2 in circuit capsense_core (1)(13 instances)
+Flattening unmatched subcell sg13g2_fill_1 in circuit capsense_core (1)(15 instances)
+Flattening unmatched subcell sg13g2_decap_8 in circuit capsense_core (1)(25 instances)
+Flattening unmatched subcell sg13g2_decap_4 in circuit capsense_core (1)(6 instances)
+
+Class capsense_core (0):  Merged 789 parallel devices.
+Class capsense_core (0):  Merged 45 series devices.
+Class capsense_core (1):  Merged 73 parallel devices.
+Class capsense_core (1):  Merged 45 series devices.
+Subcircuit summary:
+Circuit 1: capsense_core                   |Circuit 2: capsense_core                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (646->510)                    |sg13_lv_nmos (540->510)                    
+sg13_hv_pmos (388->133)                    |sg13_hv_pmos (142->133)                    
+sg13_lv_pmos (657->510)                    |sg13_lv_pmos (540->510)                    
+sg13_hv_nmos (217->135)                    |sg13_hv_nmos (139->135)                    
+cap_cmim (194->25)                         |cap_cmim (194->25)                         
+rhigh (57->12)                             |rhigh (57->12)                             
+dantenna (1)                               |dantenna (1)                               
+Number of devices: 1326                    |Number of devices: 1326                    
+Number of nets: 653                        |Number of nets: 653                        
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: capsense_core                   |Circuit 2: capsense_core                   
+-------------------------------------------|-------------------------------------------
+VREF                                       |VREF                                       
+clk_1mhz                                   |clk_1mhz                                   
+OUTN                                       |OUTN                                       
+OUTP                                       |OUTP                                       
+VDD12                                      |VDD12                                      
+rst_n                                      |rst_n                                      
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+SENSN                                      |SENSN                                      
+SENSP                                      |SENSP                                      
+trim_in0                                   |trim_in0                                   
+trim_in1                                   |trim_in1                                   
+trim_in2                                   |trim_in2                                   
+trim_in3                                   |trim_in3                                   
+trim_in4                                   |trim_in4                                   
+trim_in5                                   |trim_in5                                   
+trim_in6                                   |trim_in6                                   
+trim_in7                                   |trim_in7                                   
+sample_valid                               |sample_valid                               
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes capsense_core and capsense_core are equivalent.
+
+Final result: Circuits match uniquely.
+.

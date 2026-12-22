@@ -1,0 +1,803 @@
+.subckt sg13g2_a21o_1 X A1 A2 B1 VDD VSS
+XN0 net1 A1 net2 VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XN1 net2 A2 VSS VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XN2 net1 B1 VSS VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XN3 X net1 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XP2 net1 B1 net3 VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP0 net3 A1 VDD VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP1 net3 A2 VDD VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP3 X net1 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.ends
+.subckt sg13g2_a21oi_1 Y A1 A2 B1 VDD VSS
+XN0 Y B1 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN2 net1 A2 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN1 Y A1 net1 VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XP2 Y B1 net2 VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP1 net2 A2 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP0 net2 A1 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.ends
+.subckt sg13g2_and2_1 X A B VDD VSS
+XN0 net4 A net2 VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XN2 X net4 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN1 net2 B VSS VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XP0 net4 B VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+XP2 X net4 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP1 net4 A VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+.ends
+.subckt sg13g2_and4_1 X A B C D VDD VSS
+XN3 net17 D VSS VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XN2 net16 C net17 VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XN1 net15 B net16 VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XN0 net1 A net15 VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XN4 X net1 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XP3 net1 A VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+XP4 X net1 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP0 net1 D VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+XP1 net1 C VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+XP2 net1 B VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+.ends
+.subckt sg13g2_buf_4 X A VDD VSS
+XN0 net1 A VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN1 X net1 VSS VSS sg13_lv_nmos w=2.96u l=130.00n ng=4 ad=5.624e-13 as=7.844e-13 pd=4.48e-06 ps=6.56e-06 m=1
+XP1 X net1 VDD VDD sg13_lv_pmos w=4.48u l=130.00n ng=4 ad=8.512e-13 as=1.187e-12 pd=6e-06 ps=8.84e-06 m=1
+XP0 net1 A VDD VDD sg13_lv_pmos w=1.68u l=130.00n ng=2 ad=3.192e-13 as=5.712e-13 pd=2.44e-06 ps=4.72e-06 m=1
+.ends
+.subckt sg13g2_decap_4 VDD VSS
+XN0 VSS VDD VSS VSS sg13_lv_nmos w=420.00n l=1.000u ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP0 VDD VSS VDD VDD sg13_lv_pmos w=1.000u l=1.000u ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.ends
+.subckt sg13g2_decap_8 VDD VSS
+XN0 VSS VDD VSS VSS sg13_lv_nmos w=840.00n l=1.000u ng=2 ad=1.596e-13 as=2.856e-13 pd=1.6e-06 ps=3.04e-06 m=1
+XP0 VDD VSS VDD VDD sg13_lv_pmos w=2.000u l=1.000u ng=2 ad=3.8e-13 as=6.8e-13 pd=2.76e-06 ps=5.36e-06 m=1
+.ends
+.subckt sg13g2_dlygate4sd3_1 X A VDD VSS
+XP3 X net3 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP2 net3 net2 VDD VDD sg13_lv_pmos w=1.000u l=500.0n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP1 net2 net1 VDD VDD sg13_lv_pmos w=1.000u l=500.0n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP0 net1 A VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN3 X net3 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN2 net3 net2 VSS VSS sg13_lv_nmos w=420.00n l=500.0n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN1 net2 net1 VSS VSS sg13_lv_nmos w=420.00n l=500.0n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN0 net1 A VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+.ends
+.subckt sg13g2_inv_1 Y A VDD VSS
+XN0 Y A VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XP0 Y A VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.ends
+.subckt sg13g2_inv_4 Y A VDD VSS
+XP0 Y A VDD VDD sg13_lv_pmos w=4.48u l=130.00n ng=4 ad=8.512e-13 as=1.187e-12 pd=6e-06 ps=8.84e-06 m=1
+XN0 Y A VSS VSS sg13_lv_nmos w=2.96u l=130.00n ng=4 ad=5.624e-13 as=7.844e-13 pd=4.48e-06 ps=6.56e-06 m=1
+.ends
+.subckt sg13g2_nand2_1 Y A B VDD VSS
+XP1 Y B VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP0 Y A VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XN1 net1 B VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN0 Y A net1 VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.ends
+.subckt sg13g2_nand2_2 Y A B VDD VSS
+XP1 Y B VDD VDD sg13_lv_pmos w=2.24u l=130.00n ng=2 ad=4.256e-13 as=7.616e-13 pd=3e-06 ps=5.84e-06 m=1
+XP0 Y A VDD VDD sg13_lv_pmos w=2.24u l=130.00n ng=2 ad=4.256e-13 as=7.616e-13 pd=3e-06 ps=5.84e-06 m=1
+XN1 net1 B VSS VSS sg13_lv_nmos w=1.44u l=130.00n ng=2 ad=2.736e-13 as=4.896e-13 pd=2.2e-06 ps=4.24e-06 m=1
+XN0 Y A net1 VSS sg13_lv_nmos w=1.44u l=130.00n ng=2 ad=2.736e-13 as=4.896e-13 pd=2.2e-06 ps=4.24e-06 m=1
+.ends
+.subckt sg13g2_nand3_1 Y A B C VDD VSS
+XP0 Y A VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP1 Y B VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP2 Y C VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XN1 net2 B net3 VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN2 net3 C VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN0 Y A net2 VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.ends
+.subckt sg13g2_nand3b_1 Y A_N B C VDD VSS
+XP0 net1 A_N VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+XP1 Y net1 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP2 Y B VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP3 Y C VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XN2 net2 B net3 VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN3 net3 C VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN0 net1 A_N VSS VSS sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+XN1 Y net1 net2 VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.ends
+.subckt sg13g2_nor2_1 Y A B VDD VSS
+XN0 Y A VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN1 Y B VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XP0 net1 A VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP1 Y B net1 VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.ends
+.subckt sg13g2_nor2b_1 Y A B_N VDD VSS
+XN0 B B_N VSS VSS sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+XN1 Y A VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN2 Y B VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XP0 B B_N VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+XP1 net1 B VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP2 Y A net1 VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.ends
+.subckt sg13g2_nor3_1 Y A B C VDD VSS
+XP2 Y C net2 VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP1 net2 B net3 VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP0 net3 A VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XN0 Y A VSS VSS sg13_lv_nmos w=770.00n l=130.00n ng=1 ad=2.618e-13 as=2.618e-13 pd=2.22e-06 ps=2.22e-06 m=1
+XN1 Y B VSS VSS sg13_lv_nmos w=770.00n l=130.00n ng=1 ad=2.618e-13 as=2.618e-13 pd=2.22e-06 ps=2.22e-06 m=1
+XN2 Y C VSS VSS sg13_lv_nmos w=770.00n l=130.00n ng=1 ad=2.618e-13 as=2.618e-13 pd=2.22e-06 ps=2.22e-06 m=1
+.ends
+.subckt sg13g2_nor3_2 Y A B C VDD VSS
+XP2 Y C net2 VDD sg13_lv_pmos w=2.24u l=130.00n ng=2 ad=4.256e-13 as=7.616e-13 pd=3e-06 ps=5.84e-06 m=1
+XP1 net2 B net3 VDD sg13_lv_pmos w=2.24u l=130.00n ng=2 ad=4.256e-13 as=7.616e-13 pd=3e-06 ps=5.84e-06 m=1
+XP0 net3 A VDD VDD sg13_lv_pmos w=2.24u l=130.00n ng=2 ad=4.256e-13 as=7.616e-13 pd=3e-06 ps=5.84e-06 m=1
+XN0 Y A VSS VSS sg13_lv_nmos w=1.48u l=130.00n ng=2 ad=2.812e-13 as=5.032e-13 pd=2.24e-06 ps=4.32e-06 m=1
+XN1 Y B VSS VSS sg13_lv_nmos w=1.48u l=130.00n ng=2 ad=2.812e-13 as=5.032e-13 pd=2.24e-06 ps=4.32e-06 m=1
+XN2 Y C VSS VSS sg13_lv_nmos w=1.48u l=130.00n ng=2 ad=2.812e-13 as=5.032e-13 pd=2.24e-06 ps=4.32e-06 m=1
+.ends
+.subckt sg13g2_nor4_1 Y A B C D VDD VSS
+XP0 net3 A VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP1 net2 B net3 VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP2 net1 C net2 VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP3 Y D net1 VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XN0 Y A VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN3 Y D VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN1 Y B VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN2 Y C VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.ends
+.subckt sg13g2_o21ai_1 Y A1 A2 B1 VDD VSS
+XP0 net14 A1 VDD VDD sg13_lv_pmos w=1.12u l=150.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP1 Y A2 net14 VDD sg13_lv_pmos w=1.12u l=150.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP2 Y B1 VDD VDD sg13_lv_pmos w=1.12u l=150.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XN0 net1 A2 VSS VSS sg13_lv_nmos w=740.00n l=150.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN2 net1 A1 VSS VSS sg13_lv_nmos w=740.00n l=150.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN1 Y B1 net1 VSS sg13_lv_nmos w=740.00n l=150.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.ends
+.subckt sg13g2_or2_1 X A B VDD VSS
+XP1 net2 B net3 VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+XP0 net3 A VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+XP2 X net2 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XN1 net2 A VSS VSS sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+XN0 net2 B VSS VSS sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+XN2 X net2 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.ends
+.subckt sg13g2_or3_1 X A B C VDD VSS
+XN2 net1 C VSS VSS sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+XN3 X net1 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN1 net1 B VSS VSS sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+XN0 net1 A VSS VSS sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+XP3 X net1 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP1 net9 B net12 VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP0 net12 A VDD VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP2 net1 C net9 VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.ends
+.subckt sg13g2_xnor2_1 Y A B VDD VSS
+XP4 Y net1 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP3 Y B net4 VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP2 net4 A VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP1 net1 B VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+XP0 net1 A VDD VDD sg13_lv_pmos w=840.00n l=130.00n ng=1 ad=2.856e-13 as=2.856e-13 pd=2.36e-06 ps=2.36e-06 m=1
+XN3 Y net1 net3 VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN1 net2 A VSS VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XN0 net1 B net2 VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XN4 net3 B VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN2 net3 A VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+.ends
+.subckt sg13g2_xor2_1 X A B VDD VSS
+XN0 net1 A VSS VSS sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+XN3 X B net3 VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN2 X net1 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN4 net3 A VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN1 net1 B VSS VSS sg13_lv_nmos w=550.00n l=130.00n ng=1 ad=1.87e-13 as=1.87e-13 pd=1.78e-06 ps=1.78e-06 m=1
+XP0 net6 A VDD VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP1 net1 B net6 VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP2 net5 A VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP4 net5 B VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP3 X net1 net5 VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.ends
+.subckt sg13g2_dfrbpq_2 Q CLK D RESET_B VDD VSS
+XN11 net12 net2 VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN10 net5 clkneg net12 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN12 net2 net5 net11 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN13 net11 RESET_B VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN0 Db D net10 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN1 net10 RESET_B VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN4 Db clkneg net6 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN5 net6 clkpos net9 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN6 net9 net4 net8 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN7 net8 RESET_B VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN8 net4 net6 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN2 clkneg CLK VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN9 net4 clkpos net5 VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN3 clkpos clkneg VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN15 Q net1 VSS VSS sg13_lv_nmos w=1.48u l=130.00n ng=2 ad=2.812e-13 as=5.032e-13 pd=2.24e-06 ps=4.32e-06 m=1
+XN14 net1 net5 VSS VSS sg13_lv_nmos w=640.00n l=130.00n ng=1 ad=2.176e-13 as=2.176e-13 pd=1.96e-06 ps=1.96e-06 m=1
+XP11 net5 clkpos net3 VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP12 net2 net5 VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP13 net2 RESET_B VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP4 Db clkpos net6 VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP0 Db RESET_B VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP1 Db D VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP5 net7 net4 VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP6 net6 clkneg net7 VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP7 net6 RESET_B VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP2 clkneg CLK VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP3 clkpos clkneg VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP8 net4 net6 VDD VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP9 net4 clkneg net5 VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP15 Q net1 VDD VDD sg13_lv_pmos w=2.24u l=130.00n ng=2 ad=4.256e-13 as=7.616e-13 pd=3e-06 ps=5.84e-06 m=1
+XP10 net3 net2 VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP14 net1 net5 VDD VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+.ends
+.subckt sg13g2_dfrbpq_1 Q CLK D RESET_B VDD VSS
+XN11 net12 net2 VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN10 net5 clkneg net12 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN12 net2 net5 net11 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN13 net11 RESET_B VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN0 Db D net10 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN1 net10 RESET_B VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN4 Db clkneg net6 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN5 net6 clkpos net9 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN6 net9 net4 net8 VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN7 net8 RESET_B VSS VSS sg13_lv_nmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XN8 net4 net6 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN2 clkneg CLK VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN9 net4 clkpos net5 VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN3 clkpos clkneg VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN15 Q net1 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XN14 net1 net5 VSS VSS sg13_lv_nmos w=740.00n l=130.00n ng=1 ad=2.516e-13 as=2.516e-13 pd=2.16e-06 ps=2.16e-06 m=1
+XP11 net5 clkpos net3 VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP12 net2 net5 VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP13 net2 RESET_B VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP4 Db clkpos net6 VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP0 Db RESET_B VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP1 Db D VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP5 net7 net4 VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP6 net6 clkneg net7 VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP7 net6 RESET_B VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP2 clkneg CLK VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP3 clkpos clkneg VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP8 net4 net6 VDD VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP9 net4 clkneg net5 VDD sg13_lv_pmos w=1.000u l=130.00n ng=1 ad=3.4e-13 as=3.4e-13 pd=2.68e-06 ps=2.68e-06 m=1
+XP15 Q net1 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+XP10 net3 net2 VDD VDD sg13_lv_pmos w=420.00n l=130.00n ng=1 ad=1.428e-13 as=1.428e-13 pd=1.52e-06 ps=1.52e-06 m=1
+XP14 net1 net5 VDD VDD sg13_lv_pmos w=1.12u l=130.00n ng=1 ad=3.808e-13 as=3.808e-13 pd=2.92e-06 ps=2.92e-06 m=1
+.ends
+.subckt sg13g2_fill_1 VDD VSS
+.ends
+.subckt sg13g2_fill_2 VDD VSS
+.ends
+.SUBCKT capsense_digital clk_1mhz cm_sample cm_sampleb phi1 phi1b phi2 phi2b phit phitb rst_n sample_valid trim_0_ trim_1_ trim_2_ trim_3_ trim_4_ trim_5_ trim_6_ trim_7_ trim_in_0_ trim_in_1_ trim_in_2_ trim_in_3_ trim_in_4_ trim_in_5_ trim_in_6_ trim_in_7_ trimb_0_ trimb_1_ trimb_2_ trimb_3_ trimb_4_ trimb_5_ trimb_6_ trimb_7_ VSS VDD
+X_040_ _012_ net2 VDD VSS sg13g2_inv_1
+X_041_ trimb_3_ trim_in_3_ VDD VSS sg13g2_inv_4
+X_042_ phi1b phi1 VDD VSS sg13g2_inv_4
+X_043_ phitb phit VDD VSS sg13g2_inv_4
+X_044_ phi2b phi2 VDD VSS sg13g2_inv_4
+X_045_ _013_ net2 net9 VDD VSS sg13g2_nor2_1
+X_046_ _014_ net2 net9 VDD VSS sg13g2_or2_1
+X_047_ _015_ net7 net26 VDD VSS sg13g2_or2_1
+X_048_ _016_ net17 net14 _015_ VDD VSS sg13g2_nor3_2
+X_049_ _017_ net12 net23 net18 VDD VSS sg13g2_nand3b_1
+X_050_ _018_ net12 _013_ VDD VSS sg13g2_and2_1
+X_051_ _019_ net7 net26 VDD VSS sg13g2_nand2_1
+X_052_ trimb_1_ trim_in_1_ VDD VSS sg13g2_inv_4
+X_053_ _020_ net7 net26 _018_ VDD VSS sg13g2_nand3_1
+X_054_ _021_ net17 _020_ VDD VSS sg13g2_nor2_1
+X_055_ _022_ net14 _021_ VDD VSS sg13g2_xnor2_1
+X_056_ _010_ net24 net15 VDD VSS sg13g2_nand2_2
+X_057_ _023_ net17 _020_ VDD VSS sg13g2_xor2_1
+X_058_ _024_ _017_ _023_ VDD VSS sg13g2_and2_1
+X_059_ _011_ _024_ VDD VSS sg13g2_inv_1
+X_060_ _025_ _015_ _020_ _024_ VDD VSS sg13g2_nand3_1
+X_061_ _001_ _010_ _025_ VDD VSS sg13g2_and2_1
+X_062_ _026_ net7 _018_ VDD VSS sg13g2_and2_1
+X_063_ trimb_0_ trim_in_0_ VDD VSS sg13g2_inv_4
+X_064_ _027_ net26 _026_ _020_ VDD VSS sg13g2_o21ai_1
+X_065_ u_pg.next_count_4_ net27 VDD VSS sg13g2_inv_1
+X_066_ _028_ net12 net18 _013_ VDD VSS sg13g2_o21ai_1
+X_067_ u_pg.next_count_3_ net7 _018_ VDD VSS sg13g2_xor2_1
+X_068_ _029_ _024_ _027_ net19 net8 VDD VSS sg13g2_nor4_1
+X_069_ _004_ _010_ net20 VDD VSS sg13g2_nor2b_1
+X_070_ _030_ net2 net9 VDD VSS sg13g2_nand2_1
+X_071_ _031_ net12 net10 VDD VSS sg13g2_nor2_1
+X_072_ _032_ _018_ _019_ _031_ VDD VSS sg13g2_nor3_1
+X_073_ _033_ _010_ _023_ _032_ VDD VSS sg13g2_or3_1
+X_074_ trimb_2_ trim_in_2_ VDD VSS sg13g2_inv_4
+X_075_ _034_ net7 net12 _014_ VDD VSS sg13g2_nand3_1
+X_076_ _035_ net27 _034_ _011_ VDD VSS sg13g2_a21oi_1
+X_077_ _036_ _010_ _035_ VDD VSS sg13g2_nand2_1
+X_078_ _002_ net29 _036_ VDD VSS sg13g2_nand2_1
+X_079_ _037_ net12 _014_ net18 VDD VSS sg13g2_nor3_1
+X_080_ u_pg.next_count_2_ net12 _014_ _037_ VDD VSS sg13g2_a21o_1
+X_081_ _009_ _014_ net10 VDD VSS sg13g2_nand2_1
+X_082_ _038_ net7 net12 _014_ net10 VDD VSS sg13g2_and4_1
+X_083_ _039_ u_pg.next_count_4_ _038_ _024_ VDD VSS sg13g2_o21ai_1
+X_084_ _003_ net15 _039_ _033_ VDD VSS sg13g2_o21ai_1
+X_085_ trimb_7_ trim_in_7_ VDD VSS sg13g2_inv_4
+X_086_ _000_ net4 net1 net5 VDD VSS sg13g2_or3_1
+X_087_ trimb_6_ trim_in_6_ VDD VSS sg13g2_inv_4
+X_088_ trimb_5_ trim_in_5_ VDD VSS sg13g2_inv_4
+X_089_ trimb_4_ trim_in_4_ VDD VSS sg13g2_inv_4
+X_090_ cm_sampleb cm_sample VDD VSS sg13g2_inv_4
+X_091_ cm_sample clknet_1_1__leaf_clk_1mhz net6 rst_n VDD VSS sg13g2_dfrbpq_2
+X_092_ sv_d_0_ clknet_1_0__leaf_clk_1mhz net4 rst_n VDD VSS sg13g2_dfrbpq_1
+X_093_ sv_d_1_ clknet_1_0__leaf_clk_1mhz net1 rst_n VDD VSS sg13g2_dfrbpq_1
+X_094_ phi2 clknet_1_1__leaf_clk_1mhz net16 rst_n VDD VSS sg13g2_dfrbpq_2
+X_095_ phit clknet_1_1__leaf_clk_1mhz net30 rst_n VDD VSS sg13g2_dfrbpq_2
+X_096_ sample_valid clknet_1_0__leaf_clk_1mhz net21 rst_n VDD VSS sg13g2_dfrbpq_2
+X_097_ phi1 clknet_1_1__leaf_clk_1mhz _001_ rst_n VDD VSS sg13g2_dfrbpq_2
+X_098_ _008_ clknet_1_0__leaf_clk_1mhz net3 rst_n VDD VSS sg13g2_dfrbpq_1
+X_099_ _005_ clknet_1_0__leaf_clk_1mhz net11 rst_n VDD VSS sg13g2_dfrbpq_1
+X_100_ u_pg.count_2_ clknet_1_0__leaf_clk_1mhz net13 rst_n VDD VSS sg13g2_dfrbpq_2
+X_101_ u_pg.count_3_ clknet_1_0__leaf_clk_1mhz net8 rst_n VDD VSS sg13g2_dfrbpq_2
+X_102_ u_pg.count_4_ clknet_1_1__leaf_clk_1mhz u_pg.next_count_4_ rst_n VDD VSS sg13g2_dfrbpq_1
+X_103_ _007_ clknet_1_1__leaf_clk_1mhz _011_ rst_n VDD VSS sg13g2_dfrbpq_1
+X_104_ _006_ clknet_1_1__leaf_clk_1mhz net25 rst_n VDD VSS sg13g2_dfrbpq_1
+X_105_ trim_0_ trim_in_0_ VDD VSS sg13g2_buf_4
+X_106_ trim_1_ trim_in_1_ VDD VSS sg13g2_buf_4
+X_107_ trim_2_ trim_in_2_ VDD VSS sg13g2_buf_4
+X_108_ trim_3_ trim_in_3_ VDD VSS sg13g2_buf_4
+X_109_ trim_4_ trim_in_4_ VDD VSS sg13g2_buf_4
+X_110_ trim_5_ trim_in_5_ VDD VSS sg13g2_buf_4
+X_111_ trim_6_ trim_in_6_ VDD VSS sg13g2_buf_4
+X_112_ trim_7_ trim_in_7_ VDD VSS sg13g2_buf_4
+Xclkbuf_0_clk_1mhz clknet_0_clk_1mhz clk_1mhz VDD VSS sg13g2_buf_4
+Xclkbuf_1_0__f_clk_1mhz clknet_1_0__leaf_clk_1mhz clknet_0_clk_1mhz VDD VSS sg13g2_buf_4
+Xclkbuf_1_1__f_clk_1mhz clknet_1_1__leaf_clk_1mhz clknet_0_clk_1mhz VDD VSS sg13g2_buf_4
+Xhold1 net1 net33 VDD VSS sg13g2_dlygate4sd3_1
+Xhold2 net2 _008_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold3 net3 _012_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold4 net4 net34 VDD VSS sg13g2_dlygate4sd3_1
+Xhold5 net5 sv_d_1_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold6 net6 _000_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold7 net7 u_pg.count_3_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold8 net8 u_pg.next_count_3_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold9 net9 net22 VDD VSS sg13g2_dlygate4sd3_1
+Xhold10 net10 _030_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold11 net11 _009_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold12 net12 net32 VDD VSS sg13g2_dlygate4sd3_1
+Xhold13 net13 u_pg.next_count_2_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold14 net14 _006_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold15 net15 _022_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold16 net16 _003_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold17 net17 net28 VDD VSS sg13g2_dlygate4sd3_1
+Xhold18 net18 _016_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold19 net19 _028_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold20 net20 _029_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold21 net21 _004_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold22 net22 _005_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold23 net23 _013_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold24 net24 _017_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold25 net25 _010_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold26 net26 net31 VDD VSS sg13g2_dlygate4sd3_1
+Xhold27 net27 _027_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold28 net28 _007_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold29 net29 _033_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold30 net30 _002_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold31 net31 u_pg.count_4_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold32 net32 u_pg.count_2_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold33 net33 sv_d_0_ VDD VSS sg13g2_dlygate4sd3_1
+Xhold34 net34 sample_valid VDD VSS sg13g2_dlygate4sd3_1
+XFILLER_0_0_0 VDD VSS sg13g2_fill_2
+XFILLER_0_0_2 VDD VSS sg13g2_fill_1
+XFILLER_0_0_99 VDD VSS sg13g2_decap_8
+XFILLER_0_0_106 VDD VSS sg13g2_decap_8
+XFILLER_0_0_113 VDD VSS sg13g2_decap_4
+XFILLER_0_0_117 VDD VSS sg13g2_fill_1
+XFILLER_0_1_0 VDD VSS sg13g2_fill_2
+XFILLER_0_1_2 VDD VSS sg13g2_fill_1
+XFILLER_0_1_107 VDD VSS sg13g2_decap_8
+XFILLER_0_1_114 VDD VSS sg13g2_decap_4
+XFILLER_0_2_38 VDD VSS sg13g2_fill_1
+XFILLER_0_2_102 VDD VSS sg13g2_decap_8
+XFILLER_0_2_109 VDD VSS sg13g2_decap_8
+XFILLER_0_2_116 VDD VSS sg13g2_fill_2
+XFILLER_0_3_61 VDD VSS sg13g2_fill_2
+XFILLER_0_3_72 VDD VSS sg13g2_fill_1
+XFILLER_0_3_97 VDD VSS sg13g2_decap_8
+XFILLER_0_3_104 VDD VSS sg13g2_decap_8
+XFILLER_0_3_111 VDD VSS sg13g2_decap_8
+XFILLER_0_4_0 VDD VSS sg13g2_fill_2
+XFILLER_0_4_2 VDD VSS sg13g2_fill_1
+XFILLER_0_4_38 VDD VSS sg13g2_fill_1
+XFILLER_0_4_48 VDD VSS sg13g2_fill_2
+XFILLER_0_4_91 VDD VSS sg13g2_decap_8
+XFILLER_0_4_98 VDD VSS sg13g2_decap_8
+XFILLER_0_4_105 VDD VSS sg13g2_decap_8
+XFILLER_0_4_112 VDD VSS sg13g2_decap_4
+XFILLER_0_4_116 VDD VSS sg13g2_fill_2
+XFILLER_0_5_27 VDD VSS sg13g2_fill_1
+XFILLER_0_5_37 VDD VSS sg13g2_fill_2
+XFILLER_0_5_101 VDD VSS sg13g2_decap_8
+XFILLER_0_5_108 VDD VSS sg13g2_decap_8
+XFILLER_0_5_115 VDD VSS sg13g2_fill_2
+XFILLER_0_5_117 VDD VSS sg13g2_fill_1
+XFILLER_0_6_99 VDD VSS sg13g2_decap_8
+XFILLER_0_6_106 VDD VSS sg13g2_decap_8
+XFILLER_0_6_113 VDD VSS sg13g2_decap_4
+XFILLER_0_6_117 VDD VSS sg13g2_fill_1
+XFILLER_0_7_0 VDD VSS sg13g2_fill_2
+XFILLER_0_7_55 VDD VSS sg13g2_fill_1
+XFILLER_0_7_98 VDD VSS sg13g2_decap_8
+XFILLER_0_7_105 VDD VSS sg13g2_decap_8
+XFILLER_0_7_112 VDD VSS sg13g2_decap_4
+XFILLER_0_7_116 VDD VSS sg13g2_fill_2
+XFILLER_0_8_73 VDD VSS sg13g2_fill_1
+XFILLER_0_8_80 VDD VSS sg13g2_decap_8
+XFILLER_0_8_87 VDD VSS sg13g2_decap_8
+XFILLER_0_8_94 VDD VSS sg13g2_decap_8
+XFILLER_0_8_101 VDD VSS sg13g2_decap_8
+XFILLER_0_8_108 VDD VSS sg13g2_decap_8
+XFILLER_0_8_115 VDD VSS sg13g2_fill_2
+XFILLER_0_8_117 VDD VSS sg13g2_fill_1
+XFILLER_0_9_104 VDD VSS sg13g2_decap_8
+XFILLER_0_9_111 VDD VSS sg13g2_decap_8
+XFILLER_0_10_0 VDD VSS sg13g2_fill_1
+XFILLER_0_10_76 VDD VSS sg13g2_decap_4
+XFILLER_0_10_108 VDD VSS sg13g2_decap_8
+XFILLER_0_10_115 VDD VSS sg13g2_fill_2
+XFILLER_0_10_117 VDD VSS sg13g2_fill_1
+.ENDS capsense_digital
+.subckt capsense_analog VDD VSS SENSP SENSN OUTP OUTN VREF lv_phi1 lv_phi1b lv_phit lv_phitb lv_phi2 lv_phi2b lv_cm_sample lv_cm_sampleb lv_trim0 lv_trim1 lv_trim2 lv_trim3 lv_trim4 lv_trim5 lv_trim6 lv_trim7 lv_trimb0 lv_trimb1 lv_trimb2 lv_trimb3 lv_trimb4 lv_trimb5 lv_trimb6 lv_trimb7
+XMS1Pn SENSP PHI2 TXP VSS sg13_hv_nmos w=2.5u l=0.45u ng=1 m=1
+XMS1Pp SENSP PHI2B TXP VDD sg13_hv_pmos w=5u l=0.4u ng=1 m=1
+XMS2Pn SENSP PHI1 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMS2Pp SENSP PHI1B VSS VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMS3Pn TXP PHI1 VDD VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMS3Pp TXP PHI1B VDD VDD sg13_hv_pmos w=3u l=0.4u ng=1 m=1
+XMS4Pn RXP PHI1 VREF VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMS4Pp RXP PHI1B VREF VDD sg13_hv_pmos w=5u l=0.4u ng=1 m=1
+XMS5Pn RXP PHIT SUMP VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMS5Pp RXP PHITB SUMP VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMS6Pn SUMP PHI1 OUTP VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMS6Pp SUMP PHI1B OUTP VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XCSP RXP TXP cap_cmim w=28.87u l=28.87u m=8
+XCFBP SUMP OUTP cap_cmim w=27.89u l=27.89u m=3
+XCLDP OUTP VSS cap_cmim w=29.72u l=29.72u m=4
+XMS1Nn SENSN PHI2 TXN VSS sg13_hv_nmos w=2.5u l=0.45u ng=1 m=1
+XMS1Np SENSN PHI2B TXN VDD sg13_hv_pmos w=5u l=0.4u ng=1 m=1
+XMS2Nn SENSN PHI1 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMS2Np SENSN PHI1B VSS VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMS3Nn TXN PHI1 VDD VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMS3Np TXN PHI1B VDD VDD sg13_hv_pmos w=3u l=0.4u ng=1 m=1
+XMS4Nn RXN PHI1 VREF VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMS4Np RXN PHI1B VREF VDD sg13_hv_pmos w=5u l=0.4u ng=1 m=1
+XMS5Nn RXN PHIT SUMN VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMS5Np RXN PHITB SUMN VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMS6Nn SUMN PHI1 OUTN VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMS6Np SUMN PHI1B OUTN VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XCSN RXN TXN cap_cmim w=28.87u l=28.87u m=8
+XCFBN SUMN OUTN cap_cmim w=27.89u l=27.89u m=3
+XCLDN OUTN VSS cap_cmim w=29.72u l=29.72u m=4
+XMMBIAS BIAS BIAS VSS VSS sg13_hv_nmos w=10u l=1.6u ng=2 m=1
+XMMTAIL TAIL BIAS VSS VSS sg13_hv_nmos w=40u l=1.6u ng=8 m=1
+XMMINPa XP SUMP TAIL VSS sg13_hv_nmos w=5u l=1.2u ng=1 m=1
+XMMNCPa OUTP VBN XP VSS sg13_hv_nmos w=10u l=1.2u ng=2 m=1
+XMMPLPa YP PC VDD VDD sg13_hv_pmos w=10u l=1.6u ng=2 m=1
+XMMPCPa OUTP VBP YP VDD sg13_hv_pmos w=15u l=1.2u ng=3 m=1
+XMMINPb XP SUMP TAIL VSS sg13_hv_nmos w=5u l=1.2u ng=1 m=1
+XMMNCPb OUTP VBN XP VSS sg13_hv_nmos w=10u l=1.2u ng=2 m=1
+XMMPLPb YP PC VDD VDD sg13_hv_pmos w=10u l=1.6u ng=2 m=1
+XMMPCPb OUTP VBP YP VDD sg13_hv_pmos w=15u l=1.2u ng=3 m=1
+XMMSFP VDD OUTP FP VSS sg13_hv_nmos w=20u l=0.8u ng=4 m=1
+XMMSSP FP BIAS VSS VSS sg13_hv_nmos w=10u l=1.6u ng=2 m=1
+XRSNP_0 FP RSNP_1 VSS rhigh w=1u l=36.76u m=1 b=0
+XRSNP_1 RSNP_1 RSNP_2 VSS rhigh w=1u l=36.76u m=1 b=0
+XRSNP_2 RSNP_2 SENSE VSS rhigh w=1u l=36.76u m=1 b=0
+XCCP OUTP PC cap_cmim w=27.39u l=27.39u m=4
+XMMINNa XN SUMN TAIL VSS sg13_hv_nmos w=5u l=1.2u ng=1 m=1
+XMMNCNa OUTN VBN XN VSS sg13_hv_nmos w=10u l=1.2u ng=2 m=1
+XMMPLNa YN PC VDD VDD sg13_hv_pmos w=10u l=1.6u ng=2 m=1
+XMMPCNa OUTN VBP YN VDD sg13_hv_pmos w=15u l=1.2u ng=3 m=1
+XMMINNb XN SUMN TAIL VSS sg13_hv_nmos w=5u l=1.2u ng=1 m=1
+XMMNCNb OUTN VBN XN VSS sg13_hv_nmos w=10u l=1.2u ng=2 m=1
+XMMPLNb YN PC VDD VDD sg13_hv_pmos w=10u l=1.6u ng=2 m=1
+XMMPCNb OUTN VBP YN VDD sg13_hv_pmos w=15u l=1.2u ng=3 m=1
+XMMSFN VDD OUTN FN VSS sg13_hv_nmos w=20u l=0.8u ng=4 m=1
+XMMSSN FN BIAS VSS VSS sg13_hv_nmos w=10u l=1.6u ng=2 m=1
+XRSNN_0 FN RSNN_1 VSS rhigh w=1u l=36.76u m=1 b=0
+XRSNN_1 RSNN_1 RSNN_2 VSS rhigh w=1u l=36.76u m=1 b=0
+XRSNN_2 RSNN_2 SENSE VSS rhigh w=1u l=36.76u m=1 b=0
+XCCN OUTN PC cap_cmim w=27.39u l=27.39u m=4
+XMMSFR VDD VREF FR VSS sg13_hv_nmos w=20u l=0.8u ng=4 m=1
+XMMSSR FR BIAS VSS VSS sg13_hv_nmos w=10u l=1.6u ng=2 m=1
+XMMB1 PB BIAS VSS VSS sg13_hv_nmos w=5u l=1.6u ng=1 m=1
+XMMB2 PB PB VDD VDD sg13_hv_pmos w=10u l=1.6u ng=2 m=1
+XMMET ETAIL PB VDD VDD sg13_hv_pmos w=5u l=1.6u ng=1 m=1
+XMME1 D1 SENSE ETAIL VDD sg13_hv_pmos w=2.5u l=1.2u ng=1 m=1
+XMME2 D2 FR ETAIL VDD sg13_hv_pmos w=2.5u l=1.2u ng=1 m=1
+XMMD1 D1 D1 VSS VSS sg13_hv_nmos w=5u l=1.6u ng=1 m=1
+XMMD2 PC D1 VSS VSS sg13_hv_nmos w=5u l=1.6u ng=1 m=1
+XMMD3 D2 D2 VSS VSS sg13_hv_nmos w=5u l=1.6u ng=1 m=1
+XMMD4 D3 D2 VSS VSS sg13_hv_nmos w=5u l=1.6u ng=1 m=1
+XMMD5 D3 D3 VDD VDD sg13_hv_pmos w=5u l=1.6u ng=1 m=1
+XMMD6 PC D3 VDD VDD sg13_hv_pmos w=5u l=1.6u ng=1 m=1
+XRNB_0 VDD RNB_1 VSS rhigh w=1u l=36.76u m=1 b=0
+XRNB_1 RNB_1 RNB_2 VSS rhigh w=1u l=36.76u m=1 b=0
+XRNB_2 RNB_2 INB VSS rhigh w=1u l=36.76u m=1 b=0
+XMMNB INB INB VSS VSS sg13_hv_nmos w=10u l=1.2u ng=2 m=1
+XMMEAP IMP VREF ITP VSS sg13_hv_nmos w=6u l=1.2u ng=2 m=1
+XMMEBP ICUR SUMP ITP VSS sg13_hv_nmos w=6u l=1.2u ng=2 m=1
+XMMESP ITP CMS ISP VSS sg13_hv_nmos w=4u l=0.45u ng=1 m=1
+XMMEIP ISP INB VSS VSS sg13_hv_nmos w=1.5u l=4u ng=1 m=1
+XMMEMP IMP IMP VDD VDD sg13_hv_pmos w=6u l=2u ng=2 m=1
+XMMEOP ICUR IMP VDD VDD sg13_hv_pmos w=6u l=2u ng=2 m=1
+XMMEAN IMN VREF ITN VSS sg13_hv_nmos w=6u l=1.2u ng=2 m=1
+XMMEBN ICUR SUMN ITN VSS sg13_hv_nmos w=6u l=1.2u ng=2 m=1
+XMMESN ITN CMS ISN VSS sg13_hv_nmos w=4u l=0.45u ng=1 m=1
+XMMEIN ISN INB VSS VSS sg13_hv_nmos w=1.5u l=4u ng=1 m=1
+XMMEMN IMN IMN VDD VDD sg13_hv_pmos w=6u l=2u ng=2 m=1
+XMMEON ICUR IMN VDD VDD sg13_hv_pmos w=6u l=2u ng=2 m=1
+XMSACn ICUR CMS ACC VSS sg13_hv_nmos w=2u l=0.45u ng=1 m=1
+XMSACp ICUR CMSB ACC VDD sg13_hv_pmos w=4u l=0.4u ng=1 m=1
+XMSDPn IDRV CMSB ICUR VSS sg13_hv_nmos w=2u l=0.45u ng=1 m=1
+XMSDPp IDRV CMS ICUR VDD sg13_hv_pmos w=4u l=0.4u ng=1 m=1
+XCACC ACC VDD cap_cmim w=29.81u l=29.81u m=27
+XCHLD HOLD VDD cap_cmim w=29.81u l=29.81u m=3
+XMMCLN VREF VREF ACC VSS sg13_hv_nmos w=1.25u l=2u ng=1 m=1
+XMMCLP ACC VREF VREF VDD sg13_hv_pmos w=1.25u l=2u ng=1 m=1
+XMSHDn ACC PHI1 HOLD VSS sg13_hv_nmos w=2u l=0.45u ng=1 m=1
+XMSHDp ACC PHI1B HOLD VDD sg13_hv_pmos w=4u l=0.4u ng=1 m=1
+XMMBL BL IDRV BT VSS sg13_hv_nmos w=10u l=1.2u ng=2 m=1
+XMMBR BG HOLD BT VSS sg13_hv_nmos w=10u l=1.2u ng=2 m=1
+XMMBT BT INB VSS VSS sg13_hv_nmos w=4u l=2.4u ng=1 m=1
+XMMBP1 BL BL VDD VDD sg13_hv_pmos w=5u l=1.6u ng=1 m=1
+XMMBP2 BG BL VDD VDD sg13_hv_pmos w=5u l=1.6u ng=1 m=1
+XMMBO IDRV BG VDD VDD sg13_hv_pmos w=50u l=0.8u ng=10 m=1
+XMMBS IDRV INB VSS VSS sg13_hv_nmos w=6u l=2.4u ng=2 m=1
+XCBF IDRV BG cap_cmim w=23.09u l=23.09u m=2
+XMITBp TXBB PHI2 VDD VDD sg13_hv_pmos w=3u l=0.4u ng=1 m=1
+XMITBn TXBB PHI2 VSS VSS sg13_hv_nmos w=1.5u l=0.45u ng=1 m=1
+XMITAp TXAA TXBB VDD VDD sg13_hv_pmos w=12u l=0.4u ng=3 m=1
+XMITAn TXAA TXBB VSS VSS sg13_hv_nmos w=6u l=0.45u ng=2 m=1
+XMST1n IDRV TXAA EDT VSS sg13_hv_nmos w=6u l=0.45u ng=2 m=1
+XMST1p IDRV TXBB EDT VDD sg13_hv_pmos w=12u l=0.4u ng=3 m=1
+XMST0n VSS TXBB EDT VSS sg13_hv_nmos w=6u l=0.45u ng=2 m=1
+XMST0p VSS TXAA EDT VDD sg13_hv_pmos w=12u l=0.4u ng=3 m=1
+XRET EDT CMX VSS rhigh w=1u l=2.06u m=1 b=0
+XCMP SUMP CMX cap_cmim w=28.54u l=28.54u m=9
+XCMN SUMN CMX cap_cmim w=28.54u l=28.54u m=9
+XMRCBp RCKB CLKA VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRCBn RCKB CLKA VSS VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMRDLp RDLA CLKA VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRDLn RDLA CLKA VSS VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XRDR RDLA RDLB VSS rhigh w=0.5u l=45.96u m=1 b=0
+XCDL RDLB VSS cap_cmim w=14.14u l=14.14u m=1
+XMRD1p RDLY RDLB VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRD1n RDLY RDLB VSS VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMRD2p RDLI RDLY VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRD2n RDLI RDLY VSS VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMRNAp LOB RCKB VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRNBp LOB RDLI VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRNAn LOB RCKB RST0 VSS sg13_hv_nmos w=2.5u l=0.45u ng=1 m=1
+XMRNBn RST0 RDLI VSS VSS sg13_hv_nmos w=2.5u l=0.45u ng=1 m=1
+XMRHAp HIB CLKA VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRHBp HIB RDLY VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRHAn HIB CLKA RST1 VSS sg13_hv_nmos w=2.5u l=0.45u ng=1 m=1
+XMRHBn RST1 RDLY VSS VSS sg13_hv_nmos w=2.5u l=0.45u ng=1 m=1
+XMRLOp LO LOB VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRLOn LO LOB VSS VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMRHIp HI HIB VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRHIn HI HIB VSS VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMRV1n CT LO MID VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMRV1p CT LOB MID VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRV2n CB LO VSS VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMRV2p CB LOB VSS VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRV3n CT HI VDD VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMRV3p CT HIB VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMRV4n CB HI MID VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMRV4p CB HIB MID VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XCDV CT CB cap_cmim w=29.89u l=29.89u m=10
+XCMD MID VSS cap_cmim w=29.79u l=29.79u m=16
+XMMVN1 RNB RNB VDD VDD sg13_hv_pmos w=1.25u l=9u ng=1 m=1
+XMMVN2 RNB RNB VSS VSS sg13_hv_nmos w=10u l=1.2u ng=2 m=1
+XMMVL VL VREF VT VSS sg13_hv_nmos w=10u l=1.2u ng=2 m=1
+XMMVR VG MID VT VSS sg13_hv_nmos w=10u l=1.2u ng=2 m=1
+XMMVT VT RNB VSS VSS sg13_hv_nmos w=4u l=2.4u ng=1 m=1
+XMMVP1 VL VL VDD VDD sg13_hv_pmos w=5u l=1.6u ng=1 m=1
+XMMVP2 VG VL VDD VDD sg13_hv_pmos w=5u l=1.6u ng=1 m=1
+XMMVO VREF VG VDD VDD sg13_hv_pmos w=50u l=0.8u ng=10 m=1
+XMMVS VREF RNB VSS VSS sg13_hv_nmos w=30u l=2.4u ng=6 m=1
+XCVF VREF VG cap_cmim w=23.09u l=23.09u m=2
+XCVR VREF VDD cap_cmim w=26.46u l=26.46u m=4
+XMQA1n QA HI VDD VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMQA1p QA HIB VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMQA2n QA LO RAW VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMQA2p QA LOB RAW VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMQB1n QB LO VDD VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMQB1p QB LOB VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMQB2n QB HI RAW VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMQB2p QB HIB RAW VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XCQA QA VSS cap_cmim w=29.86u l=29.86u m=8
+XCQB QB VSS cap_cmim w=29.86u l=29.86u m=8
+XMMRW RAW RAW VSS VSS sg13_hv_nmos w=1.25u l=4u ng=1 m=1
+XCRW RAW VSS cap_cmim w=29.78u l=29.78u m=20
+XRL1_0 RAW RL1_1 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL1_1 RL1_1 RL1_2 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL1_2 RL1_2 RL1_3 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL1_3 RL1_3 RL1_4 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL1_4 RL1_4 RL1_5 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL1_5 RL1_5 RL1_6 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL1_6 RL1_6 RL1_7 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL1_7 RL1_7 RL1_8 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL1_8 RL1_8 RL1_9 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL1_9 RL1_9 RL1_10 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL1_10 RL1_10 POLE VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL2_0 POLE RL2_1 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL2_1 RL2_1 RL2_2 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL2_2 RL2_2 RL2_3 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL2_3 RL2_3 RL2_4 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL2_4 RL2_4 RL2_5 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL2_5 RL2_5 RL2_6 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL2_6 RL2_6 RL2_7 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL2_7 RL2_7 RL2_8 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL2_8 RL2_8 RL2_9 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL2_9 RL2_9 RL2_10 VSS rhigh w=0.5u l=46.72u m=1 b=0
+XRL2_10 RL2_10 CTL VSS rhigh w=0.5u l=46.72u m=1 b=0
+XCPL POLE VSS cap_cmim w=29.81u l=29.81u m=12
+XCCT CTL VSS cap_cmim w=29.81u l=29.81u m=21
+XMMIV MG CTL VSS VSS sg13_hv_nmos w=8.75u l=4u ng=7 m=1
+XDCTL VSS CTL dantenna w=0.78u l=0.78u
+XMMMRa MG MG VDD VDD sg13_hv_pmos w=64u l=4u ng=16 m=1
+XMMMRb MG MG VDD VDD sg13_hv_pmos w=64u l=4u ng=16 m=1
+XMMMRc MG MG VDD VDD sg13_hv_pmos w=64u l=4u ng=16 m=1
+XMMMRd MG MG VDD VDD sg13_hv_pmos w=64u l=4u ng=16 m=1
+XMMMFa BIAS MG VDD VDD sg13_hv_pmos w=64u l=4u ng=16 m=1
+XMMMFb BIAS MG VDD VDD sg13_hv_pmos w=64u l=4u ng=16 m=1
+XMTS0n MG TRIM0 SG0 VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMTS0p MG TRIMB0 SG0 VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTO0 SG0 TRIM0 VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTM0 BIAS SG0 VDD VDD sg13_hv_pmos w=1u l=4u ng=1 m=1
+XMTS1n MG TRIM1 SG1 VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMTS1p MG TRIMB1 SG1 VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTO1 SG1 TRIM1 VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTM1 BIAS SG1 VDD VDD sg13_hv_pmos w=2u l=4u ng=1 m=1
+XMTS2n MG TRIM2 SG2 VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMTS2p MG TRIMB2 SG2 VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTO2 SG2 TRIM2 VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTM2 BIAS SG2 VDD VDD sg13_hv_pmos w=4u l=4u ng=1 m=1
+XMTS3n MG TRIM3 SG3 VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMTS3p MG TRIMB3 SG3 VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTO3 SG3 TRIM3 VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTM3 BIAS SG3 VDD VDD sg13_hv_pmos w=8u l=4u ng=2 m=1
+XMTS4n MG TRIM4 SG4 VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMTS4p MG TRIMB4 SG4 VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTO4 SG4 TRIM4 VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTM4 BIAS SG4 VDD VDD sg13_hv_pmos w=16u l=4u ng=4 m=1
+XMTS5n MG TRIM5 SG5 VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMTS5p MG TRIMB5 SG5 VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTO5 SG5 TRIM5 VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTM5 BIAS SG5 VDD VDD sg13_hv_pmos w=32u l=4u ng=8 m=1
+XMTS6n MG TRIM6 SG6 VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMTS6p MG TRIMB6 SG6 VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTO6 SG6 TRIM6 VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTM6 BIAS SG6 VDD VDD sg13_hv_pmos w=64u l=4u ng=16 m=1
+XMTS7n MG TRIM7 SG7 VSS sg13_hv_nmos w=1.25u l=0.45u ng=1 m=1
+XMTS7p MG TRIMB7 SG7 VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTO7 SG7 TRIM7 VDD VDD sg13_hv_pmos w=2.5u l=0.4u ng=1 m=1
+XMTM7a BIAS SG7 VDD VDD sg13_hv_pmos w=64u l=4u ng=16 m=1
+XMTM7b BIAS SG7 VDD VDD sg13_hv_pmos w=64u l=4u ng=16 m=1
+XRBN_0 VDD RBN_1 VSS rhigh w=1u l=45.96u m=1 b=0
+XRBN_1 RBN_1 RBN_2 VSS rhigh w=1u l=45.96u m=1 b=0
+XRBN_2 RBN_2 RBN_3 VSS rhigh w=1u l=45.96u m=1 b=0
+XRBN_3 RBN_3 RBN_4 VSS rhigh w=1u l=45.96u m=1 b=0
+XRBN_4 RBN_4 RBN_5 VSS rhigh w=1u l=45.96u m=1 b=0
+XRBN_5 RBN_5 BNB VSS rhigh w=1u l=45.96u m=1 b=0
+XMMBN BNB BNB VSS VSS sg13_hv_nmos w=10u l=1.2u ng=2 m=1
+XMBUT BUt BNB VSS VSS sg13_hv_nmos w=3.75u l=1.2u ng=1 m=1
+XMBUL BUl BFB BUt VSS sg13_hv_nmos w=7.5u l=1.2u ng=2 m=1
+XMBUR BUg VREF BUt VSS sg13_hv_nmos w=7.5u l=1.2u ng=2 m=1
+XMBUP1 BUl BUl VDD VDD sg13_hv_pmos w=3.75u l=1.2u ng=1 m=1
+XMBUP2 BUg BUl VDD VDD sg13_hv_pmos w=3.75u l=1.2u ng=1 m=1
+XMBUO VBN BUg VDD VDD sg13_hv_pmos w=5u l=1.2u ng=1 m=1
+XMBUS VBN BNB VSS VSS sg13_hv_nmos w=7.5u l=1.2u ng=2 m=1
+XCBU VBN BUg cap_cmim w=27.08u l=27.08u m=2
+XMBWT BWt BNB VSS VSS sg13_hv_nmos w=3.75u l=1.2u ng=1 m=1
+XMBWL BWl BSE BWt VSS sg13_hv_nmos w=7.5u l=1.2u ng=2 m=1
+XMBWR BWg VREF BWt VSS sg13_hv_nmos w=7.5u l=1.2u ng=2 m=1
+XMBWP1 BWl BWl VDD VDD sg13_hv_pmos w=3.75u l=1.2u ng=1 m=1
+XMBWP2 BWg BWl VDD VDD sg13_hv_pmos w=3.75u l=1.2u ng=1 m=1
+XMBWO BGT BWg VDD VDD sg13_hv_pmos w=5u l=1.2u ng=1 m=1
+XMBWS BGT BNB VSS VSS sg13_hv_nmos w=7.5u l=1.2u ng=2 m=1
+XCBW BGT BWg cap_cmim w=27.08u l=27.08u m=2
+XRF1_0 VBN RF1_1 VSS rhigh w=1u l=27.57u m=1 b=0
+XRF1_1 RF1_1 BFB VSS rhigh w=1u l=27.57u m=1 b=0
+XRF2_0 BFB RF2_1 VSS rhigh w=1u l=45.96u m=1 b=0
+XRF2_1 RF2_1 RF2_2 VSS rhigh w=1u l=45.96u m=1 b=0
+XRF2_2 RF2_2 RF2_3 VSS rhigh w=1u l=45.96u m=1 b=0
+XRF2_3 RF2_3 RF2_4 VSS rhigh w=1u l=45.96u m=1 b=0
+XRF2_4 RF2_4 RF2_5 VSS rhigh w=1u l=45.96u m=1 b=0
+XRF2_5 RF2_5 VSS VSS rhigh w=1u l=45.96u m=1 b=0
+XMMSET BPR BGT BSE VSS sg13_hv_nmos w=12u l=2u ng=3 m=1
+XRST_0 BSE RST_1 VSS rhigh w=1u l=45.96u m=1 b=0
+XRST_1 RST_1 RST_2 VSS rhigh w=1u l=45.96u m=1 b=0
+XRST_2 RST_2 RST_3 VSS rhigh w=1u l=45.96u m=1 b=0
+XRST_3 RST_3 RST_4 VSS rhigh w=1u l=45.96u m=1 b=0
+XRST_4 RST_4 RST_5 VSS rhigh w=1u l=45.96u m=1 b=0
+XRST_5 RST_5 VSS VSS rhigh w=1u l=45.96u m=1 b=0
+XMMP1 BPR BPR VDD VDD sg13_hv_pmos w=9u l=6u ng=2 m=1
+XMMP2 BNP BPR VDD VDD sg13_hv_pmos w=9u l=6u ng=2 m=1
+XMMN1 BNP BNP VSS VSS sg13_hv_nmos w=7.5u l=7u ng=2 m=1
+XMMN2 VBP BNP VSS VSS sg13_hv_nmos w=7.5u l=7u ng=2 m=1
+XRBP_0 VDD RBP_1 VSS rhigh w=1u l=47.79u m=1 b=0
+XRBP_1 RBP_1 RBP_2 VSS rhigh w=1u l=47.79u m=1 b=0
+XRBP_2 RBP_2 RBP_3 VSS rhigh w=1u l=47.79u m=1 b=0
+XRBP_3 RBP_3 VBP VSS rhigh w=1u l=47.79u m=1 b=0
+XML_PHI1n1 H_PHI1B lv_phi1 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_PHI1n2 H_PHI1 lv_phi1b VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_PHI1p1 H_PHI1B H_PHI1 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_PHI1p2 H_PHI1 H_PHI1B VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XMD1_PHI1p N_PHI1 H_PHI1 VDD VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMD1_PHI1n N_PHI1 H_PHI1 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMD2_PHI1p PHI1 N_PHI1 VDD VDD sg13_hv_pmos w=40u l=0.4u ng=8 m=1
+XMD2_PHI1n PHI1 N_PHI1 VSS VSS sg13_hv_nmos w=20u l=0.45u ng=4 m=1
+XMD1_PHI1Bp N_PHI1B H_PHI1B VDD VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMD1_PHI1Bn N_PHI1B H_PHI1B VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMD2_PHI1Bp PHI1B N_PHI1B VDD VDD sg13_hv_pmos w=40u l=0.4u ng=8 m=1
+XMD2_PHI1Bn PHI1B N_PHI1B VSS VSS sg13_hv_nmos w=20u l=0.45u ng=4 m=1
+XML_PHITn1 H_PHITB lv_phit VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_PHITn2 H_PHIT lv_phitb VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_PHITp1 H_PHITB H_PHIT VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_PHITp2 H_PHIT H_PHITB VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XMD1_PHITp N_PHIT H_PHIT VDD VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMD1_PHITn N_PHIT H_PHIT VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMD2_PHITp PHIT N_PHIT VDD VDD sg13_hv_pmos w=40u l=0.4u ng=8 m=1
+XMD2_PHITn PHIT N_PHIT VSS VSS sg13_hv_nmos w=20u l=0.45u ng=4 m=1
+XMD1_PHITBp N_PHITB H_PHITB VDD VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMD1_PHITBn N_PHITB H_PHITB VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMD2_PHITBp PHITB N_PHITB VDD VDD sg13_hv_pmos w=40u l=0.4u ng=8 m=1
+XMD2_PHITBn PHITB N_PHITB VSS VSS sg13_hv_nmos w=20u l=0.45u ng=4 m=1
+XML_PHI2n1 H_PHI2B lv_phi2 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_PHI2n2 H_PHI2 lv_phi2b VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_PHI2p1 H_PHI2B H_PHI2 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_PHI2p2 H_PHI2 H_PHI2B VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XMD1_PHI2p N_PHI2 H_PHI2 VDD VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMD1_PHI2n N_PHI2 H_PHI2 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMD2_PHI2p PHI2 N_PHI2 VDD VDD sg13_hv_pmos w=40u l=0.4u ng=8 m=1
+XMD2_PHI2n PHI2 N_PHI2 VSS VSS sg13_hv_nmos w=20u l=0.45u ng=4 m=1
+XMD1_PHI2Bp N_PHI2B H_PHI2B VDD VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMD1_PHI2Bn N_PHI2B H_PHI2B VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMD2_PHI2Bp PHI2B N_PHI2B VDD VDD sg13_hv_pmos w=40u l=0.4u ng=8 m=1
+XMD2_PHI2Bn PHI2B N_PHI2B VSS VSS sg13_hv_nmos w=20u l=0.45u ng=4 m=1
+XML_CMSn1 H_CMSB lv_cm_sample VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_CMSn2 H_CMS lv_cm_sampleb VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_CMSp1 H_CMSB H_CMS VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_CMSp2 H_CMS H_CMSB VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XMD1_CMSp CMS H_CMSB VDD VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMD1_CMSn CMS H_CMSB VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMD1_CMSBp CMSB H_CMS VDD VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMD1_CMSBn CMSB H_CMS VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XMDCK1p N_CLKA H_PHI1 VDD VDD sg13_hv_pmos w=5u l=0.4u ng=1 m=1
+XMDCK1n N_CLKA H_PHI1 VSS VSS sg13_hv_nmos w=2.5u l=0.45u ng=1 m=1
+XMDCK2p CLKA N_CLKA VDD VDD sg13_hv_pmos w=10u l=0.4u ng=2 m=1
+XMDCK2n CLKA N_CLKA VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T0n1 TRIMB0 lv_trim0 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T0n2 TRIM0 lv_trimb0 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T0p1 TRIMB0 TRIM0 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T0p2 TRIM0 TRIMB0 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T1n1 TRIMB1 lv_trim1 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T1n2 TRIM1 lv_trimb1 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T1p1 TRIMB1 TRIM1 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T1p2 TRIM1 TRIMB1 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T2n1 TRIMB2 lv_trim2 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T2n2 TRIM2 lv_trimb2 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T2p1 TRIMB2 TRIM2 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T2p2 TRIM2 TRIMB2 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T3n1 TRIMB3 lv_trim3 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T3n2 TRIM3 lv_trimb3 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T3p1 TRIMB3 TRIM3 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T3p2 TRIM3 TRIMB3 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T4n1 TRIMB4 lv_trim4 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T4n2 TRIM4 lv_trimb4 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T4p1 TRIMB4 TRIM4 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T4p2 TRIM4 TRIMB4 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T5n1 TRIMB5 lv_trim5 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T5n2 TRIM5 lv_trimb5 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T5p1 TRIMB5 TRIM5 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T5p2 TRIM5 TRIMB5 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T6n1 TRIMB6 lv_trim6 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T6n2 TRIM6 lv_trimb6 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T6p1 TRIMB6 TRIM6 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T6p2 TRIM6 TRIMB6 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T7n1 TRIMB7 lv_trim7 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T7n2 TRIM7 lv_trimb7 VSS VSS sg13_hv_nmos w=5u l=0.45u ng=1 m=1
+XML_T7p1 TRIMB7 TRIM7 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+XML_T7p2 TRIM7 TRIMB7 VDD VDD sg13_hv_pmos w=0.8u l=0.4u ng=1 m=1
+.ends capsense_analog
+.SUBCKT capsense_core SENSP SENSN OUTP OUTN VREF clk_1mhz rst_n sample_valid trim_in0 trim_in1 trim_in2 trim_in3 trim_in4 trim_in5 trim_in6 trim_in7 VDD VDD12 VSS
+Xana VDD VSS SENSP SENSN OUTP OUTN VREF lv_phi1 lv_phi1b lv_phit lv_phitb lv_phi2 lv_phi2b lv_cm_sample lv_cm_sampleb lv_trim0 lv_trim1 lv_trim2 lv_trim3 lv_trim4 lv_trim5 lv_trim6 lv_trim7 lv_trimb0 lv_trimb1 lv_trimb2 lv_trimb3 lv_trimb4 lv_trimb5 lv_trimb6 lv_trimb7 capsense_analog
+Xdig clk_1mhz lv_cm_sample lv_cm_sampleb lv_phi1 lv_phi1b lv_phi2 lv_phi2b lv_phit lv_phitb rst_n sample_valid lv_trim0 lv_trim1 lv_trim2 lv_trim3 lv_trim4 lv_trim5 lv_trim6 lv_trim7 trim_in0 trim_in1 trim_in2 trim_in3 trim_in4 trim_in5 trim_in6 trim_in7 lv_trimb0 lv_trimb1 lv_trimb2 lv_trimb3 lv_trimb4 lv_trimb5 lv_trimb6 lv_trimb7 VSS VDD12 capsense_digital
+.ENDS capsense_core

@@ -1,0 +1,10 @@
+/build/
+layout/build/
+chip/build/
+digital/out/*.vvp
+digital/out/*.odb
+signoff/*/
+xschem/netlist/
+__pycache__/
+*.log
+!signoff/*.log

@@ -1,0 +1,7 @@
+create_clock -name clk -period 1000 [get_ports clk_1mhz]
+set_clock_uncertainty 0.5 [get_clocks clk]
+set_clock_transition 0.3 [get_clocks clk]
+set_input_delay 100 -clock clk [get_ports {rst_n}]
+set_output_delay 100 -clock clk [all_outputs]
+set_false_path -from [get_ports trim_in*]
+set_load 0.05 [all_outputs]
