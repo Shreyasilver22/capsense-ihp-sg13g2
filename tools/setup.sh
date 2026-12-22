@@ -1,10 +1,11 @@
 #!/bin/bash
 # Installs the exact open-source tools and the PDK used for this chip.   tools/setup.sh [folder]   (default ~/capsense-tools)
-# Ubuntu 24.04 x86-64, about 20 GB of disk.  Re-running continues where it stopped.  Result: <folder>/env.sh
+# Ubuntu 24.04 x86-64, about 20 GB of free disk while building, 6 GB after with CLEAN=1.  Re-running continues where it stopped.  Result: <folder>/env.sh
 set -eo pipefail; H=$(dirname "$(readlink -f "$0")"); T=$(readlink -m "${1:-$HOME/capsense-tools}"); J=${JOBS:-$(nproc)}
 mkdir -p $T/{src,stamp,log,bin}; cd $T
 step(){ [ -e stamp/$1 ] && { echo "ok    $1 (already done)"; return; }; echo "start $1"; local t=$SECONDS
-        ( set -eo pipefail; cd $T; do_$1 ) >log/$1.log 2>&1 || { echo "FAILED $1, see $T/log/$1.log"; tail -15 log/$1.log; exit 1; }; touch stamp/$1; echo "ok    $1 ($((SECONDS-t)) s)"; }
+        set +e; ( set -eo pipefail; cd $T; do_$1 ) >log/$1.log 2>&1; local rc=$?; set -e      # not "|| ...": that would switch set -e off inside
+        [ $rc = 0 ] || { echo "FAILED $1, see $T/log/$1.log"; tail -15 log/$1.log; exit 1; }; touch stamp/$1; echo "ok    $1 ($((SECONDS-t)) s)"; }
 # src <name> <url> <commit>: exact commit, no history
 src(){ [ -d src/$1/.git ] || git init -q src/$1; git -C src/$1 fetch -q --depth 1 $2 $3; git -C src/$1 checkout -q -f FETCH_HEAD; [ "$(git -C src/$1 rev-parse HEAD)" = $3 ]; }
 
@@ -32,7 +33,7 @@ do_ngspice(){ src ngspice https://github.com/ngspice/ngspice 69fd6d4793d81182fc6
 do_magic(){ src magic https://github.com/RTimothyEdwards/magic 053bb638b299ae7f7c254b6696940c1704573349; cd src/magic; ./configure --prefix=$T/magic; make -j$J; make install; ln -sf $T/magic/bin/magic $T/bin/; }
 do_openvaf(){ bin/micromamba -r $T/mm create -yq -n rust -c conda-forge --override-channels "rust=1.97.0"; src openvaf https://github.com/OpenVAF/OpenVAF-Reloaded c73ac1ee6a70833da50a8739cd36228244d2b7a2
   cd src/openvaf; export LLVM_SYS_181_PREFIX=/usr/lib/llvm-18 CARGO_HOME=$T/cargo PATH=/usr/lib/llvm-18/bin:$T/mm/envs/rust/bin:$PATH
-  CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_LINKER=cc CC=cc CXX=c++ cargo build --release --features llvm18 --bin openvaf-r; cp target/release/openvaf-r $T/bin/; }
+  CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_LINKER=cc cargo build --release --features llvm18 --bin openvaf-r; cp target/release/openvaf-r $T/bin/; }
 # KLayout 0.30.9 without Qt but with Ruby, for the official DRC and LVS decks (the conda package has no Ruby)
 do_klayout(){ src klayout https://github.com/KLayout/klayout 6270877110ef808dd442fd2244164cec06a7b10e; cd src/klayout
   ./build.sh -qmake /usr/lib/qt5/bin/qmake -ruby /usr/bin/ruby -nopython -without-qt -nolibgit2 -libcurl -libexpat -libpng -build $T/kl-build -bin $T/klayout-ruby -option -j$J

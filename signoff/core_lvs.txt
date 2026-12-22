@@ -1,5 +1,8 @@
-2026-12-22 19:18:06 +0530: Memory Usage (82832K) : Selected IGNORE_TOP_PORTS_MISMATCH option: 
-2026-12-22 19:18:14 +0530: Memory Usage (179032K) : flag_missing_ports enabled: missing/mislabeled top-level ports are treated as errors.
-2026-12-22 19:18:14 +0530: Memory Usage (179180K) : INFO : Congratulations! Netlists match.
-22-Dec-2026 19:18:15 | INFO    | | Outcome          | Comparison mode: PASS (netlists match).                      |
-22-Dec-2026 19:18:15 | INFO    | | Errors           | 0                                                            |
+$ scripts/lvs.sh layout/build/capsense_core.gds layout/build/capsense_core.cdl capsense_core ./build/reproduce/core_lvs
+2026-12-22 22:17:24 +0530: Memory Usage (84372K) : Selected IGNORE_TOP_PORTS_MISMATCH option: 
+2026-12-22 22:17:32 +0530: Memory Usage (177664K) : flag_missing_ports enabled: missing/mislabeled top-level ports are treated as errors.
+2026-12-22 22:17:32 +0530: Memory Usage (177792K) : INFO : Congratulations! Netlists match.
+22-Dec-2026 22:17:33 | INFO    | | Outcome          | Comparison mode: PASS (netlists match).                      |
+22-Dec-2026 22:17:33 | INFO    | | Errors           | 0                                                            |
+
+[exit 0]

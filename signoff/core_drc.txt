@@ -1,1 +1,4 @@
+$ scripts/drc.sh layout/build/capsense_core.gds capsense_core ./build/reproduce/core_drc --no_density
 TOTAL DRC 0
+
+[exit 0]

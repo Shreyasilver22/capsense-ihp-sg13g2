@@ -1,13 +1,13 @@
 OpenROAD 2.0-12381-g01bba3695 
 This program is licensed under the BSD-3 license. See the LICENSE file for details.
 Components of this program may be licensed under more restrictive licenses which must be honored.
-[INFO ODB-0222] Reading LEF file: /home/claude/pdk/IHP-Open-PDK/ihp-sg13g2/libs.ref/sg13g2_stdcell/lef/sg13g2_tech.lef
+[INFO ODB-0222] Reading LEF file: $PDK_ROOT/ihp-sg13g2/libs.ref/sg13g2_stdcell/lef/sg13g2_tech.lef
 [INFO ODB-0223]     Created 19 technology layers
 [INFO ODB-0224]     Created 70 technology vias
-[INFO ODB-0226] Finished LEF file:  /home/claude/pdk/IHP-Open-PDK/ihp-sg13g2/libs.ref/sg13g2_stdcell/lef/sg13g2_tech.lef
-[INFO ODB-0222] Reading LEF file: /home/claude/pdk/IHP-Open-PDK/ihp-sg13g2/libs.ref/sg13g2_stdcell/lef/sg13g2_stdcell.lef
+[INFO ODB-0226] Finished LEF file:  $PDK_ROOT/ihp-sg13g2/libs.ref/sg13g2_stdcell/lef/sg13g2_tech.lef
+[INFO ODB-0222] Reading LEF file: $PDK_ROOT/ihp-sg13g2/libs.ref/sg13g2_stdcell/lef/sg13g2_stdcell.lef
 [INFO ODB-0225]     Created 84 library cells
-[INFO ODB-0226] Finished LEF file:  /home/claude/pdk/IHP-Open-PDK/ihp-sg13g2/libs.ref/sg13g2_stdcell/lef/sg13g2_stdcell.lef
+[INFO ODB-0226] Finished LEF file:  $PDK_ROOT/ihp-sg13g2/libs.ref/sg13g2_stdcell/lef/sg13g2_stdcell.lef
 [INFO IFP-0001] Added 11 rows of 118 site CoreSite.
 [INFO PDN-0001] Inserting grid: grid
 [INFO PPL-0048] Restrict pins [ clk_1mhz rst_n sample_valid trim_in\[0\] trim_in\[1\] ... ] to region 0.00u-62.40u at the BOTTOM edge.

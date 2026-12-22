@@ -104,7 +104,7 @@ More gain mostly relaxes the ADC. Averaging lowers the noise itself: 100 frames 
 
 ## Reproduce
 
-On Ubuntu 24.04 x86-64 (about 20 GB of disk):
+On Ubuntu 24.04 x86-64. The first line compiles four tools from pinned commits, about 70 minutes on 2 cores; it is needed once.
 
 ```bash
 tools/setup.sh                        # installs the exact tools and PDK in ~/capsense-tools
@@ -116,9 +116,9 @@ Or in a container: `docker build -t capsense . && docker run --rm -v "$PWD":/wor
 
 | Command | What it does | Time, 2 cores |
 |---|---|---|
-| `make quick` | versions, RTL simulation, one post-layout simulation | @Q@ |
-| `make check` | LVS, DRC with density and antenna, and post-layout simulation of the shipped files | @C@ |
-| `make reproduce` | rebuilds RTL and sizing to GDS, compares it with the shipped GDS shape by shape, then runs every check | @R@ |
+| `make quick` | versions, RTL simulation, one post-layout simulation | 6 min |
+| `make check` | LVS, DRC with density and antenna, and post-layout simulation of the shipped files | about 28 min |
+| `make reproduce` | rebuilds RTL and sizing to GDS, compares it with the shipped GDS shape by shape, then runs every check | 33 min |
 | `make characterize` | pressure range, 45 PVT corners, mismatch, noise | about 2 h |
 
 Each run works on a copy in `build/`, prints claim against result with PASS or FAIL, and writes `build/<command>/report.md`. A report from a clean clone is in [`signoff/reproduce_report.md`](signoff/reproduce_report.md).
